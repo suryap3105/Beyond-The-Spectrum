@@ -1,6 +1,6 @@
-# PHASE V9.1 · PS1 calibration
+# PHASE V9.2 · Coverage and false calls
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/087-phase-v9.1) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/086-phase-v9.2) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 This version survives as a research record. No separate implementation for this version was present. Earlier code in the tree belongs to preceding snapshots.
 
