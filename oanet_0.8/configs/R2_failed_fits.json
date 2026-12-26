@@ -1,0 +1,67 @@
+{
+  "author": "Surya",
+  "scope": "Step 2 development only. Stop at R2.",
+  "base": "dfc9136098142e3c2140ec20ccd0f035aaf157a9",
+  "plan": "preregistration/2026-12-20_R2_failed_fits.md",
+  "R1_sha256": "c78fb5f29c05b444e226ed6f667d03e6c95c7aba2f6a939b6ddf2b96997e37dc",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "diagnostic": 2019,
+  "seed": 80261220,
+  "bootstrap": 2000,
+  "minimum_valid": 1000,
+  "K": 10,
+  "deadline": 90,
+  "order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "incumbent": "dropout",
+  "tuning": [
+    [
+      7,
+      80
+    ],
+    [
+      7,
+      160
+    ],
+    [
+      15,
+      80
+    ],
+    [
+      15,
+      160
+    ]
+  ],
+  "A_per_band": [
+    "few_epochs",
+    "nonconvergence",
+    "nonphysical",
+    "detections",
+    "observed_span"
+  ],
+  "B_per_band": [
+    "detections",
+    "epochs",
+    "observed_span",
+    "brightest_mag",
+    "brightest_day"
+  ],
+  "B_shape_predictors": [],
+  "impute": false,
+  "primary": "matched registry-stratified raw AP difference, fixed positive shares 9/51 and 42/51",
+  "guard": "matched pooled raw AP difference",
+  "keep": "both lower two-sided 95% percentile bounds > 0 and each has >=1000 valid paired parent draws",
+  "calibration": "earlier eligible OOF Platt only, identity fallback. Preserve incumbent if none retained.",
+  "C": "retain ranking on two-fit parents only, abstentions bottom equal AP block without a probability, referral demand shares K",
+  "holdout_access": false,
+  "H_B": "frozen",
+  "V11": "closed"
+}

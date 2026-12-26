@@ -1,0 +1,19 @@
+{
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "diagnostic_only": 2019,
+  "order": [
+    "fixed_phase",
+    "dropout",
+    "two_stage",
+    "host"
+  ],
+  "host": "disabled_no_time_safe_join",
+  "calibration": "paired_Brier_upper95_lt_zero_and_ECE_point_nonincrease",
+  "seed": 80261220,
+  "draws": 2000
+}

@@ -1,0 +1,67 @@
+{
+  "author": "Surya",
+  "step": "R1",
+  "scope": "Step 1 only. No fitting or final evaluation.",
+  "base": "3104109020c95dafa35bedd0a9f30718e3a206a2",
+  "plan": "preregistration/2026-12-20_R1_design.md",
+  "primary": "2020-23 unmatched_exact",
+  "secondary": "2020-23 exact",
+  "diagnostic": 2019,
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "caps": [
+    5,
+    10,
+    20
+  ],
+  "chosen_cap": null,
+  "rank": "prior frozen rolling raw scores descending",
+  "tie_policy": "maximal complete prefix; stop before first block exceeding K, no skip or backfill",
+  "arms": [
+    "final_raw",
+    "baseline_raw"
+  ],
+  "registry": {
+    "clock": "first retained detection MJD to last successful original extended-prior screen",
+    "adjust": [
+      "family (Ia vs II controls)",
+      "broker"
+    ],
+    "lag_unit_days": 365.25,
+    "conditional_trigger": "adjusted older-age OR lower 95% > 1 for matched controls triggers primary registry-stratified reporting and gate alongside matched pooled guard"
+  },
+  "support": {
+    "failed": "either band lacks a successful Villar fit",
+    "threshold_mag": 0.75,
+    "slope_minimum_days": 1,
+    "color_maximum_days": 1,
+    "minimum_side_times": 2,
+    "deadline_days": 90
+  },
+  "power": {
+    "simulations": 1000,
+    "bootstrap": 2000,
+    "min_valid": 1000,
+    "required": 0.8,
+    "populations": [
+      "matched_empirical",
+      "receipt_counts_only"
+    ],
+    "primary": "paired empirical library, fixed class totals, synthetic all-positive augmented logit displacement",
+    "sensitivity": "location shift of AP contrast with original score ties unchanged",
+    "seed": 80261220,
+    "ci": 0.95,
+    "workers": 4
+  },
+  "variant_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "training_authorized": false,
+  "gate": "R1 requires explicit GO and author choice of K; G7 remains NO-GO"
+}

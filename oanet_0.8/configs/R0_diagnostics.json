@@ -1,0 +1,49 @@
+{
+  "author": "Surya",
+  "stage": "R0",
+  "baseline": "c0f86605be7a41ea2046d38ec578587864d4530b",
+  "scope": "development diagnostics only",
+  "plan": "preregistration/2026-12-20_R0_diagnostics.md",
+  "inputs": {
+    "development": "data/processed/development.parquet",
+    "features": "data/processed/dev_features.parquet",
+    "predictions": "results/recall_development.csv",
+    "thresholds": "results/recall_thresholds.csv",
+    "calibration": "results/calibration_predictions.csv",
+    "augmented": "results/oof_dropout.csv",
+    "reference": "results/oof_villar.csv",
+    "prior_AP": "results/registry_AP.csv",
+    "receipt": "preregistration/FINAL_LOCK.json",
+    "candidate": "configs/recall_candidate.json"
+  },
+  "development_sha256": "2b6b860e9f1b73a06978d696af37fc874b0dadb28b78e6978d416ac6832c83c0",
+  "features_sha256": "d1a503eacc6854c179ba2bf2419a6bcf2fef46d1d45994055088b43060c985ee",
+  "candidate_sha256": "436ad4e9f19955e59002eefc5b815f27b322c7def6078b952bb34dc9bb2e445e",
+  "training_only": [
+    2018
+  ],
+  "diagnostic_only": [
+    2019
+  ],
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "embargo_days": 60,
+  "seed": 80261220,
+  "draws": 2000,
+  "minimum_valid": 1000,
+  "ci": 0.95,
+  "tie_key": "exact stored score read with round_trip",
+  "tie_min": 2,
+  "top_examples_per_direction": 5,
+  "groups": [
+    "neither",
+    "one",
+    "both"
+  ],
+  "selection": false,
+  "allowed_model_fits": 0
+}
