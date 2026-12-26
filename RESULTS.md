@@ -1,6 +1,6 @@
-# V10.3J · Hierarchy
+# V10.4J · Decision rules
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/052-v103j) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/051-v104j) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,24 +12,13 @@ An expected-information schedule removed four false alerts at the cost of two Ib
 
 ## Files added at this stage
 
-* [`v103j/analyze_k.py`](v103j/analyze_k.py)
-* [`v103j/archive_k.py`](v103j/archive_k.py)
-* [`v103j/audit_k.py`](v103j/audit_k.py)
-* [`v103j/backbone_k.py`](v103j/backbone_k.py)
-* [`v103j/bags_k.py`](v103j/bags_k.py)
-* [`v103j/base_k.py`](v103j/base_k.py)
-* [`v103j/catalog_k.py`](v103j/catalog_k.py)
-* [`v103j/glade_k.py`](v103j/glade_k.py)
-* [`v103j/guard_k.py`](v103j/guard_k.py)
-* [`v103j/host_k.py`](v103j/host_k.py)
-* [`v103j/measure_k.py`](v103j/measure_k.py)
-* [`v103j/metrics.csv`](v103j/metrics.csv)
-* [`v103j/ps1_k.py`](v103j/ps1_k.py)
-* [`v103j/recover_k.py`](v103j/recover_k.py)
-* [`v103j/run.py`](v103j/run.py)
-* [`v103j/selection_k.py`](v103j/selection_k.py)
-* [`v103j/source_k.py`](v103j/source_k.py)
-* [`v103j/special_k.py`](v103j/special_k.py)
-* [`v103j/stability_k.py`](v103j/stability_k.py)
-* [`v103j/train_k.py`](v103j/train_k.py)
-* [`v103j/weight_k.py`](v103j/weight_k.py)
+* [`v104j/analyze_l.py`](v104j/analyze_l.py)
+* [`v104j/audit_l.py`](v104j/audit_l.py)
+* [`v104j/base_l.py`](v104j/base_l.py)
+* [`v104j/diagnose_l.py`](v104j/diagnose_l.py)
+* [`v104j/learn_l.py`](v104j/learn_l.py)
+* [`v104j/metrics.csv`](v104j/metrics.csv)
+* [`v104j/policy_l.py`](v104j/policy_l.py)
+* [`v104j/recheck_l.py`](v104j/recheck_l.py)
+* [`v104j/referral_l.py`](v104j/referral_l.py)
+* [`v104j/run.py`](v104j/run.py)
