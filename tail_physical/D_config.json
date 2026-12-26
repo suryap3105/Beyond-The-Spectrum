@@ -1,0 +1,66 @@
+{
+  "stage": "D",
+  "version": 1,
+  "mode": "offline read-only diagnostic of archived predictions",
+  "seal": {
+    "receipt_sha256": "7d546ea9ec7821ecfb946a5d5be56f13028747d64cf21ab82c4aa2c08218e813",
+    "protocol_sha256": "de3d01d8af392a6fa2306ad7cbbac9ca0f7f9cc40dfc97251fc1117924dbf6e0",
+    "thresholds_sha256": "aafd621de8785852845da85cd200393772357ccafb4b81c52777fcc435da4651",
+    "allow": "exact (parent, oid) pair in receipt-verified 0.8 development partition",
+    "others": "identity metadata check only, aggregate reports and source documentation only, no row-level analysis",
+    "g7": "sealed",
+    "v11": "closed"
+  },
+  "surveys": [
+    "ZTF"
+  ],
+  "windows": [
+    60,
+    90
+  ],
+  "endpoint_day": 90,
+  "roles": {
+    "negative_reference": "ZTF 2020 calibration controls, existing only",
+    "diagnostic": "2021-23 ZTF",
+    "report_only": [
+      "2024",
+      "2025",
+      "2026-H1"
+    ]
+  },
+  "quantiles": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    0.95,
+    0.99,
+    0.995,
+    1
+  ],
+  "arms": [
+    "physical_blind",
+    "physical"
+  ],
+  "score_views": [
+    "archived_gated",
+    "raw_supported"
+  ],
+  "fp_budgets": [
+    10,
+    20,
+    40
+  ],
+  "fpr_limits": [
+    0.0075,
+    0.01
+  ],
+  "sparse_below": 14,
+  "minimum_fit_observations": 4,
+  "minimum_span_days": 1,
+  "ci": 0.95,
+  "resamples": 2000,
+  "seed": 1472026,
+  "fit": false,
+  "promote": false
+}

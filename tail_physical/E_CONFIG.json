@@ -1,0 +1,87 @@
+{
+  "stage": "E",
+  "pins": {
+    "P_CONFIG.json": "37de8822752b1a3d5523877b0173b2bff22801b694a625381cb9697dccd93cfb",
+    "F_CONFIG.json": "f291b202939a04c11599b9f4adf988c4043e4919f0dad36e8fa3fbe3f92eba8d",
+    "E_POWER.json": "c85c8ab3ea2b87ec2e8f827655915b0c5ece8d683b3bfb6d7a9b3057fa424984",
+    "P_PREREGISTRATION.md": "db5e4d797c2862871c700e6091e5420831dfa3a5d97c4364460963fe5cf5f17e",
+    "F_PREREGISTRATION.md": "ec392586463e273d4830f5f8d7214a302eed58b15064876c9f633806f1b8da84",
+    "E_POWER.md": "06058564a4aa01a7a150f6529a2a81b031bec76169b12de2d960d575df9c02ca",
+    "P/metadata/checks.json": "ec179b08e94620bee286859a7e79b6994e32f740d77f4f60a296068f0f3c8910",
+    "P/metadata/identity_ledger.csv": "06d8b110b2af7a739ad568f1e20552afaf0512778b418de5a03bb3bc3ce6baac",
+    "F/corrected/training_clearance.csv": "c7f9939a2a945d003266dabacc79930d16e1e29c66edd64901c18bdf7745cf51",
+    "F/corrected/identity_check.json": "7f987482896042000066aa1dc01b3fd2dfd6ca752ac7461c6afa51d6fd31d4ad",
+    "F/corrected/confirmation.json": "0bc867bb1f73485b615391ea364878a60b4c0876f480325a073f4712fe0da59b",
+    "F/corrected/excluded_controls.csv": "05a1fc6c98bf5f6da028dcfd877726fcc7c79441b5ae552bf2b72551cd7bd0db",
+    "F/corrected/eligible_folds.csv": "01128ddb62059ad03fdfb4c24d4409de089fc45ba67fb87f4668ac3f21424d77",
+    "E/power/choice.json": "4865bbcf0b7460d4d324167b521908e77baa073c2a689b0c306d4ac3485dbcec",
+    "results/frozen_recounts.csv": "2cc6a6ada726b8cdb1b8aa269cb10ac8ce9bebf5569fd56961312cfe79896744"
+  },
+  "packages": {
+    "scikit-learn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "pyarrow": "20.0.0",
+    "joblib": "1.6.0"
+  },
+  "analysis": "estimation",
+  "capacity": [
+    10,
+    25,
+    50
+  ],
+  "primary_K": null,
+  "paired": [
+    "P1-P0prime",
+    "P2-P0prime"
+  ],
+  "endpoints": [
+    "Ibc per season",
+    "enrichment",
+    "recall"
+  ],
+  "confidence": 0.95,
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 1472026,
+    "method": "within UTC year paired parent resampling with replacement, linear percentiles, rerank"
+  },
+  "G7": false,
+  "V11": false,
+  "excluded_development": [
+    340,
+    908
+  ],
+  "development_n": 924,
+  "admit": "combined_blind_admit",
+  "calibration_controls": 474,
+  "primary_n": 2764,
+  "report_only_status": "unavailable, all remain quarantined",
+  "assisted": "exploratory only",
+  "seed": 82037,
+  "secondary_seeds": [
+    82038,
+    82039,
+    82040,
+    82041
+  ],
+  "np": {
+    "alpha": 0.0075,
+    "delta": 0.05,
+    "omit_separately": 5
+  },
+  "selection": "development only, for diagnostics",
+  "score_floor": -1000000,
+  "outer_passes": 1,
+  "execution": [
+    "plan",
+    "fit",
+    "cal_scores",
+    "calibration",
+    "outer_scores",
+    "results",
+    "verification"
+  ]
+}

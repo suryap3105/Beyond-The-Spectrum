@@ -1,0 +1,115 @@
+{
+  "stage": "F",
+  "version": 1,
+  "approved_P": "cd51cf3540e8a28194909ae4660b7808377903ff",
+  "P_sha256": "37de8822752b1a3d5523877b0173b2bff22801b694a625381cb9697dccd93cfb",
+  "authorization": {
+    "fit": false,
+    "score": false,
+    "calibrate": false,
+    "outer_evaluation": false,
+    "external_access": false,
+    "V11": false,
+    "G7": "verified identifier list only, no sealed science table"
+  },
+  "identity": {
+    "receipt_sha256": "7d546ea9ec7821ecfb946a5d5be56f13028747d64cf21ab82c4aa2c08218e813",
+    "ids_sha256": "790b693fb42a716530210106e060c46e0602e06c7fe81ee9ccfbecda8d9a533a",
+    "ids_n": 956,
+    "training_frame": 926,
+    "focus": 517,
+    "radius_arcsec": 1.5,
+    "borderline_through_arcsec": 3,
+    "exclude_ambiguous": true,
+    "output": "manifest row numbers and flags, no G7 IDs, names, coordinates or roster",
+    "bts_fields": [
+      "oid",
+      "parent",
+      "IAUID",
+      "RA",
+      "Dec"
+    ],
+    "role_checks": [
+      "development",
+      "primary",
+      "ZTF calibration"
+    ],
+    "alias_tables": [
+      "observation_aware_v07_followup/inputs/ATLAS100_catalog.csv",
+      "observation_aware_v07_3/results/recruitment/registry.csv",
+      "observation_aware_v07_3/results/recruitment/aliases_spectra.csv",
+      "observation_aware_v07/recruitment/additional_tns.csv",
+      "observation_aware_v02/identity/identities.csv",
+      "observation_aware_v02/resolution/resolved_identity.csv",
+      "observation_aware_v02/ledger/exclusions.csv.gz",
+      "v10/inputs/identity_records.csv.gz",
+      "v10/inputs/parents.csv",
+      "v10_n5/results/identity_resolution.csv",
+      "v101_102i/backfill.csv",
+      "v101_102i/crosswalk.csv",
+      "v101_102j/registry.csv",
+      "v101_102k/registry.csv",
+      "v101_102i_validation/alias_holds.csv",
+      "v101_102d_replication/results/alias_review.csv",
+      "oanet_0.9/data/tns_listings.csv",
+      "oanet_0.9/confirmation/tns.csv",
+      "oanet_0.9/confirmation/additional_tns.csv"
+    ],
+    "additional_alias_globs": [
+      "v10*/**/*exclusions.csv.gz"
+    ],
+    "comparison": "P0 frozen if all certified, otherwise P0_prime equal-data recipe, P0 descriptive only",
+    "gate_dependency": "unresolved ancestors of archived admission continue to block its use"
+  },
+  "capacities": {
+    "primary": 10,
+    "secondary": [
+      25,
+      50
+    ],
+    "clock": "UTC trigger year",
+    "pooled_after_caps": true,
+    "decision_rule": "only K10 blind, same paired tests and bounds as P"
+  },
+  "NP": {
+    "eligible": 474,
+    "exclude_unused_without_admission": 3,
+    "allow_pooling": false
+  },
+  "assisted": "exploratory only, no claims",
+  "power": {
+    "development": "identity-cleared 2017-2019 R1 ZTF development only",
+    "synthetic_seasons": 3,
+    "K": 10,
+    "scenarios": [
+      {
+        "shared": 5,
+        "odds": 2
+      },
+      {
+        "shared": 0,
+        "odds": 2
+      },
+      {
+        "shared": 8,
+        "odds": 2
+      },
+      {
+        "shared": 5,
+        "odds": 4
+      }
+    ],
+    "anchor": "mean annual count and Ibc count over represented development ZTF years, nearest integer half up",
+    "seed": 296271,
+    "rng": "numpy PCG64",
+    "trials": 1000,
+    "paired_draws": 2000,
+    "gain_increment": 0.25,
+    "target": 0.8,
+    "lower_quantile": 0.0125,
+    "quantile_method": "linear",
+    "threshold": "first grid point with power >=0.8 persisting at all larger grid points",
+    "ci": "Wilson 95% Monte Carlo",
+    "minimum_continuation_prefix": 32
+  }
+}
