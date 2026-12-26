@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "parent": "ceb2e10b42e6e1f7947a3b9ffd28746d72bfcbd5",
+  "protocol": "H2_CONFIRMATORY_DRAFT.md",
+  "freeze": "eligibility/freeze.json",
+  "cutoff": "2024-01-01",
+  "end_exclusive": "2026-07-01",
+  "match_arcsec": 1.5,
+  "horizon": 90,
+  "primary": [
+    25,
+    25,
+    12
+  ],
+  "secondary": [
+    [
+      10,
+      10,
+      5
+    ],
+    [
+      50,
+      50,
+      25
+    ]
+  ],
+  "arms": [
+    "P0",
+    "SP",
+    "H1",
+    "H2",
+    "H3",
+    "combined",
+    "SPcuts"
+  ],
+  "conditional": [
+    "published",
+    "nested"
+  ],
+  "SP_seed": 42,
+  "host_seed": 82037,
+  "SPdraws": 1000,
+  "comparison_priority": [
+    "SP",
+    "SPcuts",
+    "nested"
+  ],
+  "development_metric": "K25 pooled Ibc on equal windows, first on ties",
+  "external": "Zenodo 10798425, released fold, require pre-2024 training",
+  "testing": [
+    "P0 enrichment Wilson joint lower >5",
+    "P0 - matched SP best total Ibc",
+    "H1,H2,H3 minus P0 total Ibc, Holm"
+  ],
+  "bootstrap": 20000,
+  "seed": 1472026,
+  "power_seed": 1472027,
+  "power_draws": 100000,
+  "shrinkage": 0.5,
+  "alpha": 0.05
+}

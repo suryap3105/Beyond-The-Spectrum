@@ -1,0 +1,37 @@
+{
+  "a": {
+    "estimate": 8.706865936667652,
+    "lower": 5.047199436350631,
+    "passed": true,
+    "upper": 13.928659914669042
+  },
+  "b": {
+    "arm": "nested",
+    "delta": 4,
+    "lower": -4.0,
+    "open": true,
+    "p": 0.3873806309684516,
+    "passed": false,
+    "upper": 12.0
+  },
+  "c": {
+    "confirmatory": false,
+    "open": true,
+    "tests": {
+      "H1": {
+        "p": null
+      },
+      "H2": {
+        "p": null
+      },
+      "H3": {
+        "delta": -3,
+        "holm": 1,
+        "lower": -12.0,
+        "p": 0.5072246387680616,
+        "passed": false,
+        "upper": 5.0
+      }
+    }
+  }
+}

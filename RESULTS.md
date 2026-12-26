@@ -1,62 +1,53 @@
-# Host development · H0 to H3
+# Chronological confirmation
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/009-host-dev) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/008-confirmation) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 76 · H0 · Initial host design stopped
+### 81 · Comparator fairness amendment
 
-Coordinate-only associations with SDSS DR14 and 2MRS had different missingness patterns in training and development. The direction of Ibc versus IIb availability reversed. The project stopped that design because missingness could encode selection.
+The development input audit found 83 calendar-truncated prefixes. Among 2,681 verified identical prefixes with 99 Ibc, P0′ found 37 in 75 reviews, nested Superphot+ 24, SVI 22 and cut-restricted SVI 20. Nested sampling became the matched opponent before confirmation. The two full matched models trained on the same 893 supported parents as P0′. The cut-restricted arm used 301. One externally released no-redshift fold was evaluated separately.
 
-### 77 · H0b · PS1-STRM
+### 82 · Identity clearance and prespecified test
 
-The revised footprint covered 3,643 of 3,688 fields. The algorithm associated 3,102 events, flagged 232 ambiguous matches and found 272 unresolved sizes, 37 without a match and 45 without field evidence. Two 25-arcsecond shifts gave 654 and 641 associations. Missingness plus season yielded AUC 0.467 [0.412, 0.523]. The association gap was −1.98 points versus IIb and −7.70 versus Ia. All four registered checks passed, with a measurable residual Ia gap.
+The original 2,900 candidates lost 843 G7-linked identities, 833 from 2024 and ten from 2025, plus 28 ambiguities. The final periods held 452, 1,218 and 359 parents, with 29, 62 and 18 Ibc. The 2024 extraction differed. The three budgets were 25, 25 and 12. The prior prevalence implied 78.55 expected Ibc and a 62–96 prediction interval. There were 109. Approximate conditional comparative power was 12.47%.
 
-### 78 · Time safety and host definitions
+### 83 · Primary chronological result
 
-PS1 imaging predated the events. The catalogue release on 8 October 2020 was later than all 2017–2019 training events. Retrospective training was authorized with that disclosure. Later features required prior release, and only individually dated pre-event galaxy spectroscopy could supersede photometric redshifts. Of 73 matched pairs, 32 hosts had smaller normalized photo-z errors. Catalogue training overlap could not be excluded.
+P0′ returned 10, 13 and 6 Ibc across the three periods. Pooled yield was 29 in 62, precision 46.77% [34.91%, 59.02%], recall 26.61% [19.21%, 35.59%] and enrichment 8.71× [5.05×, 13.93×]. The unrounded lower bound of 5.0472 narrowly exceeded the registered 5× criterion. No period separately cleared it. P0′ admitted 108 of 109 Ibc, had physical score support for 102 admitted Ibc and left 73 below capacity.
 
-### 79 · The five development arms
+### 84 · Seven frozen rankings
 
-P0′ was the fixed reference. SP+ used local stochastic variational inference, abbreviated SVI. H1 added host redshift, absolute magnitude and uncertainties. H2 added colour, luminosity proxy, normalized offset and missingness. H3 averaged P0′ and SVI rank percentiles. On 2021–2023 at 25 reviews per year, their respective Ibc counts were 39, 23, 40, 39 and 35. H3 filled 74 slots. H1 and H2 gains against P0′ included zero.
-
-### 80 · Random folds versus chronology
-
-On the same 2021–2023 parents, ungated average precision for P0′ was 0.460 with pooled random folds and 0.409 with chronological training. SVI scored 0.311 and 0.228. Random folds included contemporary examples and a larger training population. The difference cannot be assigned to time ordering alone.
+At the primary capacity, matched nested returned 25 of 62, released Superphot+ 29, SVI 15, cut-restricted SVI 20, historical combined ranking 24 and H3 26 of 59 filled. P0′ versus nested was +4 Ibc [−4, +12], p = 0.3874. No superiority claim passed. At total budgets of 25, 62 and 125, P0′ found 14, 29 and 46. Released Superphot+ found 13, 29 and 41. Nested found 10, 25 and 39. SVI found 6, 15 and 32.
 
 ## Files added at this stage
 
-* [`host_dev/AB_CONFIG.json`](host_dev/AB_CONFIG.json)
-* [`host_dev/H0B.sql`](host_dev/H0B.sql)
-* [`host_dev/H0_CONFIG.json`](host_dev/H0_CONFIG.json)
-* [`host_dev/H1_CONFIG.json`](host_dev/H1_CONFIG.json)
-* [`host_dev/a_cv.py`](host_dev/a_cv.py)
-* [`host_dev/a_input.py`](host_dev/a_input.py)
-* [`host_dev/a_results.py`](host_dev/a_results.py)
-* [`host_dev/a_spp.py`](host_dev/a_spp.py)
-* [`host_dev/a_svi.py`](host_dev/a_svi.py)
-* [`host_dev/ab.py`](host_dev/ab.py)
-* [`host_dev/audit.py`](host_dev/audit.py)
-* [`host_dev/b_audit.py`](host_dev/b_audit.py)
-* [`host_dev/b_match.py`](host_dev/b_match.py)
-* [`host_dev/catalogue.py`](host_dev/catalogue.py)
-* [`host_dev/closeout.py`](host_dev/closeout.py)
-* [`host_dev/fetch.py`](host_dev/fetch.py)
-* [`host_dev/host.py`](host_dev/host.py)
-* [`host_dev/host_fit.py`](host_dev/host_fit.py)
-* [`host_dev/host_results.py`](host_dev/host_results.py)
-* [`host_dev/host_results/summary.csv`](host_dev/host_results/summary.csv)
-* [`host_dev/match.py`](host_dev/match.py)
-* [`host_dev/photo_screen.py`](host_dev/photo_screen.py)
-* [`host_dev/prefix.py`](host_dev/prefix.py)
-* [`host_dev/probe.py`](host_dev/probe.py)
-* [`host_dev/render_ab.py`](host_dev/render_ab.py)
-* [`host_dev/roster.py`](host_dev/roster.py)
-* [`host_dev/sample_check.py`](host_dev/sample_check.py)
-* [`host_dev/schema.py`](host_dev/schema.py)
-* [`host_dev/spp_bridge.py`](host_dev/spp_bridge.py)
-* [`host_dev/tables.py`](host_dev/tables.py)
-* [`host_dev/verify.py`](host_dev/verify.py)
-* [`host_dev/verify_ab.py`](host_dev/verify_ab.py)
+* [`host_dev/confirmation/CONFIG.json`](host_dev/confirmation/CONFIG.json)
+* [`host_dev/confirmation/analyze.py`](host_dev/confirmation/analyze.py)
+* [`host_dev/confirmation/clear.py`](host_dev/confirmation/clear.py)
+* [`host_dev/confirmation/cuts.py`](host_dev/confirmation/cuts.py)
+* [`host_dev/confirmation/hosts.py`](host_dev/confirmation/hosts.py)
+* [`host_dev/confirmation/hosts.sql`](host_dev/confirmation/hosts.sql)
+* [`host_dev/confirmation/jobs.py`](host_dev/confirmation/jobs.py)
+* [`host_dev/confirmation/lock.py`](host_dev/confirmation/lock.py)
+* [`host_dev/confirmation/nested.py`](host_dev/confirmation/nested.py)
+* [`host_dev/confirmation/overlap.py`](host_dev/confirmation/overlap.py)
+* [`host_dev/confirmation/physical.py`](host_dev/confirmation/physical.py)
+* [`host_dev/confirmation/power.py`](host_dev/confirmation/power.py)
+* [`host_dev/confirmation/prefixes.py`](host_dev/confirmation/prefixes.py)
+* [`host_dev/confirmation/public.yaml`](host_dev/confirmation/public.yaml)
+* [`host_dev/confirmation/release.py`](host_dev/confirmation/release.py)
+* [`host_dev/confirmation/report.py`](host_dev/confirmation/report.py)
+* [`host_dev/confirmation/results/availability.csv`](host_dev/confirmation/results/availability.csv)
+* [`host_dev/confirmation/results/paired.csv`](host_dev/confirmation/results/paired.csv)
+* [`host_dev/confirmation/results/population.csv`](host_dev/confirmation/results/population.csv)
+* [`host_dev/confirmation/results/queues.csv`](host_dev/confirmation/results/queues.csv)
+* [`host_dev/confirmation/results/testing.json`](host_dev/confirmation/results/testing.json)
+* [`host_dev/confirmation/select.py`](host_dev/confirmation/select.py)
+* [`host_dev/confirmation/sp_score.py`](host_dev/confirmation/sp_score.py)
+* [`host_dev/confirmation/svi.py`](host_dev/confirmation/svi.py)
+* [`host_dev/confirmation/train.py`](host_dev/confirmation/train.py)
+* [`host_dev/confirmation/truth.py`](host_dev/confirmation/truth.py)
+* [`host_dev/confirmation/verify.py`](host_dev/confirmation/verify.py)
