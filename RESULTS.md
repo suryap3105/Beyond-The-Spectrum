@@ -1,35 +1,31 @@
-# PHASE V9.8 · Forced photometry
+# PHASE V9.9 · Boundary correction
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/080-phase-v9.8) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/079-phase-v9.9) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 14 · V9.8 · Forced photometry
+### 15 · V9.9 · Boundary correction
 
-Signed public forced flux, posterior fits and physical features increased eligible labelled coverage from 1,192 to 1,583 parents and from 53 to 86 Ibc. Only ordinary loss and false-positive rate replicated. The original 100-positive target remained unmet.
+Separate chronological fitting, calibration and threshold roles were introduced. Training used 3,075 parents. A half-strength II–Ibc correction survived selection. Posterior, prior, subtype, signed-flux and Ia-boundary changes did not. On already opened later outcomes the false-call count fell from 36 to 14, with 14 Ibc recovered versus 16 before.
 
 ## Files added at this stage
 
-* [`scripts/predict_ztf_v98.py`](scripts/predict_ztf_v98.py)
-* [`scripts/run_ztf_v98.py`](scripts/run_ztf_v98.py)
-* [`scripts/v98_acquire.py`](scripts/v98_acquire.py)
-* [`scripts/v98_bank.py`](scripts/v98_bank.py)
-* [`scripts/v98_curves.py`](scripts/v98_curves.py)
-* [`scripts/v98_encoder.py`](scripts/v98_encoder.py)
-* [`scripts/v98_features.py`](scripts/v98_features.py)
-* [`scripts/v98_fit.py`](scripts/v98_fit.py)
-* [`scripts/v98_forced.py`](scripts/v98_forced.py)
-* [`scripts/v98_frontier.py`](scripts/v98_frontier.py)
-* [`scripts/v98_heads.py`](scripts/v98_heads.py)
-* [`scripts/v98_hosts.py`](scripts/v98_hosts.py)
-* [`scripts/v98_legacy.py`](scripts/v98_legacy.py)
-* [`scripts/v98_objectives.py`](scripts/v98_objectives.py)
-* [`scripts/v98_packets.py`](scripts/v98_packets.py)
-* [`scripts/v98_posterior.py`](scripts/v98_posterior.py)
-* [`scripts/v98_protocol.py`](scripts/v98_protocol.py)
-* [`scripts/v98_seal.py`](scripts/v98_seal.py)
-* [`scripts/v98_shape.py`](scripts/v98_shape.py)
-* [`scripts/v98_split.py`](scripts/v98_split.py)
-* [`scripts/v98_superphot.py`](scripts/v98_superphot.py)
+* [`scripts/predict_ztf_v99.py`](scripts/predict_ztf_v99.py)
+* [`scripts/report_ztf_v99.py`](scripts/report_ztf_v99.py)
+* [`scripts/v99_acquire.py`](scripts/v99_acquire.py)
+* [`scripts/v99_calibration.py`](scripts/v99_calibration.py)
+* [`scripts/v99_censored.py`](scripts/v99_censored.py)
+* [`scripts/v99_failure_audit.py`](scripts/v99_failure_audit.py)
+* [`scripts/v99_frontier.py`](scripts/v99_frontier.py)
+* [`scripts/v99_fusion.py`](scripts/v99_fusion.py)
+* [`scripts/v99_heads.py`](scripts/v99_heads.py)
+* [`scripts/v99_phase_clock.py`](scripts/v99_phase_clock.py)
+* [`scripts/v99_photometry.py`](scripts/v99_photometry.py)
+* [`scripts/v99_posterior.py`](scripts/v99_posterior.py)
+* [`scripts/v99_protocol.py`](scripts/v99_protocol.py)
+* [`scripts/v99_reconcile.py`](scripts/v99_reconcile.py)
+* [`scripts/v99_study.py`](scripts/v99_study.py)
+* [`scripts/v99_temporal_split.py`](scripts/v99_temporal_split.py)
+* [`scripts/verify_ztf_v99.py`](scripts/verify_ztf_v99.py)
