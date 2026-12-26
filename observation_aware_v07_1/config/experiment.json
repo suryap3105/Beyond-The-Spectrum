@@ -1,0 +1,64 @@
+{
+  "V11": false,
+  "baseline_commit": "3d40dd04fb652d5817d95562b381f51e01e16da1",
+  "change_thresholds": false,
+  "frozen": {
+    "V11": "closed",
+    "alternative_unspecified_minimum": 0,
+    "approval": false,
+    "arms": [
+      "H",
+      "B"
+    ],
+    "calibration_Ibc": 1,
+    "calibration_error": 0.01,
+    "calibration_negatives": 1500,
+    "ceiling": [
+      32,
+      1410
+    ],
+    "family_error": 0.05,
+    "inference": "host Chernoff bounds under independent known hosts, frozen calibration and fixed composition",
+    "losses": 0,
+    "maximum_scope": "one registered survey design and cadence regime",
+    "min_gain": 0.05,
+    "min_precision": 0.7,
+    "minimum_negatives": 2200,
+    "minimum_positives": 100,
+    "negative_types": [
+      "normal",
+      "91bg",
+      "peculiar_Ia",
+      "normal_II",
+      "IIb",
+      "IIn",
+      "other_CC"
+    ],
+    "operator": ">",
+    "paired": "simultaneous gain lower and loss upper bounds, overall and ordinary",
+    "positive_minima": {
+      "Ib": 30,
+      "Ibc_unspecified": 15,
+      "Ibn": 10,
+      "Ic": 30,
+      "Ic_BL": 15
+    },
+    "prior": 0.083,
+    "qualification_error": 0.04,
+    "registration": false,
+    "selected_alternative": false,
+    "status": "unapproved_design_only",
+    "target": [
+      1,
+      100
+    ],
+    "training": false,
+    "unknown": "adversarial mixture plus maximum possible cluster size",
+    "upstream": "76def5fe91c8682c0066977ed37a3c62c9326903d63bcf01be5949717c5266f3",
+    "version": "1.0.2"
+  },
+  "protocol_hash": "5646ac7f1c3ba314828ecac9033af66c065eddd4abd1ad71cb615e7e16c84872",
+  "release": "OANet-0.7.1",
+  "snapshot_utc": "2026-12-20T14:11:42+00:00",
+  "training": false
+}

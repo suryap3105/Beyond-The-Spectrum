@@ -1,0 +1,20 @@
+{
+  "classes": [
+    "ORDINARY_IB",
+    "IC",
+    "IC_BL",
+    "IBN",
+    "IIB",
+    "OTHER_CC",
+    "IB_IC_UNSPECIFIED",
+    "INDETERMINATE"
+  ],
+  "features": [
+    "HeI_5876",
+    "HeI_6678",
+    "HeI_7065"
+  ],
+  "reads": 2,
+  "roster": {},
+  "third_on_conflict": true
+}

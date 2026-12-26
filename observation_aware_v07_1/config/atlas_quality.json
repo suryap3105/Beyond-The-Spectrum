@@ -1,0 +1,21 @@
+{
+  "bands": [
+    "c",
+    "o"
+  ],
+  "chi_max": 10,
+  "chi_min": 0,
+  "max_duJy": 160,
+  "native_err": 0,
+  "radius_arcsec": 1,
+  "unresolved": [
+    "",
+    "-",
+    "unknown",
+    "nan",
+    "none",
+    "null",
+    "0"
+  ],
+  "version": "atlas-0.7.1"
+}

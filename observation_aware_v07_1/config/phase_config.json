@@ -1,0 +1,37 @@
+{
+  "baseline": [
+    [
+      -220,
+      -20
+    ],
+    [
+      500,
+      700
+    ]
+  ],
+  "baselines": [
+    "constant",
+    "linear",
+    "quadratic_drift"
+  ],
+  "draws": 160,
+  "interval": [
+    -20,
+    60
+  ],
+  "knots": [
+    -5,
+    10,
+    25,
+    40
+  ],
+  "models": [
+    "quadratic",
+    "spline",
+    "asymmetric"
+  ],
+  "seed": 71273,
+  "time_stress_days": 0.5,
+  "version": "phase-0.7.1",
+  "z_stress": 0.005
+}

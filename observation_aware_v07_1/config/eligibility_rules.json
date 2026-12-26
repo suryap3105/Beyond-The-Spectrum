@@ -1,0 +1,44 @@
+{
+  "allocation": "Frozen signed window assignment only. Reserve unallocated eligible components.",
+  "gates": [
+    "identity",
+    "classification",
+    "spectroscopy",
+    "photometry",
+    "host",
+    "independence",
+    "statistics",
+    "recruitment",
+    "authorization"
+  ],
+  "minimum": {
+    "calibration_negatives": 1500,
+    "calibration_positive": 1,
+    "clear": 0,
+    "disjoint_parents_required": 3801,
+    "evaluation_negatives": 2200,
+    "evaluation_positives": 100,
+    "forecast": null,
+    "identified": false,
+    "negative_coverage": [
+      "normal",
+      "91bg",
+      "peculiar_Ia",
+      "normal_II",
+      "IIb",
+      "IIn",
+      "other_CC"
+    ],
+    "positive_floors": {
+      "Ib": 30,
+      "Ibc_unspecified": 15,
+      "Ibn": 10,
+      "Ic": 30,
+      "Ic_BL": 15
+    },
+    "qualified": 0,
+    "reason": "No independent identities or approvals. Conditional retention beyond zero denominators cannot be estimated.",
+    "stage3_candidates": 1509
+  },
+  "reviewer_keys": {}
+}

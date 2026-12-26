@@ -1,0 +1,23 @@
+{
+  "connect": [
+    "SAME_REFERENCE_IMAGE",
+    "SAME_SCIENCE_IMAGE",
+    "SAME_TEMPLATE",
+    "SAME_CALIBRATION_GROUP",
+    "SAME_PUBLISHED_MEASUREMENT",
+    "SAME_EVENT_ALIAS"
+  ],
+  "required": [
+    "reference",
+    "calibration",
+    "identity",
+    "population"
+  ],
+  "screen": [
+    "SAME_HOST_ENVIRONMENT",
+    "SAME_PIPELINE_VERSION",
+    "SAME_OBSERVATION_NIGHT",
+    "SAME_PROCESSING_BATCH",
+    "SAME_CATALOGUE"
+  ]
+}
