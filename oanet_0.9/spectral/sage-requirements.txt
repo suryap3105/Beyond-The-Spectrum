@@ -1,0 +1,7 @@
+snid-sage==1.2.5
+h5py==3.14.0
+platformdirs==4.4.0
+astropy==7.1.1
+astropy-iers-data==0.2026.12.21.0.35.56
+pyerfa==2.0.1.5
+pyyaml==6.0.5

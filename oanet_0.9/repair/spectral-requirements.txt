@@ -1,0 +1,6 @@
+ngsf==0.0.2
+PyAstronomy==0.25.0
+extinction==0.4.10
+quantities==0.17.0
+bidict==0.24.1
+six==1.17.0
