@@ -1,24 +1,31 @@
-# V10.4J · Decision rules
+# V10.1K–2K · Balancing
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/051-v104j) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/050-v101-102k) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 28 · I–J · Deferral, paired colours and hierarchy
+### 29 · K–L · Balancing and synthesis
 
-An expected-information schedule removed four false alerts at the cost of two Ibc. A guarded version fell back to the five-day control. The J colour specialist added one at fixed thresholds but still found nine in 21 reviews. Restricting training to complete colours proved unhelpful. A hierarchy added one broad-lined Ic and five false alerts.
+Additional real measurements gave the strongest ranking benefit. Exact resampling did not give a reproducible gain. Synthetic balancing reduced false calls at one threshold with no extra Ibc. Across 136 approaches, 69 sparse Ibc were never detected and 45 were always classified as Ia.
 
 ## Files added at this stage
 
-* [`v104j/analyze_l.py`](v104j/analyze_l.py)
-* [`v104j/audit_l.py`](v104j/audit_l.py)
-* [`v104j/base_l.py`](v104j/base_l.py)
-* [`v104j/diagnose_l.py`](v104j/diagnose_l.py)
-* [`v104j/learn_l.py`](v104j/learn_l.py)
-* [`v104j/metrics.csv`](v104j/metrics.csv)
-* [`v104j/policy_l.py`](v104j/policy_l.py)
-* [`v104j/recheck_l.py`](v104j/recheck_l.py)
-* [`v104j/referral_l.py`](v104j/referral_l.py)
-* [`v104j/run.py`](v104j/run.py)
+* [`v101_102k/acquire_m.py`](v101_102k/acquire_m.py)
+* [`v101_102k/analyze_m.py`](v101_102k/analyze_m.py)
+* [`v101_102k/archives_m.py`](v101_102k/archives_m.py)
+* [`v101_102k/augment_m.py`](v101_102k/augment_m.py)
+* [`v101_102k/base_m.py`](v101_102k/base_m.py)
+* [`v101_102k/budget_m.py`](v101_102k/budget_m.py)
+* [`v101_102k/decision_m.py`](v101_102k/decision_m.py)
+* [`v101_102k/fetch_m.py`](v101_102k/fetch_m.py)
+* [`v101_102k/follow_m.py`](v101_102k/follow_m.py)
+* [`v101_102k/guard_m.py`](v101_102k/guard_m.py)
+* [`v101_102k/host_m.py`](v101_102k/host_m.py)
+* [`v101_102k/math_m.py`](v101_102k/math_m.py)
+* [`v101_102k/metrics.csv`](v101_102k/metrics.csv)
+* [`v101_102k/refine_m.py`](v101_102k/refine_m.py)
+* [`v101_102k/results_m.py`](v101_102k/results_m.py)
+* [`v101_102k/run.py`](v101_102k/run.py)
+* [`v101_102k/views_m.py`](v101_102k/views_m.py)
