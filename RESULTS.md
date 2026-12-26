@@ -1,21 +1,27 @@
-# OANet 0.1 · Pilot
+# OANet 0.2 · Transfer
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/031-observation-aware-v01) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/030-observation-aware-v02) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 39 · 0.1 · Hierarchical pilot
+### 40 · 0.2–0.3 · Real-data transfer
 
-Paired dense and degraded views trained shape and evolution specialists. The hierarchy multiplied the probability of core collapse by the conditional probability of Ibc. Screening 168 CSP-I and 585 SDSS-II entries left four and 103 controls respectively, with no eligible new Ibc. The specialist combination exceeded the false-alert allowance in all three SDSS-II tests. Real Ibc sensitivity was unmeasurable.
+Acquisition and diagnostic replay produced no eligible training parents. Archive reconciliation identified two preliminary literature Ic candidates, including a spectral conflict, and no clear ordinary Ib. Neither release justified a new training fit.
 
 ## Files added at this stage
 
-* [`observation_aware_v01/intake.py`](observation_aware_v01/intake.py)
-* [`observation_aware_v01/network.py`](observation_aware_v01/network.py)
-* [`observation_aware_v01/pilot.py`](observation_aware_v01/pilot.py)
-* [`observation_aware_v01/results/metrics.csv`](observation_aware_v01/results/metrics.csv)
-* [`observation_aware_v01/sdss.py`](observation_aware_v01/sdss.py)
-* [`observation_aware_v01/verify.py`](observation_aware_v01/verify.py)
-* [`observation_aware_v01/views.py`](observation_aware_v01/views.py)
+* [`observation_aware_v02/bank.py`](observation_aware_v02/bank.py)
+* [`observation_aware_v02/fetch.py`](observation_aware_v02/fetch.py)
+* [`observation_aware_v02/ledger.py`](observation_aware_v02/ledger.py)
+* [`observation_aware_v02/native_views.py`](observation_aware_v02/native_views.py)
+* [`observation_aware_v02/paired.py`](observation_aware_v02/paired.py)
+* [`observation_aware_v02/qualification_audit/boundary.py`](observation_aware_v02/qualification_audit/boundary.py)
+* [`observation_aware_v02/qualification_audit/check.py`](observation_aware_v02/qualification_audit/check.py)
+* [`observation_aware_v02/qualification_audit/floors.py`](observation_aware_v02/qualification_audit/floors.py)
+* [`observation_aware_v02/qualification_audit/stress.py`](observation_aware_v02/qualification_audit/stress.py)
+* [`observation_aware_v02/qualification_audit/windows.py`](observation_aware_v02/qualification_audit/windows.py)
+* [`observation_aware_v02/replay.py`](observation_aware_v02/replay.py)
+* [`observation_aware_v02/screen.py`](observation_aware_v02/screen.py)
+* [`observation_aware_v02/supplement.py`](observation_aware_v02/supplement.py)
