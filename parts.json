@@ -1,0 +1,187 @@
+[
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0001",
+    "bytes": 268435456,
+    "sha256": "6a087ff9ed9a9f94397404c344e84e64e97a15408f206717df62106007f55c29"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0002",
+    "bytes": 268435456,
+    "sha256": "5dfeccfb70006ad318229c680e640256916fb39082e60aa975a2fd0e8fe5a0d3"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0003",
+    "bytes": 268435456,
+    "sha256": "543bb8fbfdf2c2ed163cb1f7a68da27e22984e5d197ab3d1d4150e9185633928"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0004",
+    "bytes": 268435456,
+    "sha256": "72fb3e0c1269fff09b8ef53c6bcbc2878a9564b07115e492a55fbb4c2a26aadb"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0005",
+    "bytes": 268435456,
+    "sha256": "6e5aaa1fa6b40452bd7a76226249f4b4bb6b31aad01e616a3ebc99cc837f76e6"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0006",
+    "bytes": 268435456,
+    "sha256": "430e3812962444849dd7ad85e009a1ccd41d74483c34814c75e9958c248a75a9"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0007",
+    "bytes": 268435456,
+    "sha256": "3bf7f4ff0f9e1e768fa0e8a7898b58a248cf533575c1db5e5ea3f6193cee1c50"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0008",
+    "bytes": 268435456,
+    "sha256": "d0258d8d5863f56828644b0219b53ef638052bc92db1c58786a433a175f9bc94"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0009",
+    "bytes": 268435456,
+    "sha256": "aa30da7543b8ae4cd66cb5caffaf3de462d5175997e93fe443fae50c79366a41"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0010",
+    "bytes": 268435456,
+    "sha256": "4d382800bc6ef47960de8106dbe195babd3693531aeff549d1158eff3df210a2"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0011",
+    "bytes": 268435456,
+    "sha256": "83e25f80ed8ba4361e435913463e8e985b6b343c1dcb0e65323952bea704fa12"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0012",
+    "bytes": 268435456,
+    "sha256": "0e9a19c6037d9c98c0b6c24477521bcfd5ec38f3402127d5a79bcf1633390f66"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0013",
+    "bytes": 268435456,
+    "sha256": "5ab31ae29b1bec854d4c19822b2c251d05211b4222c97f1f67e4e94d78e6e011"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0014",
+    "bytes": 268435456,
+    "sha256": "7cb4d4194df2baa03a5a8b3d1c45d795d41d58aca197d39727739b61694420a1"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0015",
+    "bytes": 268435456,
+    "sha256": "543159d47b4282d793b5f9f4d9b51cb9a6955af7352b312ba6de29abeac40d47"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0016",
+    "bytes": 268435456,
+    "sha256": "d15dd25072ccf316072254dd568af35cfb162a39beeecf38625fb4462bf5924c"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0017",
+    "bytes": 268435456,
+    "sha256": "ded828a259884d0bb1d4fcc496a2ab85b65ba35924b31b79f6ccc32df50798b5"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0018",
+    "bytes": 268435456,
+    "sha256": "31d458760014e06ad854cdd59d236e0d6bd8a792458e1cd04037ca0acbad8f57"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0019",
+    "bytes": 268435456,
+    "sha256": "1900279c0e5a084effe93b263f5fab81d5074785d3bcd91bc7cf9bcd774f48f6"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0020",
+    "bytes": 268435456,
+    "sha256": "c3d689e6e40e41b0bd239d60b977deb622c9a874ff6179900cba6f2cd62a035f"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0021",
+    "bytes": 268435456,
+    "sha256": "b62e4520ae6ed74c6747ae07beebc1ac0b01d71e91441aea2b81ae89fb3083fc"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0022",
+    "bytes": 268435456,
+    "sha256": "0d0c3007568edaa4a7668ea9eecee7b30a587b7ef4fa066b3561f9deba334a96"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0023",
+    "bytes": 268435456,
+    "sha256": "7e036773ac705319525abd18985e4ef7284e64d01dafc1ff30ffe87c6ec7779e"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0024",
+    "bytes": 268435456,
+    "sha256": "52a0c94c7442b6b23f0228ab1ab57935c84a956ff70e8400f5cfcdf52a7f8ce3"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0025",
+    "bytes": 268435456,
+    "sha256": "2e1afb35dd6406499a844387ef66e2965e4aff076bfc8b58a9dda94f830caa7a"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0026",
+    "bytes": 268435456,
+    "sha256": "56ae74454fa4ee95d97d25cbaedb5401e8bd7d740fb574a96de0909d0db498d0"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0027",
+    "bytes": 268435456,
+    "sha256": "b2896e6c1032ffe7b353bc7f0576d9616c0c2766f5b0b90a64cb0d5445046970"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0028",
+    "bytes": 268435456,
+    "sha256": "40f24e7fc817d3406ab707a1c1ea2e68bf4739a50b4c238a2e62875a58e2a272"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0029",
+    "bytes": 268435456,
+    "sha256": "defa5fe0b19fa4400db109337af39c3f67fc6ffc74ed6edb84986cc4eff4b424"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0030",
+    "bytes": 268435456,
+    "sha256": "b5905264d86735db4e635a6f5524f1d70c818dcd5049aa27cf0d3ac3b61cfd84"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0031",
+    "bytes": 268435456,
+    "sha256": "c1021ebba9d06c76fb5ceede908fba6dbf901d06eb218549bbbb9f6b74562610"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0032",
+    "bytes": 268435456,
+    "sha256": "8543c2236e38bd36ca1f324d73e9dd03b9deea98ec5975db0143344200e7c9ed"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0033",
+    "bytes": 268435456,
+    "sha256": "eb5358f209f26ec2489875558bb3f7ac9252ae87426ce12a487cb46a30eedc45"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0034",
+    "bytes": 268435456,
+    "sha256": "1590f5500f664f96cc1a1ee26dbb9334606186ba323a6a8c5bf6a752ce8d8600"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0035",
+    "bytes": 268435456,
+    "sha256": "658b0f016d315ce7113b793d642e95fc29603caad34b867fd158ec91100e0094"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0036",
+    "bytes": 268435456,
+    "sha256": "451b371246bf4d17c2c9fe3f421fe1b9b985d56026b5d34b791a548fcb6e81c0"
+  },
+  {
+    "path": "parts/sct-rdt.tar.zst.age.0037",
+    "bytes": 10203258,
+    "sha256": "ac00c4b0597a6b390678dbb74ce79f1ab6024eea6558d2993a922176ff1461a6"
+  }
+]
