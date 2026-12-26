@@ -1,6 +1,6 @@
-# OANet 0.4 · Eligibility
+# OANet 0.5 · Evidence resolution
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/028-observation-aware-v04) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/027-observation-aware-v05) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,14 +12,9 @@ The 28 screened cases included 11 historical leads, 15 ordinary-Ib leads and two
 
 ## Files added at this stage
 
-* [`observation_aware_v04/base4.py`](observation_aware_v04/base4.py)
-* [`observation_aware_v04/collect.py`](observation_aware_v04/collect.py)
-* [`observation_aware_v04/coverage.py`](observation_aware_v04/coverage.py)
-* [`observation_aware_v04/decisions.py`](observation_aware_v04/decisions.py)
-* [`observation_aware_v04/evidence.py`](observation_aware_v04/evidence.py)
-* [`observation_aware_v04/joint.py`](observation_aware_v04/joint.py)
-* [`observation_aware_v04/packets.py`](observation_aware_v04/packets.py)
-* [`observation_aware_v04/replay.py`](observation_aware_v04/replay.py)
-* [`observation_aware_v04/search_ib.py`](observation_aware_v04/search_ib.py)
-* [`observation_aware_v04/sign_reader.py`](observation_aware_v04/sign_reader.py)
-* [`observation_aware_v04/test_decisions.py`](observation_aware_v04/test_decisions.py)
+* [`observation_aware_v05/challenge.py`](observation_aware_v05/challenge.py)
+* [`observation_aware_v05/review5.py`](observation_aware_v05/review5.py)
+* [`observation_aware_v05/robust5.py`](observation_aware_v05/robust5.py)
+* [`observation_aware_v05/spectra5.py`](observation_aware_v05/spectra5.py)
+* [`observation_aware_v05/stats5.py`](observation_aware_v05/stats5.py)
+* [`observation_aware_v05/test_review5.py`](observation_aware_v05/test_review5.py)
