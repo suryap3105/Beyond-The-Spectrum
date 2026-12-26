@@ -1,6 +1,6 @@
-# V10.1 · Expanded training
+# V10.2 · Physical additions
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/076-v101) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/075-v102) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,19 +12,16 @@ The extra population contained 761 cases including 61 Ibc. AP changed by −0.05
 
 ## Files added at this stage
 
-* [`v101/base.py`](v101/base.py)
-* [`v101/build.py`](v101/build.py)
-* [`v101/channels.py`](v101/channels.py)
-* [`v101/collect.py`](v101/collect.py)
-* [`v101/predict101.py`](v101/predict101.py)
-* [`v101/probes.py`](v101/probes.py)
-* [`v101/refit.py`](v101/refit.py)
-* [`v101/results/metrics.csv`](v101/results/metrics.csv)
-* [`v101/results/paired.csv`](v101/results/paired.csv)
-* [`v101/results/sensitivity.csv`](v101/results/sensitivity.csv)
-* [`v101/review.py`](v101/review.py)
-* [`v101/run.py`](v101/run.py)
-* [`v101/score.py`](v101/score.py)
-* [`v101/sensitivity.py`](v101/sensitivity.py)
-* [`v101/study101.py`](v101/study101.py)
-* [`v101/verify101.py`](v101/verify101.py)
+* [`v102/check102.py`](v102/check102.py)
+* [`v102/common102.py`](v102/common102.py)
+* [`v102/diagnose102.py`](v102/diagnose102.py)
+* [`v102/physical.py`](v102/physical.py)
+* [`v102/predict102.py`](v102/predict102.py)
+* [`v102/refits102.py`](v102/refits102.py)
+* [`v102/report102.py`](v102/report102.py)
+* [`v102/results/metrics.csv`](v102/results/metrics.csv)
+* [`v102/results/paired.csv`](v102/results/paired.csv)
+* [`v102/results/sensitivity.csv`](v102/results/sensitivity.csv)
+* [`v102/run.py`](v102/run.py)
+* [`v102/score102.py`](v102/score102.py)
+* [`v102/study102.py`](v102/study102.py)
