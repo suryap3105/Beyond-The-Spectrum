@@ -1,8 +1,17 @@
-# Third analysis · Sensitivity and replay
+# Before the Spectrum · Subtype recovery and final results
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/002-manuscript-v3) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/001-before-the-spectrum) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
-The exploratory comparison at 62 slots returned 29 Ibc for PR, 20 for the empirical variant, 18 at day 14 and 27 at day 30. The sampler check on 300 objects returned 15 and 16 Ibc at 50 and 200 live points. These are sensitivity estimates. The original frozen decisions remain the reference.
+The physical ranker found **29 Ibc in 62 reviews** in the chronological confirmation. G7 was the last controlled experiment. Subsequent analyses examined failure modes, sensitivity and selection bias with the existing evidence.
+
+| Subtype | Selected | Eligible | Completeness |
+|---|---:|---:|---:|
+| Ib | 3 | 29 | 10.3% |
+| Ic | 16 | 47 | 34.0% |
+| Ic-BL | 8 | 29 | 27.6% |
+| Ib/c | 2 | 4 | 50.0% |
+
+The selected population underrepresents Ib relative to ordinary Ic. The tiny Ib/c sample makes its fraction particularly uncertain. These exploratory counts come from [the source figure table](results/recovery.csv). See the [sensitivity analysis](manuscript_v3/release/results/sensitivity.csv), [chronological queues](host_dev/confirmation/results/queues.csv), [G7 summary](g7_round/release/outcomes/summary.csv) and [error taxonomy](posthoc_audit/tables/taxonomy.csv). Run `python verify_results.py` at the repository root for an offline check.
 
 ## Recorded evidence
 
@@ -12,9 +21,17 @@ The following project milestones retain their original numbering. Some cover adj
 
 P0′ returned 10, 13 and 6 Ibc across the three periods. Pooled yield was 29 in 62, precision 46.77% [34.91%, 59.02%], recall 26.61% [19.21%, 35.59%] and enrichment 8.71× [5.05×, 13.93×]. The unrounded lower bound of 5.0472 narrowly exceeded the registered 5× criterion. No period separately cleared it. P0′ admitted 108 of 109 Ibc, had physical score support for 102 admitted Ibc and left 73 below capacity.
 
+### 84 · Seven frozen rankings
+
+At the primary capacity, matched nested returned 25 of 62, released Superphot+ 29, SVI 15, cut-restricted SVI 20, historical combined ranking 24 and H3 26 of 59 filled. P0′ versus nested was +4 Ibc [−4, +12], p = 0.3874. No superiority claim passed. At total budgets of 25, 62 and 125, P0′ found 14, 29 and 46. Released Superphot+ found 13, 29 and 41. Nested found 10, 25 and 39. SVI found 6, 15 and 32.
+
 ### 88 · Single G7 evaluation
 
 The protocol required a label-blind quality check with ten-percentage-point limits on fit success and admission. Three queues were locked before the single outcome join. One pooled budget of 29 applied to 956 withheld objects with 37 Ibc. C2 found 20, P0′ found 21 and the released Superphot+ fold found 14. C2 precision was 69.0% [50.8%, 82.7%], recall 54.1% [38.4%, 69.0%] and enrichment 17.82× [8.72×, 31.22×]. Both the primary 3× and secondary 5× lower-bound benchmarks passed.
+
+### 89 · Limits of the G7 claim
+
+C2 minus P0′ was −1 [−4, +4], within noise, with no causal explanation. C2 minus the released fold was +6 [+1, +11], descriptive only. G7 required two bands and overlapped development seasons. Earlier aggregate analyses included linked identities and informed the review of ranking, admission and pipeline shift. Registry-only matches covered 28 of 37 Ibc and zero of 919 controls. The chronological result remains primary. Neither study establishes future-season transfer.
 
 ### 90 · Exploratory post hoc audit
 
@@ -22,24 +39,5 @@ The disjoint cohorts contained 2,985 distinct identifiers and 146 Ibc. Rolling p
 
 ## Files added at this stage
 
-* [`manuscript_v3/bibliography.py`](manuscript_v3/bibliography.py)
-* [`manuscript_v3/bundle.py`](manuscript_v3/bundle.py)
-* [`manuscript_v3/compare.py`](manuscript_v3/compare.py)
-* [`manuscript_v3/deliver.py`](manuscript_v3/deliver.py)
-* [`manuscript_v3/displays.py`](manuscript_v3/displays.py)
-* [`manuscript_v3/package.py`](manuscript_v3/package.py)
-* [`manuscript_v3/panels.py`](manuscript_v3/panels.py)
-* [`manuscript_v3/pdf_check.py`](manuscript_v3/pdf_check.py)
-* [`manuscript_v3/release/code/check_release.py`](manuscript_v3/release/code/check_release.py)
-* [`manuscript_v3/release/code/compare_queues.py`](manuscript_v3/release/code/compare_queues.py)
-* [`manuscript_v3/release/code/export_derived.py`](manuscript_v3/release/code/export_derived.py)
-* [`manuscript_v3/release/code/fit_revision.py`](manuscript_v3/release/code/fit_revision.py)
-* [`manuscript_v3/release/code/ns.py`](manuscript_v3/release/code/ns.py)
-* [`manuscript_v3/release/code/replay_fits.py`](manuscript_v3/release/code/replay_fits.py)
-* [`manuscript_v3/release/requirements.txt`](manuscript_v3/release/requirements.txt)
-* [`manuscript_v3/release/results/diagnostics.json`](manuscript_v3/release/results/diagnostics.json)
-* [`manuscript_v3/release/results/sensitivity.csv`](manuscript_v3/release/results/sensitivity.csv)
-* [`manuscript_v3/release/results/subset.csv`](manuscript_v3/release/results/subset.csv)
-* [`manuscript_v3/revision_trace.py`](manuscript_v3/revision_trace.py)
-* [`manuscript_v3/snapshot.py`](manuscript_v3/snapshot.py)
-* [`manuscript_v3/trace.py`](manuscript_v3/trace.py)
+* [`results/recovery.csv`](results/recovery.csv)
+* [`verify_results.py`](verify_results.py)
