@@ -2,7 +2,7 @@
 
 **How many Type Ibc supernovae can a limited follow-up programme recover?** In the primary chronological study, the physical ranker selected **29 Type Ibc events in 62 reviews** from 2,029 ZTF transients. The released Superphot+ model found the same number. A matched nested-sampling refit found 25. The paired confidence interval included zero, so the study did not establish a winner.
 
-[Latest results](https://github.com/suryap3105/sCT-RDT/blob/main/RESULTS.md) · [Branch index](#branch-index) · [Offline check](#offline-check) · [Archive recovery](#archive-recovery) · [Research history](#research-history)
+[Software license](#software-license) · [Latest results](https://github.com/suryap3105/sCT-RDT/blob/main/RESULTS.md) · [Branch index](#branch-index) · [Offline check](#offline-check) · [Archive recovery](#archive-recovery) · [Research history](#research-history)
 
 This archive follows the Scaled Continuous-Time Rotary Damped Transformer (sCT-RDT), PHASE and PHASE-ZTF, the Observation-Aware Evidence Network (OANet), and the later physics-informed prioritization experiments. The last research package is titled *Before the Spectrum — A Physics-Informed Search for Rare Supernovae in Astronomical Surveys*. Some earlier packages use *Ranking the Rare*. The published code and tables describe retrospective research. A review means a model-selected place on a list. The study did not obtain 62 new spectra.
 
@@ -92,9 +92,19 @@ python restore.py --key /path/to/private.agekey --to ../restored-sct
 
 The first invocation checks all encrypted parts and the internal file manifest without extracting. The second recreates the workspace and checks it again. The parts form one age-encrypted Zstandard-compressed tar stream. The restore utility expands duplicate contents to independent files and recreates the internal runtime link. Restore into a private directory and keep credentials and controlled data out of public commits. Use only trusted environments for archived models and serialized Python objects.
 
+## Software license
+
+Copyright © 2026 sCT-RDT contributors.
+
+The original public source code, scripts and software configuration on `main` and the `version/` branches are licensed under the [GNU Affero General Public License, version 3 only](https://github.com/suryap3105/sCT-RDT/blob/main/LICENSE) (`AGPL-3.0-only`). The software comes without warranty to the extent permitted by law.
+
+Commercial use is permitted. If you distribute a modified covered work, you must license it under the same terms and meet the applicable source code requirements. Under section 13, if users interact remotely with your modified version over a network, you must prominently offer those users its corresponding source at no charge.
+
+This software license does not grant rights to research data, results tables, model weights, manuscripts, figures, photographs or the encrypted archive. Third-party materials remain subject to their own terms. The `original/` and `data` branches retain their existing notices.
+
 ## Provenance
 
-The public snapshots contain research code and selected aggregate tables. Files containing embedded object records, private paths, correspondence details, provider data, weights, raw photometry, spectra, private review materials, manuscripts and third-party distributions are retained in the encrypted copy. This limits standalone execution of some historical scripts. Consult the original source notes, release rights review and acknowledgements before redistributing material. No new license, public archive DOI or journal decision is asserted.
+The public snapshots contain research code and selected aggregate tables. Files containing embedded object records, private paths, correspondence details, provider data, weights, raw photometry, spectra, private review materials, manuscripts and third-party distributions are retained in the encrypted copy. This limits standalone execution of some historical scripts. Consult the original source notes, release rights review and acknowledgements before redistributing material. No archive DOI or journal decision is asserted.
 
 The studies drew on PLAsTiCC, YSE, Pan-STARRS, SDSS, DES, CSP, CfA, [ZTF](https://www.ztf.caltech.edu/), [BTS](https://sites.astro.caltech.edu/ztf/bts/), ATLAS, [ALeRCE](https://science.alerce.online/), [Fink](https://fink-broker.org/), [TNS](https://www.wis-tns.org/), [WISeREP](https://www.wiserep.org/) and related references. The comparator is described in the [Superphot+ paper](https://doi.org/10.3847/1538-4357/ad6a4f) and [model release](https://doi.org/10.5281/zenodo.10798425). Dataset versions, pinned inputs and further credits are retained in the experiment records.
 
