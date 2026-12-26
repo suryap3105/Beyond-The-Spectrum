@@ -1,18 +1,21 @@
-# Qualification 1.0.2 · Design
+# OANet 0.1 · Pilot
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/032-v10-n8-qualification-102) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/031-observation-aware-v01) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 38 · Qualification 1.0.0–1.0.2
+### 39 · 0.1 · Hierarchical pilot
 
-The intake and verification infrastructure was prepared with an empty independent registry. Version 1.0.1 corrected calibration, identity and day-90 requirements, with 3 March 2028 the earliest possible start under that separate plan. Version 1.0.2 was a statistical design draft. Neither constituted an independent qualification or an opening of V11.
+Paired dense and degraded views trained shape and evolution specialists. The hierarchy multiplied the probability of core collapse by the conditional probability of Ibc. Screening 168 CSP-I and 585 SDSS-II entries left four and 103 controls respectively, with no eligible new Ibc. The specialist combination exceeded the false-alert allowance in all three SDSS-II tests. Real Ibc sensitivity was unmeasurable.
 
 ## Files added at this stage
 
-* [`v10_n8_qualification_102/design.py`](v10_n8_qualification_102/design.py)
-* [`v10_n8_qualification_102/planning.py`](v10_n8_qualification_102/planning.py)
-* [`v10_n8_qualification_102/protocol.json`](v10_n8_qualification_102/protocol.json)
-* [`v10_n8_qualification_102/test_design.py`](v10_n8_qualification_102/test_design.py)
+* [`observation_aware_v01/intake.py`](observation_aware_v01/intake.py)
+* [`observation_aware_v01/network.py`](observation_aware_v01/network.py)
+* [`observation_aware_v01/pilot.py`](observation_aware_v01/pilot.py)
+* [`observation_aware_v01/results/metrics.csv`](observation_aware_v01/results/metrics.csv)
+* [`observation_aware_v01/sdss.py`](observation_aware_v01/sdss.py)
+* [`observation_aware_v01/verify.py`](observation_aware_v01/verify.py)
+* [`observation_aware_v01/views.py`](observation_aware_v01/views.py)
