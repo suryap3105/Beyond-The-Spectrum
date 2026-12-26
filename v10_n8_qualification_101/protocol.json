@@ -1,0 +1,134 @@
+{
+  "version": "1.0.1",
+  "phase": "V10.N++++++++ closeout",
+  "eligibility_start": "2028-03-03T00:00:00Z",
+  "earliest_mjd": 61833,
+  "followup_days": 90,
+  "delay_days": 2,
+  "cohorts": [
+    "development",
+    "calibration",
+    "qualification"
+  ],
+  "scope": "ZTF",
+  "label_source": "independent spectroscopy",
+  "exclusion_arcsec": null,
+  "primary": "B",
+  "control": "A",
+  "diagnostic": [
+    "C",
+    "D"
+  ],
+  "excluded": [
+    "B_gate",
+    "i_band"
+  ],
+  "rotations": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "weights": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+  ],
+  "aggregation": "arithmetic_mean_final_logits",
+  "seeds": [
+    661020,
+    661039
+  ],
+  "operator": ">",
+  "budgets": {
+    "binding": [
+      32,
+      1410
+    ],
+    "strict": [
+      10,
+      824
+    ],
+    "secondary": [
+      56,
+      1410
+    ]
+  },
+  "primary_budget": "binding",
+  "negative_cut_rule": "descending_rank_floor_n_plus_one_times_target_strict_greater",
+  "minimum_calibration_negatives": 1500,
+  "minimum_calibration_ibc": 1,
+  "minimum_negatives": 2200,
+  "minimum_spectroscopic_ibc": 100,
+  "positive_minima": {
+    "Ib": 30,
+    "Ic": 30,
+    "Ic_BL": 15,
+    "Ibn": 10,
+    "Ibc_unspecified": 15
+  },
+  "negative_types": {
+    "normal": "Ia",
+    "91bg": "Ia",
+    "peculiar_Ia": "Ia",
+    "normal_II": "II",
+    "IIb": "II",
+    "IIn": "II",
+    "other_CC": "other_CC"
+  },
+  "prior": 0.083,
+  "precision_lower_floor": 0.7,
+  "confidence": 0.95,
+  "required_sensitivity_gain": 0.05,
+  "maximum_losses": 0,
+  "minimum_gains_each_ordinary": 1,
+  "paired_alpha": 0.05,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 8041,
+  "ordinary": [
+    "Ib",
+    "Ic"
+  ],
+  "pooled_ordinary_pair_test": true,
+  "require_pauc_improvement": true,
+  "require_fpr_upper": true,
+  "reporting": {
+    "peak_magnitude_split": 19,
+    "mean_gap_days_split": 4,
+    "nights_split": 10,
+    "span_days_split": 30,
+    "coverage": "observer frame from trigger through day 90 inclusive",
+    "counted_bands": [
+      "g",
+      "r"
+    ],
+    "tracking_only": [
+      "i"
+    ]
+  },
+  "gate_scope": "independent_five_rotation binding only",
+  "promotion": "none",
+  "registration": "local design only",
+  "V11": "closed",
+  "calibration_targets": {
+    "binding": [
+      1,
+      100
+    ],
+    "strict": [
+      1,
+      200
+    ],
+    "secondary": [
+      3,
+      200
+    ]
+  },
+  "control_sampling": "complete_consecutive_unweighted",
+  "host_resampling": "paired_host_blocks_with_singletons_for_unknown",
+  "review_arcsec": 3,
+  "overlap_days": 90
+}

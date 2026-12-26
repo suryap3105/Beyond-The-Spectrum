@@ -1,6 +1,6 @@
-# Qualification 1.0.0
+# Qualification 1.0.1
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/034-v10-n8-qualification) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/033-v10-n8-qualification-101) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,12 +12,14 @@ The intake and verification infrastructure was prepared with an empty independen
 
 ## Files added at this stage
 
-* [`v10_n8_qualification/acquire.py`](v10_n8_qualification/acquire.py)
-* [`v10_n8_qualification/audit.py`](v10_n8_qualification/audit.py)
-* [`v10_n8_qualification/frozen.py`](v10_n8_qualification/frozen.py)
-* [`v10_n8_qualification/outcomes.py`](v10_n8_qualification/outcomes.py)
-* [`v10_n8_qualification/protocol.json`](v10_n8_qualification/protocol.json)
-* [`v10_n8_qualification/reconcile.py`](v10_n8_qualification/reconcile.py)
-* [`v10_n8_qualification/rotations.py`](v10_n8_qualification/rotations.py)
-* [`v10_n8_qualification/seal.py`](v10_n8_qualification/seal.py)
-* [`v10_n8_qualification/workflow.py`](v10_n8_qualification/workflow.py)
+* [`v10_n8_qualification_101/acquire.py`](v10_n8_qualification_101/acquire.py)
+* [`v10_n8_qualification_101/clusters.py`](v10_n8_qualification_101/clusters.py)
+* [`v10_n8_qualification_101/frozen.py`](v10_n8_qualification_101/frozen.py)
+* [`v10_n8_qualification_101/host_stress.py`](v10_n8_qualification_101/host_stress.py)
+* [`v10_n8_qualification_101/outcomes.py`](v10_n8_qualification_101/outcomes.py)
+* [`v10_n8_qualification_101/power.py`](v10_n8_qualification_101/power.py)
+* [`v10_n8_qualification_101/protocol.json`](v10_n8_qualification_101/protocol.json)
+* [`v10_n8_qualification_101/reconcile.py`](v10_n8_qualification_101/reconcile.py)
+* [`v10_n8_qualification_101/rotations.py`](v10_n8_qualification_101/rotations.py)
+* [`v10_n8_qualification_101/seal.py`](v10_n8_qualification_101/seal.py)
+* [`v10_n8_qualification_101/workflow.py`](v10_n8_qualification_101/workflow.py)
