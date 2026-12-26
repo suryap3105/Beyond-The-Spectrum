@@ -1,30 +1,24 @@
-# V10.1L–2L · Synthesis
+# V10 · Quantum kernel
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/049-v101-102l) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/048-v10-qml) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 29 · K–L · Balancing and synthesis
+### 30 · Quantum kernel and M · Persistent misses
 
-Additional real measurements gave the strongest ranking benefit. Exact resampling did not give a reproducible gain. Synthetic balancing reduced false calls at one threshold with no extra Ibc. Across 136 approaches, 69 sparse Ibc were never detected and 45 were always classified as Ia.
+A simulated quantum hybrid caught two of the 69, lost four H recoveries and produced 25 false calls against 12. The M study isolated 52 cases for error analysis after accounting for previous detections and referrals. Their referral did not imply automatic recovery. The study tracked displaced identities in 200 initial and 24 exploratory policies.
 
 ## Files added at this stage
 
-* [`v101_102l/analyze_n.py`](v101_102l/analyze_n.py)
-* [`v101_102l/bank_n.py`](v101_102l/bank_n.py)
-* [`v101_102l/base_n.py`](v101_102l/base_n.py)
-* [`v101_102l/calibrate_n.py`](v101_102l/calibrate_n.py)
-* [`v101_102l/classify_n.py`](v101_102l/classify_n.py)
-* [`v101_102l/design_n.py`](v101_102l/design_n.py)
-* [`v101_102l/fallback_n.py`](v101_102l/fallback_n.py)
-* [`v101_102l/grid_n.py`](v101_102l/grid_n.py)
-* [`v101_102l/metrics.csv`](v101_102l/metrics.csv)
-* [`v101_102l/paired.csv`](v101_102l/paired.csv)
-* [`v101_102l/post_n.py`](v101_102l/post_n.py)
-* [`v101_102l/primary_n.py`](v101_102l/primary_n.py)
-* [`v101_102l/run.py`](v101_102l/run.py)
-* [`v101_102l/secondary_n.py`](v101_102l/secondary_n.py)
-* [`v101_102l/timing_n.py`](v101_102l/timing_n.py)
-* [`v101_102l/utility_n.py`](v101_102l/utility_n.py)
+* [`v10_qml/fit.py`](v10_qml/fit.py)
+* [`v10_qml/models.py`](v10_qml/models.py)
+* [`v10_qml/protocol.json`](v10_qml/protocol.json)
+* [`v10_qml/recovery.py`](v10_qml/recovery.py)
+* [`v10_qml/report.py`](v10_qml/report.py)
+* [`v10_qml/requirements.txt`](v10_qml/requirements.txt)
+* [`v10_qml/results/metrics.csv`](v10_qml/results/metrics.csv)
+* [`v10_qml/results/paired.csv`](v10_qml/results/paired.csv)
+* [`v10_qml/run.py`](v10_qml/run.py)
+* [`v10_qml/scores.py`](v10_qml/scores.py)

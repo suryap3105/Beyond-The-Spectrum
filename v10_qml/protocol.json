@@ -1,0 +1,17 @@
+{
+  "study": "sCT-RDT | V10 QML | 2026-12-18",
+  "scope": "Historical development only. No qualification, deployment, tuning on missed identities or synthetic test cases.",
+  "reference": "H sparse, inherited splits and cutoffs. Use L 136 entries only to tag error groups after scoring. Keep the dense predictions frozen for combined evaluation.",
+  "roles": "H features on real training parents including budget-limited dense views. Adjust logits only on supported sparse calibration parents. Choose new cutoffs on disjoint supported sparse threshold parents. One test turn per parent.",
+  "features": ["brightness","snr","span","n","r_col","r_evo","r_g","r_r","r_hue","r_evol","tpeak","phase_sd","w_col","w_evo","w_g","w_r"],
+  "encoding": "Training-only centering and scaling. Zero reliability on missing channels. Impute remaining missing entries with training medians. Clip to +/-3 sigma. Angle = pi/4 times standardized feature.",
+  "circuit": "8 qubits initially zero. Eight RY rotations, a ring of CZ gates and eight more RY rotations. Exact squared overlap kernel. Ablate CZ with all other settings unchanged.",
+  "primary": "Hybrid entangled quantum SVC versus hybrid RBF SVC. AP on supported sparse H. Matched C=1 and class balancing. Compare no CZ, linear logistic, ExtraTrees, LightGBM and shallow MLP controls. Report direct Ibc scores separately.",
+  "correction": "Regularized corrections to core collapse, conditional Ibc vs II and direct Ibc odds. Shrink class biases by rate availability, never require a rate. Include calibration-only and averaged two-library SED evidence controls.",
+  "alerts": "Inherited cutoffs primary. Separate threshold-role 2 percent FPR rule and sparse 2 percent FPR plus 70 percent standardized precision comparator. No changes to the reference.",
+  "review": "Additional unalerted review at 4,4,5,4,4 slots per fold, fixed order by score then ID. Compare H probability, entropy and challenger scores. No review receives detection credit.",
+  "stress": ["direct","day1","thin_g","thin_r","noise","pair"],
+  "paired": "2000 class-stratified paired parent bootstrap replicates, fixed fits. Report AP, recall at 2 percent FPR and Ibc Brier differences. No independent confirmation.",
+  "replay": "Measure additional and lost alerts against H using the recorded K and L observation policies. Extra visits and uncapped histories are separate from same-budget decisions.",
+  "seed": 1826
+}
