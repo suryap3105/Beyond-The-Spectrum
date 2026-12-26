@@ -1,6 +1,6 @@
-# V10.1A–2A · Historical observations
+# V10.1B–2B · Repeat colour
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/065-v101-102a) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/064-v101-102b) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,21 +12,23 @@ A added 40 sparse parents with five Ibc and 1,882 observations on existing paren
 
 ## Files added at this stage
 
-* [`v101_102a/admit_a.py`](v101_102a/admit_a.py)
-* [`v101_102a/assess_a.py`](v101_102a/assess_a.py)
-* [`v101_102a/audit_a.py`](v101_102a/audit_a.py)
-* [`v101_102a/cadence_a.py`](v101_102a/cadence_a.py)
-* [`v101_102a/cross_a.py`](v101_102a/cross_a.py)
-* [`v101_102a/diagnose_a.py`](v101_102a/diagnose_a.py)
-* [`v101_102a/features_a.py`](v101_102a/features_a.py)
-* [`v101_102a/fetch_a.py`](v101_102a/fetch_a.py)
-* [`v101_102a/field_a.py`](v101_102a/field_a.py)
-* [`v101_102a/fit_a.py`](v101_102a/fit_a.py)
-* [`v101_102a/identify_a.py`](v101_102a/identify_a.py)
-* [`v101_102a/lookup_a.py`](v101_102a/lookup_a.py)
-* [`v101_102a/release_a.py`](v101_102a/release_a.py)
-* [`v101_102a/results/metrics.csv`](v101_102a/results/metrics.csv)
-* [`v101_102a/results/paired.csv`](v101_102a/results/paired.csv)
-* [`v101_102a/roster_a.py`](v101_102a/roster_a.py)
-* [`v101_102a/run.py`](v101_102a/run.py)
-* [`v101_102a/visits_a.py`](v101_102a/visits_a.py)
+* [`v101_102b/admit_b.py`](v101_102b/admit_b.py)
+* [`v101_102b/archive_b.py`](v101_102b/archive_b.py)
+* [`v101_102b/assess_b.py`](v101_102b/assess_b.py)
+* [`v101_102b/attempt_b.py`](v101_102b/attempt_b.py)
+* [`v101_102b/audit_b.py`](v101_102b/audit_b.py)
+* [`v101_102b/depth_b.py`](v101_102b/depth_b.py)
+* [`v101_102b/extra_b.py`](v101_102b/extra_b.py)
+* [`v101_102b/fields_b.py`](v101_102b/fields_b.py)
+* [`v101_102b/fit_b.py`](v101_102b/fit_b.py)
+* [`v101_102b/frontier_b.py`](v101_102b/frontier_b.py)
+* [`v101_102b/joint_b.py`](v101_102b/joint_b.py)
+* [`v101_102b/log_b.py`](v101_102b/log_b.py)
+* [`v101_102b/lookup_b.py`](v101_102b/lookup_b.py)
+* [`v101_102b/measure_b.py`](v101_102b/measure_b.py)
+* [`v101_102b/records_b.py`](v101_102b/records_b.py)
+* [`v101_102b/release_b.py`](v101_102b/release_b.py)
+* [`v101_102b/results/metrics.csv`](v101_102b/results/metrics.csv)
+* [`v101_102b/results/paired.csv`](v101_102b/results/paired.csv)
+* [`v101_102b/run.py`](v101_102b/run.py)
+* [`v101_102b/screen_b.py`](v101_102b/screen_b.py)
