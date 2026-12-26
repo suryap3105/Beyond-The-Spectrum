@@ -1,6 +1,6 @@
-# V10.3C · Coverage-specific calibration
+# V10.4C · Decision risk
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/068-v103c) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/067-v104c) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,20 +12,17 @@ A local colour correction improved held-night colour accuracy. No coverage polic
 
 ## Files added at this stage
 
-* [`v103c/apply_k.py`](v103c/apply_k.py)
-* [`v103c/audit_k.py`](v103c/audit_k.py)
-* [`v103c/calibrate_k.py`](v103c/calibrate_k.py)
-* [`v103c/classify_k.py`](v103c/classify_k.py)
-* [`v103c/compare_k.py`](v103c/compare_k.py)
-* [`v103c/core_k.py`](v103c/core_k.py)
-* [`v103c/inner_k.py`](v103c/inner_k.py)
-* [`v103c/metrics_k.py`](v103c/metrics_k.py)
-* [`v103c/overlap_k.py`](v103c/overlap_k.py)
-* [`v103c/report_k.py`](v103c/report_k.py)
-* [`v103c/results/metrics.csv`](v103c/results/metrics.csv)
-* [`v103c/results/paired.csv`](v103c/results/paired.csv)
-* [`v103c/results/sensitivity.csv`](v103c/results/sensitivity.csv)
-* [`v103c/run.py`](v103c/run.py)
-* [`v103c/sensitivity_k.py`](v103c/sensitivity_k.py)
-* [`v103c/stress_k.py`](v103c/stress_k.py)
-* [`v103c/threshold_k.py`](v103c/threshold_k.py)
+* [`v104c/audit_h.py`](v104c/audit_h.py)
+* [`v104c/classify_h.py`](v104c/classify_h.py)
+* [`v104c/common_h.py`](v104c/common_h.py)
+* [`v104c/compare_h.py`](v104c/compare_h.py)
+* [`v104c/finish_h.py`](v104c/finish_h.py)
+* [`v104c/measure_h.py`](v104c/measure_h.py)
+* [`v104c/predict_h.py`](v104c/predict_h.py)
+* [`v104c/report_h.py`](v104c/report_h.py)
+* [`v104c/results/metrics.csv`](v104c/results/metrics.csv)
+* [`v104c/results/paired.csv`](v104c/results/paired.csv)
+* [`v104c/review_h.py`](v104c/review_h.py)
+* [`v104c/risk_h.py`](v104c/risk_h.py)
+* [`v104c/run.py`](v104c/run.py)
+* [`v104c/sensitivity_h.py`](v104c/sensitivity_h.py)
