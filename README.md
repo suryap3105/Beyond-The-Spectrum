@@ -1,4 +1,4 @@
-# Before the Spectrum
+# Beyond the Spectrum
 
 **How many Type Ibc supernovae can a limited follow-up programme recover?** In the primary chronological study, the physical ranker selected **29 Type Ibc events in 62 reviews** from 2,029 ZTF transients. The released Superphot+ model found the same number. A matched nested-sampling refit found 25. The paired confidence interval included zero, so the study did not establish a winner.
 
