@@ -1,6 +1,6 @@
-# V10.N7 · Residual optimization
+# V10.N7 · Audit and replay
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/038-v10-n7) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/037-v10-n7-review) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,13 +12,17 @@ On 869 development parents, H, B, C and D respectively ranked 12, 15, 10 and 11 
 
 ## Files added at this stage
 
-* [`v10_n7/bands7.py`](v10_n7/bands7.py)
-* [`v10_n7/common7.py`](v10_n7/common7.py)
-* [`v10_n7/evaluate7.py`](v10_n7/evaluate7.py)
-* [`v10_n7/events7.py`](v10_n7/events7.py)
-* [`v10_n7/first_pass/bands7.py`](v10_n7/first_pass/bands7.py)
-* [`v10_n7/first_pass/common7.py`](v10_n7/first_pass/common7.py)
-* [`v10_n7/first_pass/evaluate7.py`](v10_n7/first_pass/evaluate7.py)
-* [`v10_n7/model7.py`](v10_n7/model7.py)
-* [`v10_n7/offsets7.py`](v10_n7/offsets7.py)
-* [`v10_n7/temporal7.py`](v10_n7/temporal7.py)
+* [`v10_n7_review/bands7.py`](v10_n7_review/bands7.py)
+* [`v10_n7_review/common7.py`](v10_n7_review/common7.py)
+* [`v10_n7_review/evaluate7.py`](v10_n7_review/evaluate7.py)
+* [`v10_n7_review/events7.py`](v10_n7_review/events7.py)
+* [`v10_n7_review/initial/offsets7.py`](v10_n7_review/initial/offsets7.py)
+* [`v10_n7_review/model7.py`](v10_n7_review/model7.py)
+* [`v10_n7_review/offsets7.py`](v10_n7_review/offsets7.py)
+* [`v10_n7_review/predict7.py`](v10_n7_review/predict7.py)
+* [`v10_n7_review/report7.py`](v10_n7_review/report7.py)
+* [`v10_n7_review/reserve7.py`](v10_n7_review/reserve7.py)
+* [`v10_n7_review/results/comparison.csv`](v10_n7_review/results/comparison.csv)
+* [`v10_n7_review/run.py`](v10_n7_review/run.py)
+* [`v10_n7_review/temporal7.py`](v10_n7_review/temporal7.py)
+* [`v10_n7_review/verify7.py`](v10_n7_review/verify7.py)
