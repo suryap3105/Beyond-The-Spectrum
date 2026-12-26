@@ -1,6 +1,6 @@
-# V10.1I–2I · Deferral
+# V10.I validation
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/055-v101-102i) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/054-v101-102i-validation) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,17 +12,15 @@ An expected-information schedule removed four false alerts at the cost of two Ib
 
 ## Files added at this stage
 
-* [`v101_102i/analyze_i.py`](v101_102i/analyze_i.py)
-* [`v101_102i/audit_i.py`](v101_102i/audit_i.py)
-* [`v101_102i/backfill_i.py`](v101_102i/backfill_i.py)
-* [`v101_102i/base_i.py`](v101_102i/base_i.py)
-* [`v101_102i/check_i.py`](v101_102i/check_i.py)
-* [`v101_102i/cones_i.py`](v101_102i/cones_i.py)
-* [`v101_102i/des_i.py`](v101_102i/des_i.py)
-* [`v101_102i/diagnose_i.py`](v101_102i/diagnose_i.py)
-* [`v101_102i/fetch_i.py`](v101_102i/fetch_i.py)
-* [`v101_102i/old_i.py`](v101_102i/old_i.py)
-* [`v101_102i/paper_i.py`](v101_102i/paper_i.py)
-* [`v101_102i/run.py`](v101_102i/run.py)
-* [`v101_102i/screen_i.py`](v101_102i/screen_i.py)
-* [`v101_102i/timing_i.py`](v101_102i/timing_i.py)
+* [`v101_102i_validation/analyze_v.py`](v101_102i_validation/analyze_v.py)
+* [`v101_102i_validation/base_v.py`](v101_102i_validation/base_v.py)
+* [`v101_102i_validation/catalog_v.py`](v101_102i_validation/catalog_v.py)
+* [`v101_102i_validation/clock_v.py`](v101_102i_validation/clock_v.py)
+* [`v101_102i_validation/forecast_v.py`](v101_102i_validation/forecast_v.py)
+* [`v101_102i_validation/identity_v.py`](v101_102i_validation/identity_v.py)
+* [`v101_102i_validation/matched_v.py`](v101_102i_validation/matched_v.py)
+* [`v101_102i_validation/palomar_v.py`](v101_102i_validation/palomar_v.py)
+* [`v101_102i_validation/ptf_v.py`](v101_102i_validation/ptf_v.py)
+* [`v101_102i_validation/run.py`](v101_102i_validation/run.py)
+* [`v101_102i_validation/sources_v.py`](v101_102i_validation/sources_v.py)
+* [`v101_102i_validation/timing_v.py`](v101_102i_validation/timing_v.py)
