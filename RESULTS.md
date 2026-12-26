@@ -1,33 +1,39 @@
-# V10.N4 · Calibration stability
+# V10.N5 · Envelope identifiability
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/042-v10-n4) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/041-v10-n5) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 33 · N+++ and N4 · Evidence deficits
+### 34 · N5 · Envelope identifiability
 
-Among 45 remaining target misses, Ia was the strongest rival for 35 and II for 10. A separate residual roster had 962 parents but only 62 three-family catalogue labels including four Ibc. Another 55 had other classifications and 845 were unclassified. Full-window recall and precision could not be established.
+The five-way intersection for the proposed physical test was empty. The separate same-parent sparse study retained 869 events with 45 Ibc. Direct 90-day histories and the H observation schedule represented different measurement policies.
 
 ## Files added at this stage
 
-* [`v10_n4/analysis4.py`](v10_n4/analysis4.py)
-* [`v10_n4/anchor4.py`](v10_n4/anchor4.py)
-* [`v10_n4/axes4.py`](v10_n4/axes4.py)
-* [`v10_n4/cases4.py`](v10_n4/cases4.py)
-* [`v10_n4/checks4.py`](v10_n4/checks4.py)
-* [`v10_n4/evaluate4.py`](v10_n4/evaluate4.py)
-* [`v10_n4/final4.py`](v10_n4/final4.py)
-* [`v10_n4/frame4.py`](v10_n4/frame4.py)
-* [`v10_n4/gp4.py`](v10_n4/gp4.py)
-* [`v10_n4/historical4.py`](v10_n4/historical4.py)
-* [`v10_n4/intake4.py`](v10_n4/intake4.py)
-* [`v10_n4/match4.py`](v10_n4/match4.py)
-* [`v10_n4/registry4.py`](v10_n4/registry4.py)
-* [`v10_n4/results/performance.csv`](v10_n4/results/performance.csv)
-* [`v10_n4/reveal4.py`](v10_n4/reveal4.py)
-* [`v10_n4/rotation4.py`](v10_n4/rotation4.py)
-* [`v10_n4/run.py`](v10_n4/run.py)
-* [`v10_n4/shadow4.py`](v10_n4/shadow4.py)
-* [`v10_n4/static4.py`](v10_n4/static4.py)
+* [`v10_n5/anchor5.py`](v10_n5/anchor5.py)
+* [`v10_n5/audit5.py`](v10_n5/audit5.py)
+* [`v10_n5/bands5.py`](v10_n5/bands5.py)
+* [`v10_n5/base5.py`](v10_n5/base5.py)
+* [`v10_n5/checkpoint5.py`](v10_n5/checkpoint5.py)
+* [`v10_n5/checks5.py`](v10_n5/checks5.py)
+* [`v10_n5/cohort5.py`](v10_n5/cohort5.py)
+* [`v10_n5/eval5.py`](v10_n5/eval5.py)
+* [`v10_n5/features5.py`](v10_n5/features5.py)
+* [`v10_n5/gates5.py`](v10_n5/gates5.py)
+* [`v10_n5/grid5.py`](v10_n5/grid5.py)
+* [`v10_n5/grid_fetch.py`](v10_n5/grid_fetch.py)
+* [`v10_n5/history5.py`](v10_n5/history5.py)
+* [`v10_n5/models_archive.py`](v10_n5/models_archive.py)
+* [`v10_n5/observability5.py`](v10_n5/observability5.py)
+* [`v10_n5/older.py`](v10_n5/older.py)
+* [`v10_n5/osc_index5.py`](v10_n5/osc_index5.py)
+* [`v10_n5/phase5.py`](v10_n5/phase5.py)
+* [`v10_n5/posterior5.py`](v10_n5/posterior5.py)
+* [`v10_n5/recovery5.py`](v10_n5/recovery5.py)
+* [`v10_n5/run.py`](v10_n5/run.py)
+* [`v10_n5/sedona5.py`](v10_n5/sedona5.py)
+* [`v10_n5/shadow5.py`](v10_n5/shadow5.py)
+* [`v10_n5/study5.py`](v10_n5/study5.py)
+* [`v10_n5/validate_bands5.py`](v10_n5/validate_bands5.py)
