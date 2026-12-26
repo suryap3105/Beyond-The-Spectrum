@@ -1,6 +1,6 @@
-# V10.1D–2D · Host distance
+# V10.D replication · Second night
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/062-v101-102d) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/061-v101-102d-replication) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,19 +12,23 @@ No host-distance policy passed all eight checks among 32 policies. Measurement a
 
 ## Files added at this stage
 
-* [`v101_102d/alerts.py`](v101_102d/alerts.py)
-* [`v101_102d/blocks.py`](v101_102d/blocks.py)
-* [`v101_102d/cadence.py`](v101_102d/cadence.py)
-* [`v101_102d/diagnostics.py`](v101_102d/diagnostics.py)
-* [`v101_102d/distances_d.py`](v101_102d/distances_d.py)
-* [`v101_102d/evaluate_d.py`](v101_102d/evaluate_d.py)
-* [`v101_102d/fit.py`](v101_102d/fit.py)
-* [`v101_102d/hosts.py`](v101_102d/hosts.py)
-* [`v101_102d/infrared.py`](v101_102d/infrared.py)
-* [`v101_102d/receipts.py`](v101_102d/receipts.py)
-* [`v101_102d/recover.py`](v101_102d/recover.py)
-* [`v101_102d/results/paired.csv`](v101_102d/results/paired.csv)
-* [`v101_102d/run.py`](v101_102d/run.py)
-* [`v101_102d/study.py`](v101_102d/study.py)
-* [`v101_102d/survey.py`](v101_102d/survey.py)
-* [`v101_102d/verify.py`](v101_102d/verify.py)
+* [`v101_102d_replication/analysis_d.py`](v101_102d_replication/analysis_d.py)
+* [`v101_102d_replication/archive_d.py`](v101_102d_replication/archive_d.py)
+* [`v101_102d_replication/audit_d.py`](v101_102d_replication/audit_d.py)
+* [`v101_102d_replication/common_d.py`](v101_102d_replication/common_d.py)
+* [`v101_102d_replication/diagnosis_d.py`](v101_102d_replication/diagnosis_d.py)
+* [`v101_102d_replication/enroll_d.py`](v101_102d_replication/enroll_d.py)
+* [`v101_102d_replication/eso_d.py`](v101_102d_replication/eso_d.py)
+* [`v101_102d_replication/forecast_d.py`](v101_102d_replication/forecast_d.py)
+* [`v101_102d_replication/gcn_d.py`](v101_102d_replication/gcn_d.py)
+* [`v101_102d_replication/outcomes_d.py`](v101_102d_replication/outcomes_d.py)
+* [`v101_102d_replication/packet_d.py`](v101_102d_replication/packet_d.py)
+* [`v101_102d_replication/phot_d.py`](v101_102d_replication/phot_d.py)
+* [`v101_102d_replication/products_d.py`](v101_102d_replication/products_d.py)
+* [`v101_102d_replication/queue_d.py`](v101_102d_replication/queue_d.py)
+* [`v101_102d_replication/release_d.py`](v101_102d_replication/release_d.py)
+* [`v101_102d_replication/results/metrics.csv`](v101_102d_replication/results/metrics.csv)
+* [`v101_102d_replication/run.py`](v101_102d_replication/run.py)
+* [`v101_102d_replication/spectra_d.py`](v101_102d_replication/spectra_d.py)
+* [`v101_102d_replication/streams_d.py`](v101_102d_replication/streams_d.py)
+* [`v101_102d_replication/times_d.py`](v101_102d_replication/times_d.py)
