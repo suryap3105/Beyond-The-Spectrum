@@ -1,6 +1,6 @@
-# V10.N6 · Low false-positive rates
+# V10.N6 · Corrected verification
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/040-v10-n6) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/039-v10-n6-review) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,22 +12,9 @@ An observation in the wrong filter could hide a long same-band gap. The correcte
 
 ## Files added at this stage
 
-* [`v10_n6/acquire6.py`](v10_n6/acquire6.py)
-* [`v10_n6/addon6.py`](v10_n6/addon6.py)
-* [`v10_n6/archives6.py`](v10_n6/archives6.py)
-* [`v10_n6/audit6.py`](v10_n6/audit6.py)
-* [`v10_n6/bounds6.py`](v10_n6/bounds6.py)
-* [`v10_n6/core6.py`](v10_n6/core6.py)
-* [`v10_n6/des_meta.py`](v10_n6/des_meta.py)
-* [`v10_n6/des_run6.py`](v10_n6/des_run6.py)
-* [`v10_n6/diagnose6.py`](v10_n6/diagnose6.py)
-* [`v10_n6/evaluate6.py`](v10_n6/evaluate6.py)
-* [`v10_n6/explain6.py`](v10_n6/explain6.py)
-* [`v10_n6/gri6.py`](v10_n6/gri6.py)
-* [`v10_n6/results/comparison.csv`](v10_n6/results/comparison.csv)
-* [`v10_n6/roster6.py`](v10_n6/roster6.py)
-* [`v10_n6/run.py`](v10_n6/run.py)
-* [`v10_n6/shadow6.py`](v10_n6/shadow6.py)
-* [`v10_n6/tail6.py`](v10_n6/tail6.py)
-* [`v10_n6/uncertainty6.py`](v10_n6/uncertainty6.py)
-* [`v10_n6/validation6.py`](v10_n6/validation6.py)
+* [`v10_n6_review/features.py`](v10_n6_review/features.py)
+* [`v10_n6_review/finish.py`](v10_n6_review/finish.py)
+* [`v10_n6_review/refit.py`](v10_n6_review/refit.py)
+* [`v10_n6_review/repair.py`](v10_n6_review/repair.py)
+* [`v10_n6_review/test_correction.py`](v10_n6_review/test_correction.py)
+* [`v10_n6_review/tests/estimator_parity.py`](v10_n6_review/tests/estimator_parity.py)
