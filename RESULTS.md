@@ -1,6 +1,6 @@
-# PHASE V4 · Cadence constraints
+# PHASE V5 · Bounded colour correction
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/093-phase-v4) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/092-phase-v5) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 This version survives as a research record. No separate implementation for this version was present. Earlier code in the tree belongs to preceding snapshots.
 
@@ -8,6 +8,6 @@ This version survives as a research record. No separate implementation for this 
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 08 · V1–V4 · Evidence and observability
+### 09 · V5–V7 · Working reference
 
-V1 learned separate Ia and II–Ibc weights. V2 compared one and two pulses. V3 allowed insufficient evidence. V4 tested whether cadence constrained the pulse. It corrected three Ia in a 44-object replay, retained one of two Ibc and lost one net Ibc on each held survey. V1 had lower losses on both.
+V5 used blue decline, colour and expert disagreement to bound a correction. It remained the BVri reference despite missing the macro-F1 target on both CfA and CSP and the precision target on CSP. V6 routing failed to preserve both CSP losses. V7 phase-matched colour features and its A6 alternative failed to qualify.
