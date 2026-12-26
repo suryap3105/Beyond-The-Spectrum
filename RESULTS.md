@@ -1,6 +1,6 @@
-# V10.1B–2B · Repeat colour
+# V10.1C–2C · Timing and quarantine
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/064-v101-102b) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/063-v101-102c) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,23 +12,19 @@ A added 40 sparse parents with five Ibc and 1,882 observations on existing paren
 
 ## Files added at this stage
 
-* [`v101_102b/admit_b.py`](v101_102b/admit_b.py)
-* [`v101_102b/archive_b.py`](v101_102b/archive_b.py)
-* [`v101_102b/assess_b.py`](v101_102b/assess_b.py)
-* [`v101_102b/attempt_b.py`](v101_102b/attempt_b.py)
-* [`v101_102b/audit_b.py`](v101_102b/audit_b.py)
-* [`v101_102b/depth_b.py`](v101_102b/depth_b.py)
-* [`v101_102b/extra_b.py`](v101_102b/extra_b.py)
-* [`v101_102b/fields_b.py`](v101_102b/fields_b.py)
-* [`v101_102b/fit_b.py`](v101_102b/fit_b.py)
-* [`v101_102b/frontier_b.py`](v101_102b/frontier_b.py)
-* [`v101_102b/joint_b.py`](v101_102b/joint_b.py)
-* [`v101_102b/log_b.py`](v101_102b/log_b.py)
-* [`v101_102b/lookup_b.py`](v101_102b/lookup_b.py)
-* [`v101_102b/measure_b.py`](v101_102b/measure_b.py)
-* [`v101_102b/records_b.py`](v101_102b/records_b.py)
-* [`v101_102b/release_b.py`](v101_102b/release_b.py)
-* [`v101_102b/results/metrics.csv`](v101_102b/results/metrics.csv)
-* [`v101_102b/results/paired.csv`](v101_102b/results/paired.csv)
-* [`v101_102b/run.py`](v101_102b/run.py)
-* [`v101_102b/screen_b.py`](v101_102b/screen_b.py)
+* [`v101_102c/assess_c.py`](v101_102c/assess_c.py)
+* [`v101_102c/audit_c.py`](v101_102c/audit_c.py)
+* [`v101_102c/compare_c.py`](v101_102c/compare_c.py)
+* [`v101_102c/extra_c.py`](v101_102c/extra_c.py)
+* [`v101_102c/fetch_c.py`](v101_102c/fetch_c.py)
+* [`v101_102c/irsa_c.py`](v101_102c/irsa_c.py)
+* [`v101_102c/recovery_c.py`](v101_102c/recovery_c.py)
+* [`v101_102c/results/metrics.csv`](v101_102c/results/metrics.csv)
+* [`v101_102c/results/paired.csv`](v101_102c/results/paired.csv)
+* [`v101_102c/revise_c.py`](v101_102c/revise_c.py)
+* [`v101_102c/run.py`](v101_102c/run.py)
+* [`v101_102c/schedule_c.py`](v101_102c/schedule_c.py)
+* [`v101_102c/streams_c.py`](v101_102c/streams_c.py)
+* [`v101_102c/strength_c.py`](v101_102c/strength_c.py)
+* [`v101_102c/times_c.py`](v101_102c/times_c.py)
+* [`v101_102c/xref_c.py`](v101_102c/xref_c.py)
