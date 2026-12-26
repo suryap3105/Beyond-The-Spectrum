@@ -1,6 +1,6 @@
-# PHASE V2 · One-pulse and two-pulse fits
+# PHASE V3 · Insufficient evidence
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/095-phase-v2) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/094-phase-v3) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 This version survives as a research record. No separate implementation for this version was present. Earlier code in the tree belongs to preceding snapshots.
 
