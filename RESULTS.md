@@ -1,6 +1,6 @@
-# OANet 0.7 · ATLAS follow-up
+# OANet 0.7 · Forced photometry
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/024-observation-aware-v07-followup) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/023-observation-aware-v07-atlas) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,6 +12,6 @@ None of 697 leads was independently authorized. The 28 inherited identities rema
 
 ## Files added at this stage
 
-* [`observation_aware_v07_followup/atlas_fetch.py`](observation_aware_v07_followup/atlas_fetch.py)
-* [`observation_aware_v07_followup/curves.py`](observation_aware_v07_followup/curves.py)
-* [`observation_aware_v07_followup/linkage.py`](observation_aware_v07_followup/linkage.py)
+* [`observation_aware_v07_atlas/calibration.py`](observation_aware_v07_atlas/calibration.py)
+* [`observation_aware_v07_atlas/plots.py`](observation_aware_v07_atlas/plots.py)
+* [`observation_aware_v07_atlas/receipts.py`](observation_aware_v07_atlas/receipts.py)
