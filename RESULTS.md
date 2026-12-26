@@ -1,30 +1,30 @@
-# V10.1C–2C · Timing and quarantine
+# V10.1D–2D · Host distance
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/063-v101-102c) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/062-v101-102d) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 24 · A–C · Acquiring more colour measurements
+### 25 · D–E · Hosts and second-night safeguards
 
-A added 40 sparse parents with five Ibc and 1,882 observations on existing parents. B measured repeated colour on 5 of 12 primary sparse Ibc. None of ten main interventions advanced. C identified two records for quarantine. Waiting for another precise colour sacrificed 26 classifications.
+No host-distance policy passed all eight checks among 32 policies. Measurement availability alone reproduced part of the apparent benefit. A second-night safeguard increased repeated colour in a replication, yet neither classifier recovered a labelled sparse Ibc there. Four later repairs failed to resolve the classification loss.
 
 ## Files added at this stage
 
-* [`v101_102c/assess_c.py`](v101_102c/assess_c.py)
-* [`v101_102c/audit_c.py`](v101_102c/audit_c.py)
-* [`v101_102c/compare_c.py`](v101_102c/compare_c.py)
-* [`v101_102c/extra_c.py`](v101_102c/extra_c.py)
-* [`v101_102c/fetch_c.py`](v101_102c/fetch_c.py)
-* [`v101_102c/irsa_c.py`](v101_102c/irsa_c.py)
-* [`v101_102c/recovery_c.py`](v101_102c/recovery_c.py)
-* [`v101_102c/results/metrics.csv`](v101_102c/results/metrics.csv)
-* [`v101_102c/results/paired.csv`](v101_102c/results/paired.csv)
-* [`v101_102c/revise_c.py`](v101_102c/revise_c.py)
-* [`v101_102c/run.py`](v101_102c/run.py)
-* [`v101_102c/schedule_c.py`](v101_102c/schedule_c.py)
-* [`v101_102c/streams_c.py`](v101_102c/streams_c.py)
-* [`v101_102c/strength_c.py`](v101_102c/strength_c.py)
-* [`v101_102c/times_c.py`](v101_102c/times_c.py)
-* [`v101_102c/xref_c.py`](v101_102c/xref_c.py)
+* [`v101_102d/alerts.py`](v101_102d/alerts.py)
+* [`v101_102d/blocks.py`](v101_102d/blocks.py)
+* [`v101_102d/cadence.py`](v101_102d/cadence.py)
+* [`v101_102d/diagnostics.py`](v101_102d/diagnostics.py)
+* [`v101_102d/distances_d.py`](v101_102d/distances_d.py)
+* [`v101_102d/evaluate_d.py`](v101_102d/evaluate_d.py)
+* [`v101_102d/fit.py`](v101_102d/fit.py)
+* [`v101_102d/hosts.py`](v101_102d/hosts.py)
+* [`v101_102d/infrared.py`](v101_102d/infrared.py)
+* [`v101_102d/receipts.py`](v101_102d/receipts.py)
+* [`v101_102d/recover.py`](v101_102d/recover.py)
+* [`v101_102d/results/paired.csv`](v101_102d/results/paired.csv)
+* [`v101_102d/run.py`](v101_102d/run.py)
+* [`v101_102d/study.py`](v101_102d/study.py)
+* [`v101_102d/survey.py`](v101_102d/survey.py)
+* [`v101_102d/verify.py`](v101_102d/verify.py)
