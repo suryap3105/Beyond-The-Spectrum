@@ -1,6 +1,6 @@
-# V10.1K–2K · Balancing
+# V10.1L–2L · Synthesis
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/050-v101-102k) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/049-v101-102l) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,20 +12,19 @@ Additional real measurements gave the strongest ranking benefit. Exact resamplin
 
 ## Files added at this stage
 
-* [`v101_102k/acquire_m.py`](v101_102k/acquire_m.py)
-* [`v101_102k/analyze_m.py`](v101_102k/analyze_m.py)
-* [`v101_102k/archives_m.py`](v101_102k/archives_m.py)
-* [`v101_102k/augment_m.py`](v101_102k/augment_m.py)
-* [`v101_102k/base_m.py`](v101_102k/base_m.py)
-* [`v101_102k/budget_m.py`](v101_102k/budget_m.py)
-* [`v101_102k/decision_m.py`](v101_102k/decision_m.py)
-* [`v101_102k/fetch_m.py`](v101_102k/fetch_m.py)
-* [`v101_102k/follow_m.py`](v101_102k/follow_m.py)
-* [`v101_102k/guard_m.py`](v101_102k/guard_m.py)
-* [`v101_102k/host_m.py`](v101_102k/host_m.py)
-* [`v101_102k/math_m.py`](v101_102k/math_m.py)
-* [`v101_102k/metrics.csv`](v101_102k/metrics.csv)
-* [`v101_102k/refine_m.py`](v101_102k/refine_m.py)
-* [`v101_102k/results_m.py`](v101_102k/results_m.py)
-* [`v101_102k/run.py`](v101_102k/run.py)
-* [`v101_102k/views_m.py`](v101_102k/views_m.py)
+* [`v101_102l/analyze_n.py`](v101_102l/analyze_n.py)
+* [`v101_102l/bank_n.py`](v101_102l/bank_n.py)
+* [`v101_102l/base_n.py`](v101_102l/base_n.py)
+* [`v101_102l/calibrate_n.py`](v101_102l/calibrate_n.py)
+* [`v101_102l/classify_n.py`](v101_102l/classify_n.py)
+* [`v101_102l/design_n.py`](v101_102l/design_n.py)
+* [`v101_102l/fallback_n.py`](v101_102l/fallback_n.py)
+* [`v101_102l/grid_n.py`](v101_102l/grid_n.py)
+* [`v101_102l/metrics.csv`](v101_102l/metrics.csv)
+* [`v101_102l/paired.csv`](v101_102l/paired.csv)
+* [`v101_102l/post_n.py`](v101_102l/post_n.py)
+* [`v101_102l/primary_n.py`](v101_102l/primary_n.py)
+* [`v101_102l/run.py`](v101_102l/run.py)
+* [`v101_102l/secondary_n.py`](v101_102l/secondary_n.py)
+* [`v101_102l/timing_n.py`](v101_102l/timing_n.py)
+* [`v101_102l/utility_n.py`](v101_102l/utility_n.py)
