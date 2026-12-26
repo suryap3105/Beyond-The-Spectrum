@@ -1,0 +1,39 @@
+{
+  "name": "V10.N+ retrospective acquisition study",
+  "seed": 1739,
+  "deadlines": [
+    0,
+    7,
+    14,
+    30,
+    60,
+    90
+  ],
+  "attempts": 6,
+  "seconds": 30,
+  "extended": [
+    1,
+    4,
+    9,
+    16,
+    27,
+    42
+  ],
+  "pair_days": 1,
+  "repeat_days": 3,
+  "budgets": [
+    32,
+    56
+  ],
+  "prevalence": 0.083,
+  "policies": {
+    "A": "Original adaptive H policy rerun on verified 30s follow-up opportunities only.",
+    "B": "First six verified exposures",
+    "C": "First exposure reaching next milestone with at least one day spacing",
+    "D": "Opposite filter within one day, start new epoch after three days; reset on expired pair after one day",
+    "H0": "Exact H slots regardless of cost, direct flux only",
+    "F": "All direct observations within 90 days, unlimited cost"
+  },
+  "alerts": "Frozen V10.N joint and fusion calibrated on original roles, cutoffs from original sparse threshold rows. Compare snapshot and any scheduled crossing. Pooled ranks descriptive only.",
+  "notes": "No delayed photometry. Exposure records assumed known on offer. Missing duration excluded from A-D. Preserve original H predictions separately. No fresh test or prospective claims."
+}
