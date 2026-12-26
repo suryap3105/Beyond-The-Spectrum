@@ -1,0 +1,3 @@
+version,panel,arm,reference,n,ibc,support,support_ibc,tp,tp_lo,tp_hi,reviews,reviews_lo,reviews_hi,precision,precision_lo,precision_hi,enrichment,enrichment_lo,enrichment_hi,delta,delta_lo,delta_hi
+post hoc / exploratory,subset,NS50,NS50,300,19,200,19,15,8.0,21.0,62,57.0,62.0,0.24193548387096775,0.13114754098360656,0.3548387096774194,3.8200339558573853,2.6881720430107525,4.838709677419354,0,0.0,0.0
+post hoc / exploratory,subset,NS200,NS50,300,19,200,19,16,8.0,22.0,62,57.0,62.0,0.25806451612903225,0.14035087719298245,0.36666666666666664,4.074702886247878,2.9508196721311473,4.873068891411872,1,-3.0,5.0
