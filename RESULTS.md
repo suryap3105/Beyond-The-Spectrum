@@ -1,27 +1,27 @@
-# V10.2 · Physical additions
+# V10.3 · Calibration
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/075-v102) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/074-v103) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 20 · V10.1–10.2 · More training and physical additions
+### 21 · V10.3–10.5 · Calibration and policy search
 
-The extra population contained 761 cases including 61 Ibc. AP changed by −0.055 for LightGBM and −0.117 for Extra Trees. None of eleven physical feature additions cleared the consistency screen.
+Coverage-specific calibration changed later AP by −0.0544 and −0.0762 for the two main model families. Neither hierarchical family advanced. Of 1,728 full-size policies, zero passed every historical numerical and coverage requirement.
 
 ## Files added at this stage
 
-* [`v102/check102.py`](v102/check102.py)
-* [`v102/common102.py`](v102/common102.py)
-* [`v102/diagnose102.py`](v102/diagnose102.py)
-* [`v102/physical.py`](v102/physical.py)
-* [`v102/predict102.py`](v102/predict102.py)
-* [`v102/refits102.py`](v102/refits102.py)
-* [`v102/report102.py`](v102/report102.py)
-* [`v102/results/metrics.csv`](v102/results/metrics.csv)
-* [`v102/results/paired.csv`](v102/results/paired.csv)
-* [`v102/results/sensitivity.csv`](v102/results/sensitivity.csv)
-* [`v102/run.py`](v102/run.py)
-* [`v102/score102.py`](v102/score102.py)
-* [`v102/study102.py`](v102/study102.py)
+* [`v103/cal103.py`](v103/cal103.py)
+* [`v103/core103.py`](v103/core103.py)
+* [`v103/diagnose103.py`](v103/diagnose103.py)
+* [`v103/population103.py`](v103/population103.py)
+* [`v103/predict103.py`](v103/predict103.py)
+* [`v103/report103.py`](v103/report103.py)
+* [`v103/results/metrics.csv`](v103/results/metrics.csv)
+* [`v103/results/paired.csv`](v103/results/paired.csv)
+* [`v103/run.py`](v103/run.py)
+* [`v103/score103.py`](v103/score103.py)
+* [`v103/train103.py`](v103/train103.py)
+* [`v103/uncertainty103.py`](v103/uncertainty103.py)
+* [`v103/verify103.py`](v103/verify103.py)
