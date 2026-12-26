@@ -1,35 +1,32 @@
-# V10.5 · Rejection and sensitivity
+# V10.1S · Sparse training
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/072-v105) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/071-v101s) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 21 · V10.3–10.5 · Calibration and policy search
+### 22 · V10.1S–10.2S · Sparse reconstruction
 
-Coverage-specific calibration changed later AP by −0.0544 and −0.0762 for the two main model families. Neither hierarchical family advanced. Of 1,728 full-size policies, zero passed every historical numerical and coverage requirement.
+The reconstructed population comprised 4,577 parents, 213 Ibc. The sparse subset had 1,493 parents and 83 Ibc. A second source raised sparse AP from 0.1506 to 0.1739. Recoveries remained 5 of 83 while false calls rose from 10 to 19. Physical additions later reduced false calls and log loss without extra sparse recoveries.
 
 ## Files added at this stage
 
-* [`v105/audit105.py`](v105/audit105.py)
-* [`v105/base105.py`](v105/base105.py)
-* [`v105/components105.py`](v105/components105.py)
-* [`v105/confirm105.py`](v105/confirm105.py)
-* [`v105/effects105.py`](v105/effects105.py)
-* [`v105/envelope105.py`](v105/envelope105.py)
-* [`v105/frontier105.py`](v105/frontier105.py)
-* [`v105/ledger105.py`](v105/ledger105.py)
-* [`v105/math105.py`](v105/math105.py)
-* [`v105/nested105.py`](v105/nested105.py)
-* [`v105/noise105.py`](v105/noise105.py)
-* [`v105/predict105.py`](v105/predict105.py)
-* [`v105/readiness105.py`](v105/readiness105.py)
-* [`v105/report105.py`](v105/report105.py)
-* [`v105/retention105.py`](v105/retention105.py)
-* [`v105/run.py`](v105/run.py)
-* [`v105/select105.py`](v105/select105.py)
-* [`v105/train105.py`](v105/train105.py)
-* [`v105/validate105.py`](v105/validate105.py)
-* [`v105/variance105.py`](v105/variance105.py)
-* [`v105/verify105.py`](v105/verify105.py)
+* [`v101s/acquire.py`](v101s/acquire.py)
+* [`v101s/additive.py`](v101s/additive.py)
+* [`v101s/balance.py`](v101s/balance.py)
+* [`v101s/broker_s.py`](v101s/broker_s.py)
+* [`v101s/dust.py`](v101s/dust.py)
+* [`v101s/experiment.py`](v101s/experiment.py)
+* [`v101s/extension.py`](v101s/extension.py)
+* [`v101s/field_gaps.py`](v101s/field_gaps.py)
+* [`v101s/final_check.py`](v101s/final_check.py)
+* [`v101s/frame.py`](v101s/frame.py)
+* [`v101s/independent_frame.py`](v101s/independent_frame.py)
+* [`v101s/report_s.py`](v101s/report_s.py)
+* [`v101s/results/paired.csv`](v101s/results/paired.csv)
+* [`v101s/run.py`](v101s/run.py)
+* [`v101s/shared.py`](v101s/shared.py)
+* [`v101s/stability.py`](v101s/stability.py)
+* [`v101s/uncertainty.py`](v101s/uncertainty.py)
+* [`v101s/views.py`](v101s/views.py)
