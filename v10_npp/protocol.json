@@ -1,0 +1,26 @@
+{
+  "study": "V10.N++",
+  "seed": 1739,
+  "days": [
+    0,
+    7,
+    14,
+    30,
+    60,
+    90
+  ],
+  "budget": [
+    32,
+    56
+  ],
+  "negative_count": 1410,
+  "shrinkage": 16,
+  "temperature": 4,
+  "tree_count": 160,
+  "subtype_strength": 0.5,
+  "resolve": "Only verified system receipt with matching parent, independent origin and receipt after trigger. Public TNS report is separate.",
+  "controls": "Preserve all original decisions. Use existing five rotations. No new threshold applied to H. Exclude known taxonomy conflict and ZTF sibling from fitting. Shared host IDs grouped by exclusion.",
+  "calibration": "Calibrate broad morphology and subtype evidence on separate calibration rows. One cutoff per checkpoint from original threshold role. Queue cumulative cap from calibrated max and chronological token release.",
+  "validation": "Historical non-overlapping BTS and TNS same types within 3 arcsec after prior roster screen. Second historical OSC spectroscopic sample screened by identity and coordinates, cross-survey. Frozen code before first score. No external tuning.",
+  "acceptance": "Preserve-H additions must improve on 18 and 24 at 32 and 56 FP, control cumulative FP, show peculiar Ia improvement without material Ibc loss, independent II/Ibc improvement, calibration and leakage checks. No V11 opening."
+}
