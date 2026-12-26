@@ -1,0 +1,55 @@
+{
+  "version": "1.0.2",
+  "status": "unapproved_design_only",
+  "approval": false,
+  "registration": false,
+  "training": false,
+  "V11": "closed",
+  "upstream": "76def5fe91c8682c0066977ed37a3c62c9326903d63bcf01be5949717c5266f3",
+  "arms": [
+    "H",
+    "B"
+  ],
+  "operator": ">",
+  "target": [
+    1,
+    100
+  ],
+  "ceiling": [
+    32,
+    1410
+  ],
+  "family_error": 0.05,
+  "calibration_error": 0.01,
+  "qualification_error": 0.04,
+  "calibration_negatives": 1500,
+  "calibration_Ibc": 1,
+  "minimum_negatives": 2200,
+  "minimum_positives": 100,
+  "positive_minima": {
+    "Ib": 30,
+    "Ic": 30,
+    "Ic_BL": 15,
+    "Ibn": 10,
+    "Ibc_unspecified": 15
+  },
+  "alternative_unspecified_minimum": 0,
+  "selected_alternative": false,
+  "negative_types": [
+    "normal",
+    "91bg",
+    "peculiar_Ia",
+    "normal_II",
+    "IIb",
+    "IIn",
+    "other_CC"
+  ],
+  "prior": 0.083,
+  "min_precision": 0.7,
+  "min_gain": 0.05,
+  "losses": 0,
+  "maximum_scope": "one registered survey design and cadence regime",
+  "unknown": "adversarial mixture plus maximum possible cluster size",
+  "paired": "simultaneous gain lower and loss upper bounds, overall and ordinary",
+  "inference": "host Chernoff bounds under independent known hosts, frozen calibration and fixed composition"
+}

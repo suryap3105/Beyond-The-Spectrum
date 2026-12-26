@@ -1,35 +1,37 @@
-# OANet 0.6 · Qualification
+# OANet 0.7 · Cohort audit
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/026-observation-aware-v06) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/025-observation-aware-v07) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 41 · 0.4–0.6 · Evidence resolution
+### 42 · 0.7 · Cohort audit and acquisition
 
-The 28 screened cases included 11 historical leads, 15 ordinary-Ib leads and two existing holds. In 0.5, 41 rows for a single source were traced to 22 timestamps over four nights. The next audit migrated 11,124 source-linked claims. No independent approvals or newly eligible parents resulted. Repeated rows and synthetic views were kept distinct from new events.
+None of 697 leads was independently authorized. The 28 inherited identities remained quarantined. Follow-up work added ATLAS100 material and 17 spectra. Three requested forced-photometry files were verified and twelve Ib-labelled candidates received technical reviews. No candidate was promoted on those grounds.
 
 ## Files added at this stage
 
-* [`observation_aware_v06/benchmark6.py`](observation_aware_v06/benchmark6.py)
-* [`observation_aware_v06/catalogs6.py`](observation_aware_v06/catalogs6.py)
-* [`observation_aware_v06/decisions/engine6.py`](observation_aware_v06/decisions/engine6.py)
-* [`observation_aware_v06/decisions/schema.sql`](observation_aware_v06/decisions/schema.sql)
-* [`observation_aware_v06/dependence/graph6.py`](observation_aware_v06/dependence/graph6.py)
-* [`observation_aware_v06/images6.py`](observation_aware_v06/images6.py)
-* [`observation_aware_v06/replay6.py`](observation_aware_v06/replay6.py)
-* [`observation_aware_v06/review.py`](observation_aware_v06/review.py)
-* [`observation_aware_v06/spectra/analyze.py`](observation_aware_v06/spectra/analyze.py)
-* [`observation_aware_v06/statistics/adversarial.py`](observation_aware_v06/statistics/adversarial.py)
-* [`observation_aware_v06/statistics/coverage_report.py`](observation_aware_v06/statistics/coverage_report.py)
-* [`observation_aware_v06/statistics/event_level.py`](observation_aware_v06/statistics/event_level.py)
-* [`observation_aware_v06/statistics/exact_reference.py`](observation_aware_v06/statistics/exact_reference.py)
-* [`observation_aware_v06/statistics/interval_arithmetic.py`](observation_aware_v06/statistics/interval_arithmetic.py)
-* [`observation_aware_v06/statistics/max_block.py`](observation_aware_v06/statistics/max_block.py)
-* [`observation_aware_v06/statistics/rank_solver.py`](observation_aware_v06/statistics/rank_solver.py)
-* [`observation_aware_v06/statistics/robust_bound.py`](observation_aware_v06/statistics/robust_bound.py)
-* [`observation_aware_v06/tests/protocol.py`](observation_aware_v06/tests/protocol.py)
-* [`observation_aware_v06/tests/signed.py`](observation_aware_v06/tests/signed.py)
-* [`observation_aware_v06/verify6.py`](observation_aware_v06/verify6.py)
-* [`observation_aware_v06/warp6.py`](observation_aware_v06/warp6.py)
+* [`observation_aware_v07/audit7.py`](observation_aware_v07/audit7.py)
+* [`observation_aware_v07/build7.py`](observation_aware_v07/build7.py)
+* [`observation_aware_v07/challenge7.py`](observation_aware_v07/challenge7.py)
+* [`observation_aware_v07/collect7.py`](observation_aware_v07/collect7.py)
+* [`observation_aware_v07/engine7.py`](observation_aware_v07/engine7.py)
+* [`observation_aware_v07/freeze7.py`](observation_aware_v07/freeze7.py)
+* [`observation_aware_v07/recruit7.py`](observation_aware_v07/recruit7.py)
+* [`observation_aware_v07/review7.py`](observation_aware_v07/review7.py)
+* [`observation_aware_v07/sign7.py`](observation_aware_v07/sign7.py)
+* [`observation_aware_v07/spectral7.py`](observation_aware_v07/spectral7.py)
+* [`observation_aware_v07/statistics/candidate/adversarial.py`](observation_aware_v07/statistics/candidate/adversarial.py)
+* [`observation_aware_v07/statistics/candidate/coverage_report.py`](observation_aware_v07/statistics/candidate/coverage_report.py)
+* [`observation_aware_v07/statistics/candidate/event_level.py`](observation_aware_v07/statistics/candidate/event_level.py)
+* [`observation_aware_v07/statistics/candidate/exact_reference.py`](observation_aware_v07/statistics/candidate/exact_reference.py)
+* [`observation_aware_v07/statistics/candidate/interval_arithmetic.py`](observation_aware_v07/statistics/candidate/interval_arithmetic.py)
+* [`observation_aware_v07/statistics/candidate/max_block.py`](observation_aware_v07/statistics/candidate/max_block.py)
+* [`observation_aware_v07/statistics/candidate/rank_solver.py`](observation_aware_v07/statistics/candidate/rank_solver.py)
+* [`observation_aware_v07/statistics/candidate/robust_bound.py`](observation_aware_v07/statistics/candidate/robust_bound.py)
+* [`observation_aware_v07/statistics/reference/design.py`](observation_aware_v07/statistics/reference/design.py)
+* [`observation_aware_v07/statistics/reference/planning.py`](observation_aware_v07/statistics/reference/planning.py)
+* [`observation_aware_v07/statistics/reference/protocol.json`](observation_aware_v07/statistics/reference/protocol.json)
+* [`observation_aware_v07/statistics/reference/test_design.py`](observation_aware_v07/statistics/reference/test_design.py)
+* [`observation_aware_v07/tests/reviews.py`](observation_aware_v07/tests/reviews.py)
