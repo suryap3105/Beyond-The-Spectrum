@@ -1,6 +1,6 @@
-# Qualification 1.0.1
+# Qualification 1.0.2 · Design
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/033-v10-n8-qualification-101) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/032-v10-n8-qualification-102) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,14 +12,7 @@ The intake and verification infrastructure was prepared with an empty independen
 
 ## Files added at this stage
 
-* [`v10_n8_qualification_101/acquire.py`](v10_n8_qualification_101/acquire.py)
-* [`v10_n8_qualification_101/clusters.py`](v10_n8_qualification_101/clusters.py)
-* [`v10_n8_qualification_101/frozen.py`](v10_n8_qualification_101/frozen.py)
-* [`v10_n8_qualification_101/host_stress.py`](v10_n8_qualification_101/host_stress.py)
-* [`v10_n8_qualification_101/outcomes.py`](v10_n8_qualification_101/outcomes.py)
-* [`v10_n8_qualification_101/power.py`](v10_n8_qualification_101/power.py)
-* [`v10_n8_qualification_101/protocol.json`](v10_n8_qualification_101/protocol.json)
-* [`v10_n8_qualification_101/reconcile.py`](v10_n8_qualification_101/reconcile.py)
-* [`v10_n8_qualification_101/rotations.py`](v10_n8_qualification_101/rotations.py)
-* [`v10_n8_qualification_101/seal.py`](v10_n8_qualification_101/seal.py)
-* [`v10_n8_qualification_101/workflow.py`](v10_n8_qualification_101/workflow.py)
+* [`v10_n8_qualification_102/design.py`](v10_n8_qualification_102/design.py)
+* [`v10_n8_qualification_102/planning.py`](v10_n8_qualification_102/planning.py)
+* [`v10_n8_qualification_102/protocol.json`](v10_n8_qualification_102/protocol.json)
+* [`v10_n8_qualification_102/test_design.py`](v10_n8_qualification_102/test_design.py)
