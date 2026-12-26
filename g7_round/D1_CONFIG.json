@@ -1,0 +1,87 @@
+{
+  "step": "D1",
+  "allow": {
+    "sealed": "receipt and identity manifest only",
+    "development": "existing approved projects and previously published aggregate reports",
+    "training": false,
+    "scoring": false,
+    "new_data": false,
+    "V11": false
+  },
+  "host_commit": "48955fcf775ea5aed17530c85a623a603ad3de2b",
+  "tail_commit": "90f8ce3581127f1833b0c20e7381c2a0863ce5ad",
+  "lock": {
+    "receipt": "oanet_0.8/preregistration/FINAL_LOCK.json",
+    "receipt_sha": "7d546ea9ec7821ecfb946a5d5be56f13028747d64cf21ab82c4aa2c08218e813",
+    "ids": "oanet_0.8/data/processed/FINAL_TEST_IDS.txt",
+    "ids_sha": "790b693fb42a716530210106e060c46e0602e06c7fe81ee9ccfbecda8d9a533a",
+    "user_counts": [
+      956,
+      37,
+      919
+    ],
+    "registry_user": [
+      28,
+      0
+    ]
+  },
+  "D1_frame": {
+    "denominator": 2029,
+    "ibc": 109,
+    "arm": "P0",
+    "season_caps": [
+      25,
+      25,
+      12
+    ],
+    "n_features": 94,
+    "sparse_lt": 14,
+    "bins": [
+      [
+        1,
+        25
+      ],
+      [
+        26,
+        50
+      ],
+      [
+        51,
+        100
+      ],
+      [
+        101,
+        null
+      ]
+    ],
+    "horizon": 90,
+    "seed": 1472026,
+    "bootstrap": 20000,
+    "quantiles": [
+      0.025,
+      0.975
+    ]
+  },
+  "G7": {
+    "review_fraction": [
+      62,
+      2029
+    ],
+    "apportion": "largest remainder, pooled nearest half up, earlier season breaks equal remainders",
+    "primary": 3,
+    "secondary": 5,
+    "alpha": 0.05,
+    "component_confidence": 0.975,
+    "strict": true,
+    "scenarios": [
+      "fixed 29/62 precision",
+      "fixed (29/62)/(109/2029) enrichment",
+      "fixed 39/75 precision from 2021-23"
+    ]
+  },
+  "subsequent_candidates": [
+    "C1",
+    "C2"
+  ],
+  "stop": "Gate D1"
+}

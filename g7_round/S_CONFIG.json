@@ -1,0 +1,104 @@
+{
+  "stage": "S",
+  "input_commit": "8bc44ea9932a2df4dc463f1c82fd567dcd7c1520",
+  "protocol": "d28d9e5",
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "last_period": "2026 H1",
+  "prefix_days": 90,
+  "strict_before": true,
+  "trial_seed": 82037,
+  "stability": [
+    82037,
+    82038,
+    82039,
+    82040,
+    82041
+  ],
+  "review": [
+    62,
+    2029
+  ],
+  "development_capacity": "pooled round half up, season largest remainder, older first",
+  "ties": "omit crossing score block, do not backfill",
+  "primary_decision": "C2 if TP(C2) - TP(C1) >= 3 else C1",
+  "margin": 3,
+  "physical": "94 ordered redshift-blind features of P0prime, training-only medians",
+  "host": [
+    "redshift",
+    "sigma_z",
+    "peak_abs",
+    "peak_err",
+    "gr",
+    "luminosity",
+    "dlr"
+  ],
+  "host_missing": "native ExtraTrees and LightGBM, fold-only medians for logistic regression, no indicator",
+  "C1": "P0prime",
+  "C2": "P0prime + 7 host columns",
+  "arm_order": [
+    "C1",
+    "C2"
+  ],
+  "model": {
+    "tree": {
+      "n_estimators": 300,
+      "min_samples_leaf": 2,
+      "max_features": 0.35
+    },
+    "boost": {
+      "n_estimators": 135,
+      "learning_rate": 0.04,
+      "max_depth": 4,
+      "num_leaves": 11,
+      "min_child_samples": 10,
+      "reg_lambda": 2,
+      "colsample_bytree": 0.65
+    },
+    "logistic": {
+      "C": 0.04,
+      "max_iter": 900,
+      "class_weight": "balanced"
+    },
+    "mix": [
+      0.45,
+      0.35,
+      0.2
+    ],
+    "smoothing": 0.005
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 1472026,
+    "strata": "trigger year",
+    "tails": [
+      0.025,
+      0.975
+    ]
+  },
+  "bins": [
+    25,
+    50,
+    100
+  ],
+  "sparse_lt": 14,
+  "thresholds": [
+    3,
+    5
+  ],
+  "G7": {
+    "sealed": true,
+    "stage1_ref": 1670,
+    "pool": 956,
+    "k": 29,
+    "max_diff_pp": 10,
+    "score": false
+  },
+  "V11": false
+}
