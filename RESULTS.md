@@ -1,39 +1,33 @@
-# V10.N5 · Envelope identifiability
+# V10.N6 · Low false-positive rates
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/041-v10-n5) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/040-v10-n6) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 34 · N5 · Envelope identifiability
+### 35 · N6 · Interpolation correction
 
-The five-way intersection for the proposed physical test was empty. The separate same-parent sparse study retained 869 events with 45 Ibc. Direct 90-day histories and the H observation schedule represented different measurement policies.
+An observation in the wrong filter could hide a long same-band gap. The corrected check used consecutive qualifying measurements in the same filter. The two-screen union exceeded both matched false-positive budgets. A half-strength residual correction instead found 15 Ibc at 18 false positives against H’s 12. Its paired gain interval was −2 to +9.
 
 ## Files added at this stage
 
-* [`v10_n5/anchor5.py`](v10_n5/anchor5.py)
-* [`v10_n5/audit5.py`](v10_n5/audit5.py)
-* [`v10_n5/bands5.py`](v10_n5/bands5.py)
-* [`v10_n5/base5.py`](v10_n5/base5.py)
-* [`v10_n5/checkpoint5.py`](v10_n5/checkpoint5.py)
-* [`v10_n5/checks5.py`](v10_n5/checks5.py)
-* [`v10_n5/cohort5.py`](v10_n5/cohort5.py)
-* [`v10_n5/eval5.py`](v10_n5/eval5.py)
-* [`v10_n5/features5.py`](v10_n5/features5.py)
-* [`v10_n5/gates5.py`](v10_n5/gates5.py)
-* [`v10_n5/grid5.py`](v10_n5/grid5.py)
-* [`v10_n5/grid_fetch.py`](v10_n5/grid_fetch.py)
-* [`v10_n5/history5.py`](v10_n5/history5.py)
-* [`v10_n5/models_archive.py`](v10_n5/models_archive.py)
-* [`v10_n5/observability5.py`](v10_n5/observability5.py)
-* [`v10_n5/older.py`](v10_n5/older.py)
-* [`v10_n5/osc_index5.py`](v10_n5/osc_index5.py)
-* [`v10_n5/phase5.py`](v10_n5/phase5.py)
-* [`v10_n5/posterior5.py`](v10_n5/posterior5.py)
-* [`v10_n5/recovery5.py`](v10_n5/recovery5.py)
-* [`v10_n5/run.py`](v10_n5/run.py)
-* [`v10_n5/sedona5.py`](v10_n5/sedona5.py)
-* [`v10_n5/shadow5.py`](v10_n5/shadow5.py)
-* [`v10_n5/study5.py`](v10_n5/study5.py)
-* [`v10_n5/validate_bands5.py`](v10_n5/validate_bands5.py)
+* [`v10_n6/acquire6.py`](v10_n6/acquire6.py)
+* [`v10_n6/addon6.py`](v10_n6/addon6.py)
+* [`v10_n6/archives6.py`](v10_n6/archives6.py)
+* [`v10_n6/audit6.py`](v10_n6/audit6.py)
+* [`v10_n6/bounds6.py`](v10_n6/bounds6.py)
+* [`v10_n6/core6.py`](v10_n6/core6.py)
+* [`v10_n6/des_meta.py`](v10_n6/des_meta.py)
+* [`v10_n6/des_run6.py`](v10_n6/des_run6.py)
+* [`v10_n6/diagnose6.py`](v10_n6/diagnose6.py)
+* [`v10_n6/evaluate6.py`](v10_n6/evaluate6.py)
+* [`v10_n6/explain6.py`](v10_n6/explain6.py)
+* [`v10_n6/gri6.py`](v10_n6/gri6.py)
+* [`v10_n6/results/comparison.csv`](v10_n6/results/comparison.csv)
+* [`v10_n6/roster6.py`](v10_n6/roster6.py)
+* [`v10_n6/run.py`](v10_n6/run.py)
+* [`v10_n6/shadow6.py`](v10_n6/shadow6.py)
+* [`v10_n6/tail6.py`](v10_n6/tail6.py)
+* [`v10_n6/uncertainty6.py`](v10_n6/uncertainty6.py)
+* [`v10_n6/validation6.py`](v10_n6/validation6.py)
