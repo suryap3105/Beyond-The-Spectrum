@@ -1,0 +1,13 @@
+{
+  "experiment":"V10.N historical research, frozen H, V11 closed",
+  "seed":1739,
+  "prevalence":0.083,
+  "target":{"tp":50,"fp":56,"sparse_negatives":1410,"strict_fp":12},
+  "design":"Fit, calibration and cutoff roles remain disjoint in each existing ZTF rotation. No YSE spectroscopic event may train any part. Only unlabelled YSE train identities after protected name and sky exclusion may pretrain. No search on the 52.",
+  "paired":"Require published spectroscopic class, >=10 clean ZTF points over >=5 nights including g and r, >=2 additional i/z and a 3-sigma ZTF trigger. Evaluate the same parents on actual first 90 days through that horizon. A all released grizXY, B XY, C degrade XY using real sparse training schedules with fixed donor before outcomes, D add archival host, E add i/z through last sparse visit only, F photometric student from simulated spectra only. Full-window comparisons are retrospective.",
+  "primary":"Main sparse candidate combines calibrated conditional density comparisons with separate hard-negative ranks and optional association-weighted host evidence. Compare against no host, evidence alone, uniform-prior ranking, purely discriminative controls and H. Do not optimize on results.",
+  "evaluation":"Pooled test rank diagnostics at 12, 32, 56 FP, matched FPR on other sizes, and actual cutoff-role transfers. Never break score ties at a budget. Class priors apply separately. Report coverage, AP, standardized precision, macro F1, log loss and Brier. No safety claim based on ranking alone.",
+  "scheduler":"Gate any scheduling experiment on paired improvement with added information. Require positive lower 95% paired gain in AP and at least equal sensitivity at matched FPR on real histories. No automatic scheduling or live observations.",
+  "n_per_class":768,
+  "bootstrap":1500
+}
