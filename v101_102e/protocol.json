@@ -1,0 +1,4 @@
+{
+  "date": "2026-12-17",
+  "reason": "Tighten pre-outcome window for v10/prospective.py protected dates. Discovery 2026-01-01 through 2026-08-31, trigger+90 strictly before 2026-12-01 (MJD 61375). Exclude BTS peaks in protected period. Only the date-restricted subset of the bulk registry and logs is used. Registry SN discovery frame. BTS and logs are corroboration, never model inputs. Abstain on cross-family disagreements. No new access to V11 shadow forecasts or outcomes. Role test is sequestered from modeling."
+}

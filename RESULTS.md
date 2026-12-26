@@ -1,6 +1,6 @@
-# V10.D replication · Second night
+# V10.1E–2E · Safeguards
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/061-v101-102d-replication) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/060-v101-102e) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,23 +12,20 @@ No host-distance policy passed all eight checks among 32 policies. Measurement a
 
 ## Files added at this stage
 
-* [`v101_102d_replication/analysis_d.py`](v101_102d_replication/analysis_d.py)
-* [`v101_102d_replication/archive_d.py`](v101_102d_replication/archive_d.py)
-* [`v101_102d_replication/audit_d.py`](v101_102d_replication/audit_d.py)
-* [`v101_102d_replication/common_d.py`](v101_102d_replication/common_d.py)
-* [`v101_102d_replication/diagnosis_d.py`](v101_102d_replication/diagnosis_d.py)
-* [`v101_102d_replication/enroll_d.py`](v101_102d_replication/enroll_d.py)
-* [`v101_102d_replication/eso_d.py`](v101_102d_replication/eso_d.py)
-* [`v101_102d_replication/forecast_d.py`](v101_102d_replication/forecast_d.py)
-* [`v101_102d_replication/gcn_d.py`](v101_102d_replication/gcn_d.py)
-* [`v101_102d_replication/outcomes_d.py`](v101_102d_replication/outcomes_d.py)
-* [`v101_102d_replication/packet_d.py`](v101_102d_replication/packet_d.py)
-* [`v101_102d_replication/phot_d.py`](v101_102d_replication/phot_d.py)
-* [`v101_102d_replication/products_d.py`](v101_102d_replication/products_d.py)
-* [`v101_102d_replication/queue_d.py`](v101_102d_replication/queue_d.py)
-* [`v101_102d_replication/release_d.py`](v101_102d_replication/release_d.py)
-* [`v101_102d_replication/results/metrics.csv`](v101_102d_replication/results/metrics.csv)
-* [`v101_102d_replication/run.py`](v101_102d_replication/run.py)
-* [`v101_102d_replication/spectra_d.py`](v101_102d_replication/spectra_d.py)
-* [`v101_102d_replication/streams_d.py`](v101_102d_replication/streams_d.py)
-* [`v101_102d_replication/times_d.py`](v101_102d_replication/times_d.py)
+* [`v101_102e/acquire_e.py`](v101_102e/acquire_e.py)
+* [`v101_102e/alerts_e.py`](v101_102e/alerts_e.py)
+* [`v101_102e/assess_e.py`](v101_102e/assess_e.py)
+* [`v101_102e/base_e.py`](v101_102e/base_e.py)
+* [`v101_102e/eso_e.py`](v101_102e/eso_e.py)
+* [`v101_102e/fetch_e.py`](v101_102e/fetch_e.py)
+* [`v101_102e/histories_e.py`](v101_102e/histories_e.py)
+* [`v101_102e/merged_e.py`](v101_102e/merged_e.py)
+* [`v101_102e/outcomes_e.py`](v101_102e/outcomes_e.py)
+* [`v101_102e/prospective_e.py`](v101_102e/prospective_e.py)
+* [`v101_102e/protocol.json`](v101_102e/protocol.json)
+* [`v101_102e/rehearsal_e.py`](v101_102e/rehearsal_e.py)
+* [`v101_102e/repair_e.py`](v101_102e/repair_e.py)
+* [`v101_102e/review_intake.py`](v101_102e/review_intake.py)
+* [`v101_102e/run.py`](v101_102e/run.py)
+* [`v101_102e/time_e.py`](v101_102e/time_e.py)
+* [`v101_102e/trace_e.py`](v101_102e/trace_e.py)
