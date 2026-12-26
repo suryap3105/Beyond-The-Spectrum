@@ -1,6 +1,8 @@
-# First consolidated analysis
+# Second analysis and evidence audit
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/004-manuscript-full) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/003-manuscript-v2) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+
+This revision consolidated the chronological and withheld studies with an evidence audit. The separate source package and review notes are encrypted. The reported analysis retained the original outcomes.
 
 ## Recorded evidence
 
@@ -12,6 +14,12 @@ The first paper focused on the error audit. The subsequent 15-page IEEE conferen
 
 ## Files added at this stage
 
-* [`manuscript_full/evidence.py`](manuscript_full/evidence.py)
-* [`manuscript_full/figures.py`](manuscript_full/figures.py)
-* [`manuscript_full/verify.py`](manuscript_full/verify.py)
+* [`manuscript_v2/bibliography.py`](manuscript_v2/bibliography.py)
+* [`manuscript_v2/bundle.py`](manuscript_v2/bundle.py)
+* [`manuscript_v2/compare.py`](manuscript_v2/compare.py)
+* [`manuscript_v2/displays.py`](manuscript_v2/displays.py)
+* [`manuscript_v2/package.py`](manuscript_v2/package.py)
+* [`manuscript_v2/panels.py`](manuscript_v2/panels.py)
+* [`manuscript_v2/pdf_check.py`](manuscript_v2/pdf_check.py)
+* [`manuscript_v2/snapshot.py`](manuscript_v2/snapshot.py)
+* [`manuscript_v2/trace.py`](manuscript_v2/trace.py)
