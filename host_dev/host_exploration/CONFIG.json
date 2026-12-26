@@ -1,0 +1,42 @@
+{
+  "status": "exploratory after unmasking",
+  "baseline": "e6c12a7d8592446a3e738741a5dc3d4f35d7d402",
+  "parent_config": "48f225c6e8e1772e17fa434cde4ffa7b123a6259d41cae36c59c9ed2456e27fb",
+  "queue_lock": "79334c0bb26390ff688363ce4030d3ab9b7bc964",
+  "coordinates": "00a864ef55a56facf0a92cd766634c16423603322db766aa23d6acf512744739",
+  "n": 2029,
+  "seed": 82037,
+  "arms": [
+    "H1",
+    "H2"
+  ],
+  "horizon": 90,
+  "capacities": [
+    [
+      10,
+      10,
+      5
+    ],
+    [
+      25,
+      25,
+      12
+    ],
+    [
+      50,
+      50,
+      25
+    ]
+  ],
+  "primary": 25,
+  "resample": "reuse confirmation/lock/memberships.npz sample exactly",
+  "B": 20000,
+  "alpha": 0.05,
+  "holm_family": [
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "catalogue": "PanSTARRS_DR1 plus HLSP_PS1_STRM",
+  "sql": "confirmation/hosts.sql"
+}
