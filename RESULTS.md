@@ -1,62 +1,26 @@
-# G7 · Frozen host ranking
+# Exploratory error audit
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/006-g7-round) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/005-posthoc-audit) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 86 · Development before G7
+### 90 · Exploratory post hoc audit
 
-Two admission-dependent parents and 43 ambiguities were excluded from 6,332 starting identities. The 6,287 retained parents included 385 Ibc. C1 retrained the P0′ recipe. C2 added seven host measurements without a missing-host flag. Trees handled absent host features natively and the linear branch used training medians. The fixed blind admission gate remained common.
+The disjoint cohorts contained 2,985 distinct identifiers and 146 Ibc. Rolling predictions were excluded. The trios differed by cohort. All three applicable queues missed 67 of 109 confirmation Ibc and 13 of 37 G7 Ibc. Across both cohorts, 80 of 146 were missed by all and 120 by at least one. The single-band and one-to-six-observation groups each had 18 misses among 19 Ibc. Only eight parents belonged to both.
 
-### 87 · Rolling selection and freeze
+### 91 · Disagreement and spectral review
 
-On 4,764 rolling-origin evaluation parents with 216 Ibc, C1 found 75 and C2 found 80 in 146 reviews. C2 gained eleven and displaced six. Its +5 interval [−3, +12] included zero, but the registered selection margin was three. Sparse recovery was unchanged. Five C2 seeds returned 80, 80, 83, 82 and 81. The original seed remained fixed. The final C2 fit used 6,111 supported parents, 372 Ibc.
-
-### 88 · Single G7 evaluation
-
-The protocol required a label-blind quality check with ten-percentage-point limits on fit success and admission. Three queues were locked before the single outcome join. One pooled budget of 29 applied to 956 withheld objects with 37 Ibc. C2 found 20, P0′ found 21 and the released Superphot+ fold found 14. C2 precision was 69.0% [50.8%, 82.7%], recall 54.1% [38.4%, 69.0%] and enrichment 17.82× [8.72×, 31.22×]. Both the primary 3× and secondary 5× lower-bound benchmarks passed.
-
-### 89 · Limits of the G7 claim
-
-C2 minus P0′ was −1 [−4, +4], within noise, with no causal explanation. C2 minus the released fold was +6 [+1, +11], descriptive only. G7 required two bands and overlapped development seasons. Earlier aggregate analyses included linked identities and informed the review of ranking, admission and pipeline shift. Registry-only matches covered 28 of 37 Ibc and zero of 919 controls. The chronological result remains primary. Neither study establishes future-season transfer.
+The confirmation P0′ and released lists shared 30 of 62 slots. Each found nine Ibc in its 32 exclusive places. C2 and P0′ shared 22 of 29 G7 places. Sixteen distinct selected IIb across both evaluations were reviewed descriptively. Eighty-five distinct priority objects were flagged for qualified spectral review. No label was changed. In G7, C2 recovered 16 of 28 registry-only and four of nine other Ibc. The confirmation had 43 Ibc with unknown exposure.
 
 ## Files added at this stage
 
-* [`g7_round/D1_CONFIG.json`](g7_round/D1_CONFIG.json)
-* [`g7_round/G7_STRM.sql`](g7_round/G7_STRM.sql)
-* [`g7_round/S_CONFIG.json`](g7_round/S_CONFIG.json)
-* [`g7_round/S_STRM.sql`](g7_round/S_STRM.sql)
-* [`g7_round/adapter_check.py`](g7_round/adapter_check.py)
-* [`g7_round/blind_adapter.py`](g7_round/blind_adapter.py)
-* [`g7_round/check.py`](g7_round/check.py)
-* [`g7_round/d1.py`](g7_round/d1.py)
-* [`g7_round/development/paired.csv`](g7_round/development/paired.csv)
-* [`g7_round/development/summary.csv`](g7_round/development/summary.csv)
-* [`g7_round/effects.py`](g7_round/effects.py)
-* [`g7_round/freeze/config.json`](g7_round/freeze/config.json)
-* [`g7_round/go_common.py`](g7_round/go_common.py)
-* [`g7_round/go_gate.py`](g7_round/go_gate.py)
-* [`g7_round/go_hosts.py`](g7_round/go_hosts.py)
-* [`g7_round/go_inputs.py`](g7_round/go_inputs.py)
-* [`g7_round/go_lock.py`](g7_round/go_lock.py)
-* [`g7_round/go_outcomes.py`](g7_round/go_outcomes.py)
-* [`g7_round/go_published.py`](g7_round/go_published.py)
-* [`g7_round/go_report.py`](g7_round/go_report.py)
-* [`g7_round/ledger_intervals.csv`](g7_round/ledger_intervals.csv)
-* [`g7_round/release/outcomes/contamination.csv`](g7_round/release/outcomes/contamination.csv)
-* [`g7_round/release/outcomes/misses.csv`](g7_round/release/outcomes/misses.csv)
-* [`g7_round/release/outcomes/overlap.csv`](g7_round/release/outcomes/overlap.csv)
-* [`g7_round/release/outcomes/paired.csv`](g7_round/release/outcomes/paired.csv)
-* [`g7_round/release/outcomes/summary.csv`](g7_round/release/outcomes/summary.csv)
-* [`g7_round/release/outcomes/types.csv`](g7_round/release/outcomes/types.csv)
-* [`g7_round/run.py`](g7_round/run.py)
-* [`g7_round/s_check.py`](g7_round/s_check.py)
-* [`g7_round/s_fit.py`](g7_round/s_fit.py)
-* [`g7_round/s_freeze.py`](g7_round/s_freeze.py)
-* [`g7_round/s_host.py`](g7_round/s_host.py)
-* [`g7_round/s_inputs.py`](g7_round/s_inputs.py)
-* [`g7_round/s_metrics.py`](g7_round/s_metrics.py)
-* [`g7_round/s_select.py`](g7_round/s_select.py)
-* [`g7_round/s_verify.py`](g7_round/s_verify.py)
+* [`posthoc_audit/atlas.py`](posthoc_audit/atlas.py)
+* [`posthoc_audit/audit.py`](posthoc_audit/audit.py)
+* [`posthoc_audit/plot.py`](posthoc_audit/plot.py)
+* [`posthoc_audit/tables/fit_distributions.csv`](posthoc_audit/tables/fit_distributions.csv)
+* [`posthoc_audit/tables/pairwise_inventory.csv`](posthoc_audit/tables/pairwise_inventory.csv)
+* [`posthoc_audit/tables/taxonomy.csv`](posthoc_audit/tables/taxonomy.csv)
+* [`posthoc_audit/verify_atlas.js`](posthoc_audit/verify_atlas.js)
+* [`posthoc_audit/verify_tables.py`](posthoc_audit/verify_tables.py)

@@ -1,0 +1,965 @@
+evidence,cohort,model,dimension,group,denominator,x,n,rate,lo,hi
+Exploratory post hoc,Confirmation,P0,distance,not admitted,all misses,1,80,0.0125,0.0022099755204522675,0.06746270077668665
+Exploratory post hoc,Confirmation,P0,distance,no eligible score,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,P0,distance,1–5,all misses,2,80,0.025,0.006882893202970655,0.08664432985578009
+Exploratory post hoc,Confirmation,P0,distance,6–10,all misses,5,80,0.0625,0.02698937567084199,0.13810148767274422
+Exploratory post hoc,Confirmation,P0,distance,11–25,all misses,11,80,0.1375,0.07854714324339111,0.22967100066986607
+Exploratory post hoc,Confirmation,P0,distance,26–50,all misses,13,80,0.1625,0.09749819402950374,0.25842904340697714
+Exploratory post hoc,Confirmation,P0,distance,51–100,all misses,22,80,0.275,0.18917757188084203,0.3814405864101452
+Exploratory post hoc,Confirmation,P0,distance,101+,all misses,20,80,0.25,0.1680623185754238,0.35484674619233975
+Exploratory post hoc,Confirmation,P0,distance,1–5,rankable misses,2,73,0.0273972602739726,0.0075457586796076545,0.09450148171690531
+Exploratory post hoc,Confirmation,P0,distance,6–10,rankable misses,5,73,0.0684931506849315,0.029609038651838074,0.15052105040584768
+Exploratory post hoc,Confirmation,P0,distance,11–25,rankable misses,11,73,0.1506849315068493,0.08627676663594903,0.2500190197440823
+Exploratory post hoc,Confirmation,P0,distance,26–50,rankable misses,13,73,0.1780821917808219,0.10713373022955276,0.28121728859126044
+Exploratory post hoc,Confirmation,P0,distance,51–100,rankable misses,22,73,0.3013698630136986,0.20822590579126077,0.41437365901307077
+Exploratory post hoc,Confirmation,P0,distance,101+,rankable misses,20,73,0.273972602739726,0.18491444994664913,0.3856298824169006
+Exploratory post hoc,Confirmation,P0,stage,not admitted,all misses,1,80,0.0125,0.0022099755204522675,0.06746270077668665
+Exploratory post hoc,Confirmation,P0,stage,no eligible score,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,P0,stage,below capacity,all misses,73,80,0.9125,0.8302320449152502,0.9569679982179403
+Exploratory post hoc,Confirmation,P0,total,all,eligible Ibc,80,109,0.7339449541284404,0.6440601309947884,0.8079014133967934
+Exploratory post hoc,Confirmation,P0,label,SN Ib,Ibc in group,26,29,0.896551724137931,0.736149189092262,0.9641851086493229
+Exploratory post hoc,Confirmation,P0,label,SN Ib,all misses,26,80,0.325,0.2324416184435818,0.4335947268938528
+Exploratory post hoc,Confirmation,P0,label,SN Ib/c,Ibc in group,2,4,0.5,0.15003898915214958,0.8499610108478504
+Exploratory post hoc,Confirmation,P0,label,SN Ib/c,all misses,2,80,0.025,0.006882893202970655,0.08664432985578009
+Exploratory post hoc,Confirmation,P0,label,SN Ic,Ibc in group,31,47,0.6595744680851063,0.5167092456194194,0.7783255615622838
+Exploratory post hoc,Confirmation,P0,label,SN Ic,all misses,31,80,0.3875,0.2882456512530508,0.49706342789244295
+Exploratory post hoc,Confirmation,P0,label,SN Ic-BL,Ibc in group,21,29,0.7241379310344828,0.5428286758313405,0.8530124489791204
+Exploratory post hoc,Confirmation,P0,label,SN Ic-BL,all misses,21,80,0.2625,0.17857401488509367,0.3681895966442818
+Exploratory post hoc,Confirmation,P0,count_bin,14–24,Ibc in group,15,26,0.5769230769230769,0.3894861374659171,0.7445555668634343
+Exploratory post hoc,Confirmation,P0,count_bin,14–24,all misses,15,80,0.1875,0.11705310466977326,0.2865832262899312
+Exploratory post hoc,Confirmation,P0,count_bin,1–6,Ibc in group,17,18,0.9444444444444444,0.7424269921812742,0.9901248090216969
+Exploratory post hoc,Confirmation,P0,count_bin,1–6,all misses,17,80,0.2125,0.1371238671769615,0.3142215573059666
+Exploratory post hoc,Confirmation,P0,count_bin,25+,Ibc in group,19,26,0.7307692307692307,0.5391695962082383,0.8629555167798162
+Exploratory post hoc,Confirmation,P0,count_bin,25+,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Confirmation,P0,count_bin,7–13,Ibc in group,29,39,0.7435897435897436,0.5891834407831603,0.8543121945900741
+Exploratory post hoc,Confirmation,P0,count_bin,7–13,all misses,29,80,0.3625,0.2657079306444916,0.4718920549777784
+Exploratory post hoc,Confirmation,P0,density,non-sparse,Ibc in group,34,52,0.6538461538461539,0.5180355424727014,0.7684899233353408
+Exploratory post hoc,Confirmation,P0,density,non-sparse,all misses,34,80,0.425,0.3225656178960178,0.5343071015343114
+Exploratory post hoc,Confirmation,P0,density,sparse,Ibc in group,46,57,0.8070175438596491,0.6865930975223605,0.8886725301994948
+Exploratory post hoc,Confirmation,P0,density,sparse,all misses,46,80,0.575,0.4656928984656886,0.6774343821039822
+Exploratory post hoc,Confirmation,P0,bands,1,Ibc in group,18,19,0.9473684210526315,0.753612688331012,0.9906480059376995
+Exploratory post hoc,Confirmation,P0,bands,1,all misses,18,80,0.225,0.14733207340846638,0.32786789783607356
+Exploratory post hoc,Confirmation,P0,bands,2,Ibc in group,62,90,0.6888888888888889,0.5871717545902345,0.7751414535299087
+Exploratory post hoc,Confirmation,P0,bands,2,all misses,62,80,0.775,0.6721321021639266,0.8526679265915338
+Exploratory post hoc,Confirmation,P0,fit_status,fit,Ibc in group,74,103,0.7184466019417476,0.6249498022691182,0.7962350120970063
+Exploratory post hoc,Confirmation,P0,fit_status,fit,all misses,74,80,0.925,0.8458798391878072,0.9651747507069949
+Exploratory post hoc,Confirmation,P0,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,P0,fit_status,insufficient,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,P0,pipeline,V10 detections,Ibc in group,61,80,0.7625,0.6585922106615945,0.8423532713322537
+Exploratory post hoc,Confirmation,P0,pipeline,V10 detections,all misses,61,80,0.7625,0.6585922106615945,0.8423532713322537
+Exploratory post hoc,Confirmation,P0,pipeline,ZTF 2024 brokers,Ibc in group,19,29,0.6551724137931034,0.4734510409047614,0.80059281473325
+Exploratory post hoc,Confirmation,P0,pipeline,ZTF 2024 brokers,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Confirmation,P0,salt_bin,10%+,Ibc in group,11,11,1.0,0.7411670330319684,1.0
+Exploratory post hoc,Confirmation,P0,salt_bin,10%+,all misses,11,80,0.1375,0.07854714324339111,0.22967100066986607
+Exploratory post hoc,Confirmation,P0,salt_bin,5–<10%,Ibc in group,14,18,0.7777777777777778,0.5478541568378738,0.909990718913983
+Exploratory post hoc,Confirmation,P0,salt_bin,5–<10%,all misses,14,80,0.175,0.10720636440977929,0.27257541978831334
+Exploratory post hoc,Confirmation,P0,salt_bin,<5%,Ibc in group,49,74,0.6621621621621622,0.5487851256985736,0.7595338647674634
+Exploratory post hoc,Confirmation,P0,salt_bin,<5%,all misses,49,80,0.6125,0.5029365721075572,0.7117543487469493
+Exploratory post hoc,Confirmation,P0,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,P0,salt_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,P0,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Confirmation,P0,arn_bin,10%+,all misses,3,80,0.0375,0.012834568919911422,0.10454720090045114
+Exploratory post hoc,Confirmation,P0,arn_bin,5–<10%,Ibc in group,14,17,0.8235294117647058,0.5897054143116588,0.9380887336237901
+Exploratory post hoc,Confirmation,P0,arn_bin,5–<10%,all misses,14,80,0.175,0.10720636440977929,0.27257541978831334
+Exploratory post hoc,Confirmation,P0,arn_bin,<5%,Ibc in group,57,83,0.6867469879518072,0.5805862952746208,0.7763860589554854
+Exploratory post hoc,Confirmation,P0,arn_bin,<5%,all misses,57,80,0.7125,0.6053965378701004,0.800130757077301
+Exploratory post hoc,Confirmation,P0,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,P0,arn_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,P0,plateau_bin,10%+,Ibc in group,19,29,0.6551724137931034,0.4734510409047614,0.80059281473325
+Exploratory post hoc,Confirmation,P0,plateau_bin,10%+,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Confirmation,P0,plateau_bin,5–<10%,Ibc in group,34,50,0.68,0.5418970269185593,0.7924178373934315
+Exploratory post hoc,Confirmation,P0,plateau_bin,5–<10%,all misses,34,80,0.425,0.3225656178960178,0.5343071015343114
+Exploratory post hoc,Confirmation,P0,plateau_bin,<5%,Ibc in group,21,24,0.875,0.6899611872949993,0.9565566591987655
+Exploratory post hoc,Confirmation,P0,plateau_bin,<5%,all misses,21,80,0.2625,0.17857401488509367,0.3681895966442818
+Exploratory post hoc,Confirmation,P0,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,P0,plateau_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,P0,cool_bin,5–<10%,Ibc in group,12,14,0.8571428571428571,0.6005862050302966,0.9599060787285352
+Exploratory post hoc,Confirmation,P0,cool_bin,5–<10%,all misses,12,80,0.15,0.08794040506163552,0.24413228561323347
+Exploratory post hoc,Confirmation,P0,cool_bin,<5%,Ibc in group,62,89,0.6966292134831461,0.5946286603942715,0.7823580914791123
+Exploratory post hoc,Confirmation,P0,cool_bin,<5%,all misses,62,80,0.775,0.6721321021639266,0.8526679265915338
+Exploratory post hoc,Confirmation,P0,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,P0,cool_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,published,distance,not admitted,all misses,1,80,0.0125,0.0022099755204522675,0.06746270077668665
+Exploratory post hoc,Confirmation,published,distance,no eligible score,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Confirmation,published,distance,1–5,all misses,3,80,0.0375,0.012834568919911422,0.10454720090045114
+Exploratory post hoc,Confirmation,published,distance,6–10,all misses,4,80,0.05,0.0196135545355443,0.1216227620464301
+Exploratory post hoc,Confirmation,published,distance,11–25,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,published,distance,26–50,all misses,11,80,0.1375,0.07854714324339111,0.22967100066986607
+Exploratory post hoc,Confirmation,published,distance,51–100,all misses,14,80,0.175,0.10720636440977929,0.27257541978831334
+Exploratory post hoc,Confirmation,published,distance,101+,all misses,22,80,0.275,0.18917757188084203,0.3814405864101452
+Exploratory post hoc,Confirmation,published,distance,1–5,rankable misses,3,60,0.05,0.017149502164395668,0.13700516476348515
+Exploratory post hoc,Confirmation,published,distance,6–10,rankable misses,4,60,0.06666666666666667,0.0262286987245062,0.15925357313197164
+Exploratory post hoc,Confirmation,published,distance,11–25,rankable misses,6,60,0.1,0.046642834473884176,0.2014946472397877
+Exploratory post hoc,Confirmation,published,distance,26–50,rankable misses,11,60,0.18333333333333332,0.1055779688919764,0.2991975374646805
+Exploratory post hoc,Confirmation,published,distance,51–100,rankable misses,14,60,0.23333333333333334,0.1443956173664283,0.3543627037760195
+Exploratory post hoc,Confirmation,published,distance,101+,rankable misses,22,60,0.36666666666666664,0.25620916687225426,0.4931699936989695
+Exploratory post hoc,Confirmation,published,stage,not admitted,all misses,1,80,0.0125,0.0022099755204522675,0.06746270077668665
+Exploratory post hoc,Confirmation,published,stage,no eligible score,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Confirmation,published,stage,below capacity,all misses,60,80,0.75,0.6451532538076603,0.8319376814245762
+Exploratory post hoc,Confirmation,published,total,all,eligible Ibc,80,109,0.7339449541284404,0.6440601309947884,0.8079014133967934
+Exploratory post hoc,Confirmation,published,label,SN Ib,Ibc in group,25,29,0.8620689655172413,0.6944100627964798,0.9450256003588804
+Exploratory post hoc,Confirmation,published,label,SN Ib,all misses,25,80,0.3125,0.22150404112894825,0.4206777574468744
+Exploratory post hoc,Confirmation,published,label,SN Ib/c,Ibc in group,4,4,1.0,0.5101091635454027,1.0
+Exploratory post hoc,Confirmation,published,label,SN Ib/c,all misses,4,80,0.05,0.0196135545355443,0.1216227620464301
+Exploratory post hoc,Confirmation,published,label,SN Ic,Ibc in group,32,47,0.6808510638297872,0.5383265689689715,0.7960462125036255
+Exploratory post hoc,Confirmation,published,label,SN Ic,all misses,32,80,0.4,0.29961827595870943,0.5095453499483961
+Exploratory post hoc,Confirmation,published,label,SN Ic-BL,Ibc in group,19,29,0.6551724137931034,0.4734510409047614,0.80059281473325
+Exploratory post hoc,Confirmation,published,label,SN Ic-BL,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Confirmation,published,count_bin,14–24,Ibc in group,14,26,0.5384615384615384,0.35457938746858797,0.7124414646960878
+Exploratory post hoc,Confirmation,published,count_bin,14–24,all misses,14,80,0.175,0.10720636440977929,0.27257541978831334
+Exploratory post hoc,Confirmation,published,count_bin,1–6,Ibc in group,18,18,1.0,0.8241207763533425,1.0
+Exploratory post hoc,Confirmation,published,count_bin,1–6,all misses,18,80,0.225,0.14733207340846638,0.32786789783607356
+Exploratory post hoc,Confirmation,published,count_bin,25+,Ibc in group,18,26,0.6923076923076923,0.5001174167780164,0.8349868440453624
+Exploratory post hoc,Confirmation,published,count_bin,25+,all misses,18,80,0.225,0.14733207340846638,0.32786789783607356
+Exploratory post hoc,Confirmation,published,count_bin,7–13,Ibc in group,30,39,0.7692307692307693,0.6166374277165825,0.8735419587485715
+Exploratory post hoc,Confirmation,published,count_bin,7–13,all misses,30,80,0.375,0.2769417870153118,0.48451274536857003
+Exploratory post hoc,Confirmation,published,density,non-sparse,Ibc in group,32,52,0.6153846153846154,0.47959873715819396,0.7352953621978378
+Exploratory post hoc,Confirmation,published,density,non-sparse,all misses,32,80,0.4,0.29961827595870943,0.5095453499483961
+Exploratory post hoc,Confirmation,published,density,sparse,Ibc in group,48,57,0.8421052631578947,0.7263682305936198,0.9146420402964474
+Exploratory post hoc,Confirmation,published,density,sparse,all misses,48,80,0.6,0.490454650051604,0.7003817240412906
+Exploratory post hoc,Confirmation,published,bands,1,Ibc in group,19,19,1.0,0.8318207759473838,0.9999999999999999
+Exploratory post hoc,Confirmation,published,bands,1,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Confirmation,published,bands,2,Ibc in group,61,90,0.6777777777777778,0.5756683783279567,0.7653322881380605
+Exploratory post hoc,Confirmation,published,bands,2,all misses,61,80,0.7625,0.6585922106615945,0.8423532713322537
+Exploratory post hoc,Confirmation,published,fit_status,fit,Ibc in group,74,103,0.7184466019417476,0.6249498022691182,0.7962350120970063
+Exploratory post hoc,Confirmation,published,fit_status,fit,all misses,74,80,0.925,0.8458798391878072,0.9651747507069949
+Exploratory post hoc,Confirmation,published,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,published,fit_status,insufficient,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,published,pipeline,V10 detections,Ibc in group,61,80,0.7625,0.6585922106615945,0.8423532713322537
+Exploratory post hoc,Confirmation,published,pipeline,V10 detections,all misses,61,80,0.7625,0.6585922106615945,0.8423532713322537
+Exploratory post hoc,Confirmation,published,pipeline,ZTF 2024 brokers,Ibc in group,19,29,0.6551724137931034,0.4734510409047614,0.80059281473325
+Exploratory post hoc,Confirmation,published,pipeline,ZTF 2024 brokers,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Confirmation,published,salt_bin,10%+,Ibc in group,11,11,1.0,0.7411670330319684,1.0
+Exploratory post hoc,Confirmation,published,salt_bin,10%+,all misses,11,80,0.1375,0.07854714324339111,0.22967100066986607
+Exploratory post hoc,Confirmation,published,salt_bin,5–<10%,Ibc in group,13,18,0.7222222222222222,0.4912734343970254,0.8750024662044599
+Exploratory post hoc,Confirmation,published,salt_bin,5–<10%,all misses,13,80,0.1625,0.09749819402950374,0.25842904340697714
+Exploratory post hoc,Confirmation,published,salt_bin,<5%,Ibc in group,50,74,0.6756756756756757,0.5626529887491833,0.7713592509223566
+Exploratory post hoc,Confirmation,published,salt_bin,<5%,all misses,50,80,0.625,0.5154872546314301,0.7230582129846882
+Exploratory post hoc,Confirmation,published,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,published,salt_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,published,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Confirmation,published,arn_bin,10%+,all misses,3,80,0.0375,0.012834568919911422,0.10454720090045114
+Exploratory post hoc,Confirmation,published,arn_bin,5–<10%,Ibc in group,11,17,0.6470588235294118,0.413003634852187,0.8269027960275626
+Exploratory post hoc,Confirmation,published,arn_bin,5–<10%,all misses,11,80,0.1375,0.07854714324339111,0.22967100066986607
+Exploratory post hoc,Confirmation,published,arn_bin,<5%,Ibc in group,60,83,0.7228915662650602,0.6183830552236828,0.8076807224057988
+Exploratory post hoc,Confirmation,published,arn_bin,<5%,all misses,60,80,0.75,0.6451532538076603,0.8319376814245762
+Exploratory post hoc,Confirmation,published,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,published,arn_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,published,plateau_bin,10%+,Ibc in group,14,29,0.4827586206896552,0.3138609015268349,0.6556897811800528
+Exploratory post hoc,Confirmation,published,plateau_bin,10%+,all misses,14,80,0.175,0.10720636440977929,0.27257541978831334
+Exploratory post hoc,Confirmation,published,plateau_bin,5–<10%,Ibc in group,39,50,0.78,0.6475845041874634,0.8724608402978559
+Exploratory post hoc,Confirmation,published,plateau_bin,5–<10%,all misses,39,80,0.4875,0.38107879540381084,0.5950666578345775
+Exploratory post hoc,Confirmation,published,plateau_bin,<5%,Ibc in group,21,24,0.875,0.6899611872949993,0.9565566591987655
+Exploratory post hoc,Confirmation,published,plateau_bin,<5%,all misses,21,80,0.2625,0.17857401488509367,0.3681895966442818
+Exploratory post hoc,Confirmation,published,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,published,plateau_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,published,cool_bin,5–<10%,Ibc in group,10,14,0.7142857142857143,0.4535091567010683,0.8827862135542308
+Exploratory post hoc,Confirmation,published,cool_bin,5–<10%,all misses,10,80,0.125,0.06933557616004864,0.21502802099159668
+Exploratory post hoc,Confirmation,published,cool_bin,<5%,Ibc in group,64,89,0.7191011235955056,0.6181658471673626,0.8019051049201222
+Exploratory post hoc,Confirmation,published,cool_bin,<5%,all misses,64,80,0.8,0.6995375627182918,0.8729715595603922
+Exploratory post hoc,Confirmation,published,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,published,cool_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Confirmation,nested,distance,not admitted,all misses,1,84,0.011904761904761904,0.002104583087549218,0.06439543750771398
+Exploratory post hoc,Confirmation,nested,distance,no eligible score,all misses,0,84,0.0,0.0,0.04373172841465986
+Exploratory post hoc,Confirmation,nested,distance,1–5,all misses,3,84,0.03571428571428571,0.01221966923133537,0.09981693572513449
+Exploratory post hoc,Confirmation,nested,distance,6–10,all misses,6,84,0.07142857142857142,0.033145809935835324,0.14719567156244454
+Exploratory post hoc,Confirmation,nested,distance,11–25,all misses,8,84,0.09523809523809523,0.049051709909559385,0.17682635594992713
+Exploratory post hoc,Confirmation,nested,distance,26–50,all misses,14,84,0.16666666666666666,0.10195742148970749,0.26053039745339907
+Exploratory post hoc,Confirmation,nested,distance,51–100,all misses,17,84,0.20238095238095238,0.13037456789632407,0.3004181275885925
+Exploratory post hoc,Confirmation,nested,distance,101+,all misses,35,84,0.4166666666666667,0.31714838460424716,0.5234735701315294
+Exploratory post hoc,Confirmation,nested,distance,1–5,rankable misses,3,83,0.03614457831325301,0.012367803271745428,0.10095892976960379
+Exploratory post hoc,Confirmation,nested,distance,6–10,rankable misses,6,83,0.07228915662650602,0.03355029552299279,0.1488678609177318
+Exploratory post hoc,Confirmation,nested,distance,11–25,rankable misses,8,83,0.0963855421686747,0.049652740358921935,0.1788263650147196
+Exploratory post hoc,Confirmation,nested,distance,26–50,rankable misses,14,83,0.1686746987951807,0.10322081202109418,0.2634411401512981
+Exploratory post hoc,Confirmation,nested,distance,51–100,rankable misses,17,83,0.20481927710843373,0.13199870771397443,0.30375466785779326
+Exploratory post hoc,Confirmation,nested,distance,101+,rankable misses,35,83,0.42168674698795183,0.3212301490182536,0.5290717669497664
+Exploratory post hoc,Confirmation,nested,stage,not admitted,all misses,1,84,0.011904761904761904,0.002104583087549218,0.06439543750771398
+Exploratory post hoc,Confirmation,nested,stage,no eligible score,all misses,0,84,0.0,0.0,0.04373172841465986
+Exploratory post hoc,Confirmation,nested,stage,below capacity,all misses,83,84,0.9880952380952381,0.935604562492286,0.9978954169124508
+Exploratory post hoc,Confirmation,nested,total,all,eligible Ibc,84,109,0.7706422018348624,0.6833129325107635,0.8395445404128313
+Exploratory post hoc,Confirmation,nested,label,SN Ib,Ibc in group,25,29,0.8620689655172413,0.6944100627964798,0.9450256003588804
+Exploratory post hoc,Confirmation,nested,label,SN Ib,all misses,25,84,0.2976190476190476,0.21044818243737512,0.40249085049236805
+Exploratory post hoc,Confirmation,nested,label,SN Ib/c,Ibc in group,4,4,1.0,0.5101091635454027,1.0
+Exploratory post hoc,Confirmation,nested,label,SN Ib/c,all misses,4,84,0.047619047619047616,0.018671746809490054,0.11613315032758315
+Exploratory post hoc,Confirmation,nested,label,SN Ic,Ibc in group,34,47,0.723404255319149,0.5824143637512111,0.8306343663031734
+Exploratory post hoc,Confirmation,nested,label,SN Ic,all misses,34,84,0.40476190476190477,0.30619602261540485,0.5116576399397685
+Exploratory post hoc,Confirmation,nested,label,SN Ic-BL,Ibc in group,21,29,0.7241379310344828,0.5428286758313405,0.8530124489791204
+Exploratory post hoc,Confirmation,nested,label,SN Ic-BL,all misses,21,84,0.25,0.1697231295486102,0.3521427346587197
+Exploratory post hoc,Confirmation,nested,count_bin,14–24,Ibc in group,16,26,0.6153846153846154,0.4253485008511553,0.7757140556428721
+Exploratory post hoc,Confirmation,nested,count_bin,14–24,all misses,16,84,0.19047619047619047,0.12078697736721435,0.2872374259370989
+Exploratory post hoc,Confirmation,nested,count_bin,1–6,Ibc in group,18,18,1.0,0.8241207763533425,1.0
+Exploratory post hoc,Confirmation,nested,count_bin,1–6,all misses,18,84,0.21428571428571427,0.1400676654499156,0.3134933222156043
+Exploratory post hoc,Confirmation,nested,count_bin,25+,Ibc in group,19,26,0.7307692307692307,0.5391695962082383,0.8629555167798162
+Exploratory post hoc,Confirmation,nested,count_bin,25+,all misses,19,84,0.2261904761904762,0.14986020837445108,0.32646907147167215
+Exploratory post hoc,Confirmation,nested,count_bin,7–13,Ibc in group,31,39,0.7948717948717948,0.644660319864177,0.8922028176928961
+Exploratory post hoc,Confirmation,nested,count_bin,7–13,all misses,31,84,0.36904761904761907,0.2737011850902025,0.47584760092316086
+Exploratory post hoc,Confirmation,nested,density,non-sparse,Ibc in group,35,52,0.6730769230769231,0.5375618936197395,0.7847792554143083
+Exploratory post hoc,Confirmation,nested,density,non-sparse,all misses,35,84,0.4166666666666667,0.31714838460424716,0.5234735701315294
+Exploratory post hoc,Confirmation,nested,density,sparse,Ibc in group,49,57,0.8596491228070176,0.7467553539065591,0.927127238567614
+Exploratory post hoc,Confirmation,nested,density,sparse,all misses,49,84,0.5833333333333334,0.4765264298684706,0.6828516153957529
+Exploratory post hoc,Confirmation,nested,bands,1,Ibc in group,19,19,1.0,0.8318207759473838,0.9999999999999999
+Exploratory post hoc,Confirmation,nested,bands,1,all misses,19,84,0.2261904761904762,0.14986020837445108,0.32646907147167215
+Exploratory post hoc,Confirmation,nested,bands,2,Ibc in group,65,90,0.7222222222222222,0.6220477250293879,0.8042031080531336
+Exploratory post hoc,Confirmation,nested,bands,2,all misses,65,84,0.7738095238095238,0.673530928528328,0.8501397916255489
+Exploratory post hoc,Confirmation,nested,fit_status,fit,Ibc in group,78,103,0.7572815533980582,0.666212482189646,0.8298496325082341
+Exploratory post hoc,Confirmation,nested,fit_status,fit,all misses,78,84,0.9285714285714286,0.8528043284375555,0.9668541900641647
+Exploratory post hoc,Confirmation,nested,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,nested,fit_status,insufficient,all misses,6,84,0.07142857142857142,0.033145809935835324,0.14719567156244454
+Exploratory post hoc,Confirmation,nested,pipeline,V10 detections,Ibc in group,64,80,0.8,0.6995375627182918,0.8729715595603922
+Exploratory post hoc,Confirmation,nested,pipeline,V10 detections,all misses,64,84,0.7619047619047619,0.6606493369287688,0.8402530910445044
+Exploratory post hoc,Confirmation,nested,pipeline,ZTF 2024 brokers,Ibc in group,20,29,0.6896551724137931,0.5076986576690685,0.8272438325551679
+Exploratory post hoc,Confirmation,nested,pipeline,ZTF 2024 brokers,all misses,20,84,0.23809523809523808,0.1597469089554955,0.33935066307123096
+Exploratory post hoc,Confirmation,nested,salt_bin,10%+,Ibc in group,10,11,0.9090909090909091,0.6226415635484045,0.9837678271141154
+Exploratory post hoc,Confirmation,nested,salt_bin,10%+,all misses,10,84,0.11904761904761904,0.06596549247599032,0.2054491577447029
+Exploratory post hoc,Confirmation,nested,salt_bin,5–<10%,Ibc in group,14,18,0.7777777777777778,0.5478541568378738,0.909990718913983
+Exploratory post hoc,Confirmation,nested,salt_bin,5–<10%,all misses,14,84,0.16666666666666666,0.10195742148970749,0.26053039745339907
+Exploratory post hoc,Confirmation,nested,salt_bin,<5%,Ibc in group,54,74,0.7297297297297297,0.6190875157143347,0.8176977207792175
+Exploratory post hoc,Confirmation,nested,salt_bin,<5%,all misses,54,84,0.6428571428571429,0.5362131509036316,0.7370063552636086
+Exploratory post hoc,Confirmation,nested,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,nested,salt_bin,no fit,all misses,6,84,0.07142857142857142,0.033145809935835324,0.14719567156244454
+Exploratory post hoc,Confirmation,nested,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Confirmation,nested,arn_bin,10%+,all misses,3,84,0.03571428571428571,0.01221966923133537,0.09981693572513449
+Exploratory post hoc,Confirmation,nested,arn_bin,5–<10%,Ibc in group,14,17,0.8235294117647058,0.5897054143116588,0.9380887336237901
+Exploratory post hoc,Confirmation,nested,arn_bin,5–<10%,all misses,14,84,0.16666666666666666,0.10195742148970749,0.26053039745339907
+Exploratory post hoc,Confirmation,nested,arn_bin,<5%,Ibc in group,61,83,0.7349397590361446,0.6311383922971717,0.8179558597987683
+Exploratory post hoc,Confirmation,nested,arn_bin,<5%,all misses,61,84,0.7261904761904762,0.622525808389156,0.8100717430423072
+Exploratory post hoc,Confirmation,nested,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,nested,arn_bin,no fit,all misses,6,84,0.07142857142857142,0.033145809935835324,0.14719567156244454
+Exploratory post hoc,Confirmation,nested,plateau_bin,10%+,Ibc in group,16,29,0.5517241379310345,0.37547963210970925,0.715868319769628
+Exploratory post hoc,Confirmation,nested,plateau_bin,10%+,all misses,16,84,0.19047619047619047,0.12078697736721435,0.2872374259370989
+Exploratory post hoc,Confirmation,nested,plateau_bin,5–<10%,Ibc in group,42,50,0.84,0.7148578393696501,0.916625793219666
+Exploratory post hoc,Confirmation,nested,plateau_bin,5–<10%,all misses,42,84,0.5,0.3954393376854136,0.6045606623145864
+Exploratory post hoc,Confirmation,nested,plateau_bin,<5%,Ibc in group,20,24,0.8333333333333334,0.6414692935030095,0.9332132367136705
+Exploratory post hoc,Confirmation,nested,plateau_bin,<5%,all misses,20,84,0.23809523809523808,0.1597469089554955,0.33935066307123096
+Exploratory post hoc,Confirmation,nested,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,nested,plateau_bin,no fit,all misses,6,84,0.07142857142857142,0.033145809935835324,0.14719567156244454
+Exploratory post hoc,Confirmation,nested,cool_bin,5–<10%,Ibc in group,11,14,0.7857142857142857,0.5241076941339973,0.9242861328730683
+Exploratory post hoc,Confirmation,nested,cool_bin,5–<10%,all misses,11,84,0.13095238095238096,0.07472221316943051,0.21946072923186605
+Exploratory post hoc,Confirmation,nested,cool_bin,<5%,Ibc in group,67,89,0.7528089887640449,0.653979616856503,0.8307176355521334
+Exploratory post hoc,Confirmation,nested,cool_bin,<5%,all misses,67,84,0.7976190476190477,0.6995818724114075,0.8696254321036759
+Exploratory post hoc,Confirmation,nested,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,nested,cool_bin,no fit,all misses,6,84,0.07142857142857142,0.033145809935835324,0.14719567156244454
+Exploratory post hoc,Confirmation,missed_by_all,total,all,eligible Ibc,67,109,0.6146788990825688,0.5208956522263049,0.7006541244362352
+Exploratory post hoc,Confirmation,missed_by_all,label,SN Ib,Ibc in group,24,29,0.8275862068965517,0.6545156010980477,0.9240214274710876
+Exploratory post hoc,Confirmation,missed_by_all,label,SN Ib,all misses,24,67,0.3582089552238806,0.25398057076391617,0.4778149016007814
+Exploratory post hoc,Confirmation,missed_by_all,label,SN Ib/c,Ibc in group,2,4,0.5,0.15003898915214958,0.8499610108478504
+Exploratory post hoc,Confirmation,missed_by_all,label,SN Ib/c,all misses,2,67,0.029850746268656716,0.00822469483889797,0.10246555563352011
+Exploratory post hoc,Confirmation,missed_by_all,label,SN Ic,Ibc in group,24,47,0.5106382978723404,0.37242453748226845,0.6472444496631783
+Exploratory post hoc,Confirmation,missed_by_all,label,SN Ic,all misses,24,67,0.3582089552238806,0.25398057076391617,0.4778149016007814
+Exploratory post hoc,Confirmation,missed_by_all,label,SN Ic-BL,Ibc in group,17,29,0.5862068965517241,0.4073783598787859,0.7448682265867759
+Exploratory post hoc,Confirmation,missed_by_all,label,SN Ic-BL,all misses,17,67,0.2537313432835821,0.16487913818578956,0.3692919453950009
+Exploratory post hoc,Confirmation,missed_by_all,count_bin,14–24,Ibc in group,11,26,0.4230769230769231,0.2554444331365657,0.6105138625340829
+Exploratory post hoc,Confirmation,missed_by_all,count_bin,14–24,all misses,11,67,0.16417910447761194,0.09422612094523125,0.2705526293922103
+Exploratory post hoc,Confirmation,missed_by_all,count_bin,1–6,Ibc in group,17,18,0.9444444444444444,0.7424269921812742,0.9901248090216969
+Exploratory post hoc,Confirmation,missed_by_all,count_bin,1–6,all misses,17,67,0.2537313432835821,0.16487913818578956,0.3692919453950009
+Exploratory post hoc,Confirmation,missed_by_all,count_bin,25+,Ibc in group,15,26,0.5769230769230769,0.3894861374659171,0.7445555668634343
+Exploratory post hoc,Confirmation,missed_by_all,count_bin,25+,all misses,15,67,0.22388059701492538,0.14063731129193663,0.3370696612077375
+Exploratory post hoc,Confirmation,missed_by_all,count_bin,7–13,Ibc in group,24,39,0.6153846153846154,0.45899061456925083,0.7510862653443866
+Exploratory post hoc,Confirmation,missed_by_all,count_bin,7–13,all misses,24,67,0.3582089552238806,0.25398057076391617,0.4778149016007814
+Exploratory post hoc,Confirmation,missed_by_all,density,non-sparse,Ibc in group,26,52,0.5,0.36885862959780547,0.6311413704021945
+Exploratory post hoc,Confirmation,missed_by_all,density,non-sparse,all misses,26,67,0.3880597014925373,0.2804904801671101,0.5077691032787038
+Exploratory post hoc,Confirmation,missed_by_all,density,sparse,Ibc in group,41,57,0.7192982456140351,0.5916980132395606,0.8192060065617646
+Exploratory post hoc,Confirmation,missed_by_all,density,sparse,all misses,41,67,0.6119402985074627,0.49223089672129616,0.7195095198328899
+Exploratory post hoc,Confirmation,missed_by_all,bands,1,Ibc in group,18,19,0.9473684210526315,0.753612688331012,0.9906480059376995
+Exploratory post hoc,Confirmation,missed_by_all,bands,1,all misses,18,67,0.26865671641791045,0.17722204912469197,0.3851810899966567
+Exploratory post hoc,Confirmation,missed_by_all,bands,2,Ibc in group,49,90,0.5444444444444444,0.4418463356920821,0.6434038309244221
+Exploratory post hoc,Confirmation,missed_by_all,bands,2,all misses,49,67,0.7313432835820896,0.6148189100033434,0.8227779508753081
+Exploratory post hoc,Confirmation,missed_by_all,fit_status,fit,Ibc in group,61,103,0.5922330097087378,0.4956761254395168,0.6821574628484024
+Exploratory post hoc,Confirmation,missed_by_all,fit_status,fit,all misses,61,67,0.9104477611940298,0.8180724780033379,0.9583090493620114
+Exploratory post hoc,Confirmation,missed_by_all,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_all,fit_status,insufficient,all misses,6,67,0.08955223880597014,0.04169095063798864,0.18192752199666207
+Exploratory post hoc,Confirmation,missed_by_all,pipeline,V10 detections,Ibc in group,50,80,0.625,0.5154872546314301,0.7230582129846882
+Exploratory post hoc,Confirmation,missed_by_all,pipeline,V10 detections,all misses,50,67,0.746268656716418,0.6307080546049992,0.8351208618142105
+Exploratory post hoc,Confirmation,missed_by_all,pipeline,ZTF 2024 brokers,Ibc in group,17,29,0.5862068965517241,0.4073783598787859,0.7448682265867759
+Exploratory post hoc,Confirmation,missed_by_all,pipeline,ZTF 2024 brokers,all misses,17,67,0.2537313432835821,0.16487913818578956,0.3692919453950009
+Exploratory post hoc,Confirmation,missed_by_all,salt_bin,10%+,Ibc in group,10,11,0.9090909090909091,0.6226415635484045,0.9837678271141154
+Exploratory post hoc,Confirmation,missed_by_all,salt_bin,10%+,all misses,10,67,0.14925373134328357,0.08314273433779826,0.2534039604590851
+Exploratory post hoc,Confirmation,missed_by_all,salt_bin,5–<10%,Ibc in group,12,18,0.6666666666666666,0.437494672959451,0.8372122524916629
+Exploratory post hoc,Confirmation,missed_by_all,salt_bin,5–<10%,all misses,12,67,0.1791044776119403,0.10553591339881961,0.28747489247918007
+Exploratory post hoc,Confirmation,missed_by_all,salt_bin,<5%,Ibc in group,39,74,0.527027027027027,0.4147735676194863,0.6366129307915196
+Exploratory post hoc,Confirmation,missed_by_all,salt_bin,<5%,all misses,39,67,0.582089552238806,0.4626993150297929,0.692576990443277
+Exploratory post hoc,Confirmation,missed_by_all,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_all,salt_bin,no fit,all misses,6,67,0.08955223880597014,0.04169095063798864,0.18192752199666207
+Exploratory post hoc,Confirmation,missed_by_all,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Confirmation,missed_by_all,arn_bin,10%+,all misses,3,67,0.04477611940298507,0.015343975122038667,0.12357833089093759
+Exploratory post hoc,Confirmation,missed_by_all,arn_bin,5–<10%,Ibc in group,10,17,0.5882352941176471,0.36005442642999785,0.7838894320978518
+Exploratory post hoc,Confirmation,missed_by_all,arn_bin,5–<10%,all misses,10,67,0.14925373134328357,0.08314273433779826,0.2534039604590851
+Exploratory post hoc,Confirmation,missed_by_all,arn_bin,<5%,Ibc in group,48,83,0.5783132530120482,0.4709282330502335,0.6787698509817464
+Exploratory post hoc,Confirmation,missed_by_all,arn_bin,<5%,all misses,48,67,0.7164179104477612,0.5990676171551951,0.8102971881828981
+Exploratory post hoc,Confirmation,missed_by_all,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_all,arn_bin,no fit,all misses,6,67,0.08955223880597014,0.04169095063798864,0.18192752199666207
+Exploratory post hoc,Confirmation,missed_by_all,plateau_bin,10%+,Ibc in group,11,29,0.3793103448275862,0.22688022100809843,0.5599745579401147
+Exploratory post hoc,Confirmation,missed_by_all,plateau_bin,10%+,all misses,11,67,0.16417910447761194,0.09422612094523125,0.2705526293922103
+Exploratory post hoc,Confirmation,missed_by_all,plateau_bin,5–<10%,Ibc in group,32,50,0.64,0.501410168761127,0.7586125034815325
+Exploratory post hoc,Confirmation,missed_by_all,plateau_bin,5–<10%,all misses,32,67,0.47761194029850745,0.3625038659495963,0.5951480507395664
+Exploratory post hoc,Confirmation,missed_by_all,plateau_bin,<5%,Ibc in group,18,24,0.75,0.55100555994846,0.8800063377140499
+Exploratory post hoc,Confirmation,missed_by_all,plateau_bin,<5%,all misses,18,67,0.26865671641791045,0.17722204912469197,0.3851810899966567
+Exploratory post hoc,Confirmation,missed_by_all,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_all,plateau_bin,no fit,all misses,6,67,0.08955223880597014,0.04169095063798864,0.18192752199666207
+Exploratory post hoc,Confirmation,missed_by_all,cool_bin,5–<10%,Ibc in group,9,14,0.6428571428571429,0.3876442310390741,0.8365526824644588
+Exploratory post hoc,Confirmation,missed_by_all,cool_bin,5–<10%,all misses,9,67,0.13432835820895522,0.0723109166429549,0.23600372261337027
+Exploratory post hoc,Confirmation,missed_by_all,cool_bin,<5%,Ibc in group,52,89,0.5842696629213483,0.4804710436601586,0.6810947071427201
+Exploratory post hoc,Confirmation,missed_by_all,cool_bin,<5%,all misses,52,67,0.7761194029850746,0.6629303387922625,0.8593626887080634
+Exploratory post hoc,Confirmation,missed_by_all,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_all,cool_bin,no fit,all misses,6,67,0.08955223880597014,0.04169095063798864,0.18192752199666207
+Exploratory post hoc,Confirmation,missed_by_at_least_one,total,all,eligible Ibc,95,109,0.8715596330275229,0.795895682592428,0.921925593794202
+Exploratory post hoc,Confirmation,missed_by_at_least_one,label,SN Ib,Ibc in group,27,29,0.9310344827586207,0.7803541984972431,0.9808787338305667
+Exploratory post hoc,Confirmation,missed_by_at_least_one,label,SN Ib,all misses,27,95,0.28421052631578947,0.20328420162859612,0.3819101035831764
+Exploratory post hoc,Confirmation,missed_by_at_least_one,label,SN Ib/c,Ibc in group,4,4,1.0,0.5101091635454027,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,label,SN Ib/c,all misses,4,95,0.042105263157894736,0.016493772862549938,0.1033087772209674
+Exploratory post hoc,Confirmation,missed_by_at_least_one,label,SN Ic,Ibc in group,40,47,0.851063829787234,0.7231437757640645,0.9259328000356827
+Exploratory post hoc,Confirmation,missed_by_at_least_one,label,SN Ic,all misses,40,95,0.42105263157894735,0.3267381838783353,0.5215036351015815
+Exploratory post hoc,Confirmation,missed_by_at_least_one,label,SN Ic-BL,Ibc in group,24,29,0.8275862068965517,0.6545156010980477,0.9240214274710876
+Exploratory post hoc,Confirmation,missed_by_at_least_one,label,SN Ic-BL,all misses,24,95,0.25263157894736843,0.17604541982403177,0.34844561297970755
+Exploratory post hoc,Confirmation,missed_by_at_least_one,count_bin,14–24,Ibc in group,19,26,0.7307692307692307,0.5391695962082383,0.8629555167798162
+Exploratory post hoc,Confirmation,missed_by_at_least_one,count_bin,14–24,all misses,19,95,0.2,0.13194547057639716,0.2913734415472866
+Exploratory post hoc,Confirmation,missed_by_at_least_one,count_bin,1–6,Ibc in group,18,18,1.0,0.8241207763533425,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,count_bin,1–6,all misses,18,95,0.18947368421052632,0.12334852229116194,0.27973596569651077
+Exploratory post hoc,Confirmation,missed_by_at_least_one,count_bin,25+,Ibc in group,21,26,0.8076923076923077,0.6212374288068302,0.9149293885105759
+Exploratory post hoc,Confirmation,missed_by_at_least_one,count_bin,25+,all misses,21,95,0.22105263157894736,0.14937352947245272,0.31441423092325327
+Exploratory post hoc,Confirmation,missed_by_at_least_one,count_bin,7–13,Ibc in group,37,39,0.9487179487179487,0.8311435995238639,0.9858220445847259
+Exploratory post hoc,Confirmation,missed_by_at_least_one,count_bin,7–13,all misses,37,95,0.3894736842105263,0.2975409519053737,0.4899975946665098
+Exploratory post hoc,Confirmation,missed_by_at_least_one,density,non-sparse,Ibc in group,40,52,0.7692307692307693,0.6386621744190017,0.8627573907450725
+Exploratory post hoc,Confirmation,missed_by_at_least_one,density,non-sparse,all misses,40,95,0.42105263157894735,0.3267381838783353,0.5215036351015815
+Exploratory post hoc,Confirmation,missed_by_at_least_one,density,sparse,Ibc in group,55,57,0.9649122807017544,0.880792186323742,0.9903243356550673
+Exploratory post hoc,Confirmation,missed_by_at_least_one,density,sparse,all misses,55,95,0.5789473684210527,0.4784963648984185,0.6732618161216647
+Exploratory post hoc,Confirmation,missed_by_at_least_one,bands,1,Ibc in group,19,19,1.0,0.8318207759473838,0.9999999999999999
+Exploratory post hoc,Confirmation,missed_by_at_least_one,bands,1,all misses,19,95,0.2,0.13194547057639716,0.2913734415472866
+Exploratory post hoc,Confirmation,missed_by_at_least_one,bands,2,Ibc in group,76,90,0.8444444444444444,0.7556715472270163,0.9050172440508919
+Exploratory post hoc,Confirmation,missed_by_at_least_one,bands,2,all misses,76,95,0.8,0.7086265584527134,0.8680545294236028
+Exploratory post hoc,Confirmation,missed_by_at_least_one,fit_status,fit,Ibc in group,89,103,0.8640776699029126,0.7846989505636784,0.9172757400465291
+Exploratory post hoc,Confirmation,missed_by_at_least_one,fit_status,fit,all misses,89,95,0.9368421052631579,0.8689934899993076,0.9707351116451529
+Exploratory post hoc,Confirmation,missed_by_at_least_one,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,fit_status,insufficient,all misses,6,95,0.06315789473684211,0.02926488835484705,0.13100651000069247
+Exploratory post hoc,Confirmation,missed_by_at_least_one,pipeline,V10 detections,Ibc in group,72,80,0.9,0.8148931119389593,0.9484523844326194
+Exploratory post hoc,Confirmation,missed_by_at_least_one,pipeline,V10 detections,all misses,72,95,0.7578947368421053,0.6628317922510378,0.8329115990812341
+Exploratory post hoc,Confirmation,missed_by_at_least_one,pipeline,ZTF 2024 brokers,Ibc in group,23,29,0.7931034482758621,0.6160990959613211,0.9015392980215897
+Exploratory post hoc,Confirmation,missed_by_at_least_one,pipeline,ZTF 2024 brokers,all misses,23,95,0.24210526315789474,0.16708840091876595,0.33716820774896217
+Exploratory post hoc,Confirmation,missed_by_at_least_one,salt_bin,10%+,Ibc in group,11,11,1.0,0.7411670330319684,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,salt_bin,10%+,all misses,11,95,0.11578947368421053,0.06589857581116429,0.19554494322443075
+Exploratory post hoc,Confirmation,missed_by_at_least_one,salt_bin,5–<10%,Ibc in group,15,18,0.8333333333333334,0.6077796189608428,0.9416342319413854
+Exploratory post hoc,Confirmation,missed_by_at_least_one,salt_bin,5–<10%,all misses,15,95,0.15789473684210525,0.09808516244102738,0.24429605313861202
+Exploratory post hoc,Confirmation,missed_by_at_least_one,salt_bin,<5%,Ibc in group,63,74,0.8513513513513513,0.7531050748280741,0.914919404515006
+Exploratory post hoc,Confirmation,missed_by_at_least_one,salt_bin,<5%,all misses,63,95,0.6631578947368421,0.563426095592386,0.750207478515786
+Exploratory post hoc,Confirmation,missed_by_at_least_one,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,salt_bin,no fit,all misses,6,95,0.06315789473684211,0.02926488835484705,0.13100651000069247
+Exploratory post hoc,Confirmation,missed_by_at_least_one,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,arn_bin,10%+,all misses,3,95,0.031578947368421054,0.010797139474424379,0.08877098647308185
+Exploratory post hoc,Confirmation,missed_by_at_least_one,arn_bin,5–<10%,Ibc in group,16,17,0.9411764705882353,0.730179693624246,0.9895395990150022
+Exploratory post hoc,Confirmation,missed_by_at_least_one,arn_bin,5–<10%,all misses,16,95,0.16842105263157894,0.10641255003021143,0.25620308968543903
+Exploratory post hoc,Confirmation,missed_by_at_least_one,arn_bin,<5%,Ibc in group,70,83,0.8433734939759037,0.750248645045277,0.9061198772487893
+Exploratory post hoc,Confirmation,missed_by_at_least_one,arn_bin,<5%,all misses,70,95,0.7368421052631579,0.6403397907589585,0.8149347523012911
+Exploratory post hoc,Confirmation,missed_by_at_least_one,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,arn_bin,no fit,all misses,6,95,0.06315789473684211,0.02926488835484705,0.13100651000069247
+Exploratory post hoc,Confirmation,missed_by_at_least_one,plateau_bin,10%+,Ibc in group,22,29,0.7586206896551724,0.5789239838218867,0.8778157755747991
+Exploratory post hoc,Confirmation,missed_by_at_least_one,plateau_bin,10%+,all misses,22,95,0.23157894736842105,0.15819679922789248,0.3258253853038246
+Exploratory post hoc,Confirmation,missed_by_at_least_one,plateau_bin,5–<10%,Ibc in group,44,50,0.88,0.7619518261679702,0.9438239984906772
+Exploratory post hoc,Confirmation,missed_by_at_least_one,plateau_bin,5–<10%,all misses,44,95,0.4631578947368421,0.3662764282064395,0.5629030873175216
+Exploratory post hoc,Confirmation,missed_by_at_least_one,plateau_bin,<5%,Ibc in group,23,24,0.9583333333333334,0.7975819352134407,0.9926065438344941
+Exploratory post hoc,Confirmation,missed_by_at_least_one,plateau_bin,<5%,all misses,23,95,0.24210526315789474,0.16708840091876595,0.33716820774896217
+Exploratory post hoc,Confirmation,missed_by_at_least_one,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,plateau_bin,no fit,all misses,6,95,0.06315789473684211,0.02926488835484705,0.13100651000069247
+Exploratory post hoc,Confirmation,missed_by_at_least_one,cool_bin,5–<10%,Ibc in group,13,14,0.9285714285714286,0.6853129557584889,0.987277784752109
+Exploratory post hoc,Confirmation,missed_by_at_least_one,cool_bin,5–<10%,all misses,13,95,0.1368421052631579,0.08174793559632486,0.22016443171129235
+Exploratory post hoc,Confirmation,missed_by_at_least_one,cool_bin,<5%,Ibc in group,76,89,0.8539325842696629,0.7659707561062306,0.9126053972658603
+Exploratory post hoc,Confirmation,missed_by_at_least_one,cool_bin,<5%,all misses,76,95,0.8,0.7086265584527134,0.8680545294236028
+Exploratory post hoc,Confirmation,missed_by_at_least_one,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Confirmation,missed_by_at_least_one,cool_bin,no fit,all misses,6,95,0.06315789473684211,0.02926488835484705,0.13100651000069247
+Exploratory post hoc,G7,C2,distance,not admitted,all misses,1,17,0.058823529411764705,0.010460400984997592,0.26982030637575394
+Exploratory post hoc,G7,C2,distance,no eligible score,all misses,0,17,0.0,1.3877787807814457e-17,0.18431813500885175
+Exploratory post hoc,G7,C2,distance,1–5,all misses,2,17,0.11764705882352941,0.0328797737637927,0.3433635059488586
+Exploratory post hoc,G7,C2,distance,6–10,all misses,3,17,0.17647058823529413,0.061911266376209945,0.4102945856883412
+Exploratory post hoc,G7,C2,distance,11–25,all misses,4,17,0.23529411764705882,0.09555044322080117,0.4726179811956497
+Exploratory post hoc,G7,C2,distance,26–50,all misses,3,17,0.17647058823529413,0.061911266376209945,0.4102945856883412
+Exploratory post hoc,G7,C2,distance,51–100,all misses,1,17,0.058823529411764705,0.010460400984997592,0.26982030637575394
+Exploratory post hoc,G7,C2,distance,101+,all misses,3,17,0.17647058823529413,0.061911266376209945,0.4102945856883412
+Exploratory post hoc,G7,C2,distance,1–5,rankable misses,2,16,0.125,0.03497748774324047,0.36022827265758683
+Exploratory post hoc,G7,C2,distance,6–10,rankable misses,3,16,0.1875,0.06591599071428145,0.4300888096197414
+Exploratory post hoc,G7,C2,distance,11–25,rankable misses,4,16,0.25,0.10182067491213048,0.49498316535508774
+Exploratory post hoc,G7,C2,distance,26–50,rankable misses,3,16,0.1875,0.06591599071428145,0.4300888096197414
+Exploratory post hoc,G7,C2,distance,51–100,rankable misses,1,16,0.0625,0.011119344764642547,0.28328737570298934
+Exploratory post hoc,G7,C2,distance,101+,rankable misses,3,16,0.1875,0.06591599071428145,0.4300888096197414
+Exploratory post hoc,G7,C2,stage,not admitted,all misses,1,17,0.058823529411764705,0.010460400984997592,0.26982030637575394
+Exploratory post hoc,G7,C2,stage,no eligible score,all misses,0,17,0.0,1.3877787807814457e-17,0.18431813500885175
+Exploratory post hoc,G7,C2,stage,below capacity,all misses,16,17,0.9411764705882353,0.730179693624246,0.9895395990150022
+Exploratory post hoc,G7,C2,total,all,eligible Ibc,17,37,0.4594594594594595,0.3103856980437304,0.6161595310782051
+Exploratory post hoc,G7,C2,label,SN Ib,Ibc in group,6,9,0.6666666666666666,0.3542021355803963,0.879416181613089
+Exploratory post hoc,G7,C2,label,SN Ib,all misses,6,17,0.35294117647058826,0.17309720397243744,0.5869963651478131
+Exploratory post hoc,G7,C2,label,SN Ib/c,Ibc in group,2,3,0.6666666666666666,0.20765960080204776,0.9385080552796039
+Exploratory post hoc,G7,C2,label,SN Ib/c,all misses,2,17,0.11764705882352941,0.0328797737637927,0.3433635059488586
+Exploratory post hoc,G7,C2,label,SN Ic,Ibc in group,6,18,0.3333333333333333,0.16278774750833697,0.5625053270405489
+Exploratory post hoc,G7,C2,label,SN Ic,all misses,6,17,0.35294117647058826,0.17309720397243744,0.5869963651478131
+Exploratory post hoc,G7,C2,label,SN Ic-BL,Ibc in group,3,7,0.42857142857142855,0.1582198552514697,0.7495416354723428
+Exploratory post hoc,G7,C2,label,SN Ic-BL,all misses,3,17,0.17647058823529413,0.061911266376209945,0.4102945856883412
+Exploratory post hoc,G7,C2,count_bin,14–24,Ibc in group,4,8,0.5,0.21521606221387762,0.7847839377861223
+Exploratory post hoc,G7,C2,count_bin,14–24,all misses,4,17,0.23529411764705882,0.09555044322080117,0.4726179811956497
+Exploratory post hoc,G7,C2,count_bin,1–6,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,C2,count_bin,1–6,all misses,1,17,0.058823529411764705,0.010460400984997592,0.26982030637575394
+Exploratory post hoc,G7,C2,count_bin,25+,Ibc in group,5,15,0.3333333333333333,0.15176324439714728,0.5828645226148021
+Exploratory post hoc,G7,C2,count_bin,25+,all misses,5,17,0.29411764705882354,0.1327998961029523,0.5313311006653983
+Exploratory post hoc,G7,C2,count_bin,7–13,Ibc in group,7,13,0.5384615384615384,0.29143795714506004,0.7679393219046169
+Exploratory post hoc,G7,C2,count_bin,7–13,all misses,7,17,0.4117647058823529,0.21611056790214817,0.6399455735700021
+Exploratory post hoc,G7,C2,density,non-sparse,Ibc in group,9,23,0.391304347826087,0.2215762279247795,0.5921447760861829
+Exploratory post hoc,G7,C2,density,non-sparse,all misses,9,17,0.5294117647058824,0.30963235060004435,0.7383489355759055
+Exploratory post hoc,G7,C2,density,sparse,Ibc in group,8,14,0.5714285714285714,0.3259064457965074,0.7861920109552588
+Exploratory post hoc,G7,C2,density,sparse,all misses,8,17,0.47058823529411764,0.26165106442409447,0.6903676493999557
+Exploratory post hoc,G7,C2,bands,2,Ibc in group,17,37,0.4594594594594595,0.3103856980437304,0.6161595310782051
+Exploratory post hoc,G7,C2,bands,2,all misses,17,17,1.0,0.8156818649911481,0.9999999999999998
+Exploratory post hoc,G7,C2,fit_status,fit,Ibc in group,17,37,0.4594594594594595,0.3103856980437304,0.6161595310782051
+Exploratory post hoc,G7,C2,fit_status,fit,all misses,17,17,1.0,0.8156818649911481,0.9999999999999998
+Exploratory post hoc,G7,C2,pipeline,0.8 / ALeRCE,Ibc in group,12,29,0.41379310344827586,0.25513177341322396,0.5926216401212141
+Exploratory post hoc,G7,C2,pipeline,0.8 / ALeRCE,all misses,12,17,0.7058823529411765,0.46866889933460165,0.8672001038970477
+Exploratory post hoc,G7,C2,pipeline,0.8 / Fink,Ibc in group,5,8,0.625,0.3057423946026274,0.8631557141764026
+Exploratory post hoc,G7,C2,pipeline,0.8 / Fink,all misses,5,17,0.29411764705882354,0.1327998961029523,0.5313311006653983
+Exploratory post hoc,G7,C2,salt_bin,10%+,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,C2,salt_bin,10%+,all misses,1,17,0.058823529411764705,0.010460400984997592,0.26982030637575394
+Exploratory post hoc,G7,C2,salt_bin,5–<10%,Ibc in group,0,7,0.0,0.0,0.3543304350666873
+Exploratory post hoc,G7,C2,salt_bin,5–<10%,all misses,0,17,0.0,1.3877787807814457e-17,0.18431813500885175
+Exploratory post hoc,G7,C2,salt_bin,<5%,Ibc in group,16,29,0.5517241379310345,0.37547963210970925,0.715868319769628
+Exploratory post hoc,G7,C2,salt_bin,<5%,all misses,16,17,0.9411764705882353,0.730179693624246,0.9895395990150022
+Exploratory post hoc,G7,C2,arn_bin,5–<10%,Ibc in group,3,4,0.75,0.300641842582402,0.9544127391902995
+Exploratory post hoc,G7,C2,arn_bin,5–<10%,all misses,3,17,0.17647058823529413,0.061911266376209945,0.4102945856883412
+Exploratory post hoc,G7,C2,arn_bin,<5%,Ibc in group,14,33,0.42424242424242425,0.2723559663341021,0.5919273666268755
+Exploratory post hoc,G7,C2,arn_bin,<5%,all misses,14,17,0.8235294117647058,0.5897054143116588,0.9380887336237901
+Exploratory post hoc,G7,C2,plateau_bin,10%+,Ibc in group,0,1,0.0,0.0,0.7934506856227626
+Exploratory post hoc,G7,C2,plateau_bin,10%+,all misses,0,17,0.0,1.3877787807814457e-17,0.18431813500885175
+Exploratory post hoc,G7,C2,plateau_bin,5–<10%,Ibc in group,9,28,0.32142857142857145,0.17933246922494966,0.5066115681914238
+Exploratory post hoc,G7,C2,plateau_bin,5–<10%,all misses,9,17,0.5294117647058824,0.30963235060004435,0.7383489355759055
+Exploratory post hoc,G7,C2,plateau_bin,<5%,Ibc in group,8,8,1.0,0.6755924351161198,1.0
+Exploratory post hoc,G7,C2,plateau_bin,<5%,all misses,8,17,0.47058823529411764,0.26165106442409447,0.6903676493999557
+Exploratory post hoc,G7,C2,cool_bin,5–<10%,Ibc in group,3,4,0.75,0.300641842582402,0.9544127391902995
+Exploratory post hoc,G7,C2,cool_bin,5–<10%,all misses,3,17,0.17647058823529413,0.061911266376209945,0.4102945856883412
+Exploratory post hoc,G7,C2,cool_bin,<5%,Ibc in group,14,33,0.42424242424242425,0.2723559663341021,0.5919273666268755
+Exploratory post hoc,G7,C2,cool_bin,<5%,all misses,14,17,0.8235294117647058,0.5897054143116588,0.9380887336237901
+Exploratory post hoc,G7,P0,distance,not admitted,all misses,1,16,0.0625,0.011119344764642547,0.28328737570298934
+Exploratory post hoc,G7,P0,distance,no eligible score,all misses,0,16,0.0,0.0,0.19360768053443644
+Exploratory post hoc,G7,P0,distance,1–5,all misses,1,16,0.0625,0.011119344764642547,0.28328737570298934
+Exploratory post hoc,G7,P0,distance,6–10,all misses,1,16,0.0625,0.011119344764642547,0.28328737570298934
+Exploratory post hoc,G7,P0,distance,11–25,all misses,2,16,0.125,0.03497748774324047,0.36022827265758683
+Exploratory post hoc,G7,P0,distance,26–50,all misses,3,16,0.1875,0.06591599071428145,0.4300888096197414
+Exploratory post hoc,G7,P0,distance,51–100,all misses,5,16,0.3125,0.14164643854782039,0.5559564416525933
+Exploratory post hoc,G7,P0,distance,101+,all misses,3,16,0.1875,0.06591599071428145,0.4300888096197414
+Exploratory post hoc,G7,P0,distance,1–5,rankable misses,1,15,0.06666666666666667,0.011866895493268581,0.2981652987378002
+Exploratory post hoc,G7,P0,distance,6–10,rankable misses,1,15,0.06666666666666667,0.011866895493268581,0.2981652987378002
+Exploratory post hoc,G7,P0,distance,11–25,rankable misses,2,15,0.13333333333333333,0.03736125910306534,0.3788198283232236
+Exploratory post hoc,G7,P0,distance,26–50,rankable misses,3,15,0.2,0.07047549346981555,0.4518544871516935
+Exploratory post hoc,G7,P0,distance,51–100,rankable misses,5,15,0.3333333333333333,0.15176324439714728,0.5828645226148021
+Exploratory post hoc,G7,P0,distance,101+,rankable misses,3,15,0.2,0.07047549346981555,0.4518544871516935
+Exploratory post hoc,G7,P0,stage,not admitted,all misses,1,16,0.0625,0.011119344764642547,0.28328737570298934
+Exploratory post hoc,G7,P0,stage,no eligible score,all misses,0,16,0.0,0.0,0.19360768053443644
+Exploratory post hoc,G7,P0,stage,below capacity,all misses,15,16,0.9375,0.7167126242970108,0.9888806552353575
+Exploratory post hoc,G7,P0,total,all,eligible Ibc,16,37,0.43243243243243246,0.28671719277157315,0.5908581890983191
+Exploratory post hoc,G7,P0,label,SN Ib,Ibc in group,5,9,0.5555555555555556,0.26665129349549316,0.8112214789023353
+Exploratory post hoc,G7,P0,label,SN Ib,all misses,5,16,0.3125,0.14164643854782039,0.5559564416525933
+Exploratory post hoc,G7,P0,label,SN Ib/c,Ibc in group,2,3,0.6666666666666666,0.20765960080204776,0.9385080552796039
+Exploratory post hoc,G7,P0,label,SN Ib/c,all misses,2,16,0.125,0.03497748774324047,0.36022827265758683
+Exploratory post hoc,G7,P0,label,SN Ic,Ibc in group,7,18,0.3888888888888889,0.20305246572163627,0.6138095839776209
+Exploratory post hoc,G7,P0,label,SN Ic,all misses,7,16,0.4375,0.23098652405492354,0.6682144360118809
+Exploratory post hoc,G7,P0,label,SN Ic-BL,Ibc in group,2,7,0.2857142857142857,0.08221892400405678,0.6410655481673806
+Exploratory post hoc,G7,P0,label,SN Ic-BL,all misses,2,16,0.125,0.03497748774324047,0.36022827265758683
+Exploratory post hoc,G7,P0,count_bin,14–24,Ibc in group,3,8,0.375,0.13684428582359742,0.6942576053973726
+Exploratory post hoc,G7,P0,count_bin,14–24,all misses,3,16,0.1875,0.06591599071428145,0.4300888096197414
+Exploratory post hoc,G7,P0,count_bin,1–6,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,P0,count_bin,1–6,all misses,1,16,0.0625,0.011119344764642547,0.28328737570298934
+Exploratory post hoc,G7,P0,count_bin,25+,Ibc in group,6,15,0.4,0.19824496141341585,0.6425316987937539
+Exploratory post hoc,G7,P0,count_bin,25+,all misses,6,16,0.375,0.18481232558863642,0.6135895945449727
+Exploratory post hoc,G7,P0,count_bin,7–13,Ibc in group,6,13,0.46153846153846156,0.23206067809538308,0.7085620428549398
+Exploratory post hoc,G7,P0,count_bin,7–13,all misses,6,16,0.375,0.18481232558863642,0.6135895945449727
+Exploratory post hoc,G7,P0,density,non-sparse,Ibc in group,9,23,0.391304347826087,0.2215762279247795,0.5921447760861829
+Exploratory post hoc,G7,P0,density,non-sparse,all misses,9,16,0.5625,0.33178556398811904,0.7690134759450764
+Exploratory post hoc,G7,P0,density,sparse,Ibc in group,7,14,0.5,0.26799202452413634,0.7320079754758637
+Exploratory post hoc,G7,P0,density,sparse,all misses,7,16,0.4375,0.23098652405492354,0.6682144360118809
+Exploratory post hoc,G7,P0,bands,2,Ibc in group,16,37,0.43243243243243246,0.28671719277157315,0.5908581890983191
+Exploratory post hoc,G7,P0,bands,2,all misses,16,16,1.0,0.8063923194655636,1.0
+Exploratory post hoc,G7,P0,fit_status,fit,Ibc in group,16,37,0.43243243243243246,0.28671719277157315,0.5908581890983191
+Exploratory post hoc,G7,P0,fit_status,fit,all misses,16,16,1.0,0.8063923194655636,1.0
+Exploratory post hoc,G7,P0,pipeline,0.8 / ALeRCE,Ibc in group,11,29,0.3793103448275862,0.22688022100809843,0.5599745579401147
+Exploratory post hoc,G7,P0,pipeline,0.8 / ALeRCE,all misses,11,16,0.6875,0.44404355834740666,0.8583535614521796
+Exploratory post hoc,G7,P0,pipeline,0.8 / Fink,Ibc in group,5,8,0.625,0.3057423946026274,0.8631557141764026
+Exploratory post hoc,G7,P0,pipeline,0.8 / Fink,all misses,5,16,0.3125,0.14164643854782039,0.5559564416525933
+Exploratory post hoc,G7,P0,salt_bin,10%+,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,P0,salt_bin,10%+,all misses,1,16,0.0625,0.011119344764642547,0.28328737570298934
+Exploratory post hoc,G7,P0,salt_bin,5–<10%,Ibc in group,1,7,0.14285714285714285,0.02567962434474355,0.5131278292743188
+Exploratory post hoc,G7,P0,salt_bin,5–<10%,all misses,1,16,0.0625,0.011119344764642547,0.28328737570298934
+Exploratory post hoc,G7,P0,salt_bin,<5%,Ibc in group,14,29,0.4827586206896552,0.3138609015268349,0.6556897811800528
+Exploratory post hoc,G7,P0,salt_bin,<5%,all misses,14,16,0.875,0.6397717273424132,0.9650225122567596
+Exploratory post hoc,G7,P0,arn_bin,5–<10%,Ibc in group,3,4,0.75,0.300641842582402,0.9544127391902995
+Exploratory post hoc,G7,P0,arn_bin,5–<10%,all misses,3,16,0.1875,0.06591599071428145,0.4300888096197414
+Exploratory post hoc,G7,P0,arn_bin,<5%,Ibc in group,13,33,0.3939393939393939,0.24683107434477092,0.5631655918005977
+Exploratory post hoc,G7,P0,arn_bin,<5%,all misses,13,16,0.8125,0.5699111903802587,0.9340840092857186
+Exploratory post hoc,G7,P0,plateau_bin,10%+,Ibc in group,0,1,0.0,0.0,0.7934506856227626
+Exploratory post hoc,G7,P0,plateau_bin,10%+,all misses,0,16,0.0,0.0,0.19360768053443644
+Exploratory post hoc,G7,P0,plateau_bin,5–<10%,Ibc in group,9,28,0.32142857142857145,0.17933246922494966,0.5066115681914238
+Exploratory post hoc,G7,P0,plateau_bin,5–<10%,all misses,9,16,0.5625,0.33178556398811904,0.7690134759450764
+Exploratory post hoc,G7,P0,plateau_bin,<5%,Ibc in group,7,8,0.875,0.5291118177871466,0.9775825085499432
+Exploratory post hoc,G7,P0,plateau_bin,<5%,all misses,7,16,0.4375,0.23098652405492354,0.6682144360118809
+Exploratory post hoc,G7,P0,cool_bin,5–<10%,Ibc in group,3,4,0.75,0.300641842582402,0.9544127391902995
+Exploratory post hoc,G7,P0,cool_bin,5–<10%,all misses,3,16,0.1875,0.06591599071428145,0.4300888096197414
+Exploratory post hoc,G7,P0,cool_bin,<5%,Ibc in group,13,33,0.3939393939393939,0.24683107434477092,0.5631655918005977
+Exploratory post hoc,G7,P0,cool_bin,<5%,all misses,13,16,0.8125,0.5699111903802587,0.9340840092857186
+Exploratory post hoc,G7,published,distance,not admitted,all misses,1,23,0.043478260869565216,0.007716666143453135,0.20991155070258866
+Exploratory post hoc,G7,published,distance,no eligible score,all misses,0,23,0.0,0.0,0.14311661845042678
+Exploratory post hoc,G7,published,distance,1–5,all misses,1,23,0.043478260869565216,0.007716666143453135,0.20991155070258866
+Exploratory post hoc,G7,published,distance,6–10,all misses,1,23,0.043478260869565216,0.007716666143453135,0.20991155070258866
+Exploratory post hoc,G7,published,distance,11–25,all misses,8,23,0.34782608695652173,0.18811275938797736,0.55109664622737
+Exploratory post hoc,G7,published,distance,26–50,all misses,4,23,0.17391304347826086,0.0697865356306257,0.37137647640226135
+Exploratory post hoc,G7,published,distance,51–100,all misses,6,23,0.2608695652173913,0.12548616044986352,0.4647000483742537
+Exploratory post hoc,G7,published,distance,101+,all misses,2,23,0.08695652173913043,0.024180004484220377,0.2679598107574366
+Exploratory post hoc,G7,published,distance,1–5,rankable misses,1,22,0.045454545454545456,0.008069427621263822,0.21798045838657326
+Exploratory post hoc,G7,published,distance,6–10,rankable misses,1,22,0.045454545454545456,0.008069427621263822,0.21798045838657326
+Exploratory post hoc,G7,published,distance,11–25,rankable misses,8,22,0.36363636363636365,0.19733204670366128,0.5704829190986898
+Exploratory post hoc,G7,published,distance,26–50,rankable misses,4,22,0.18181818181818182,0.07306884583422063,0.38516607437126543
+Exploratory post hoc,G7,published,distance,51–100,rankable misses,6,22,0.2727272727272727,0.13150760287989474,0.4815173401240238
+Exploratory post hoc,G7,published,distance,101+,rankable misses,2,22,0.09090909090909091,0.025295428990995295,0.27814946841605814
+Exploratory post hoc,G7,published,stage,not admitted,all misses,1,23,0.043478260869565216,0.007716666143453135,0.20991155070258866
+Exploratory post hoc,G7,published,stage,no eligible score,all misses,0,23,0.0,0.0,0.14311661845042678
+Exploratory post hoc,G7,published,stage,below capacity,all misses,22,23,0.9565217391304348,0.7900884492974114,0.9922833338565469
+Exploratory post hoc,G7,published,total,all,eligible Ibc,23,37,0.6216216216216216,0.46100430439217654,0.7593600082420173
+Exploratory post hoc,G7,published,label,SN Ib,Ibc in group,7,9,0.7777777777777778,0.452588969106989,0.9367748928821532
+Exploratory post hoc,G7,published,label,SN Ib,all misses,7,23,0.30434782608695654,0.15604024453214027,0.508657562687592
+Exploratory post hoc,G7,published,label,SN Ib/c,Ibc in group,2,3,0.6666666666666666,0.20765960080204776,0.9385080552796039
+Exploratory post hoc,G7,published,label,SN Ib/c,all misses,2,23,0.08695652173913043,0.024180004484220377,0.2679598107574366
+Exploratory post hoc,G7,published,label,SN Ic,Ibc in group,10,18,0.5555555555555556,0.33716415642042785,0.7544048187299436
+Exploratory post hoc,G7,published,label,SN Ic,all misses,10,23,0.43478260869565216,0.25634635325674204,0.6318862491498353
+Exploratory post hoc,G7,published,label,SN Ic-BL,Ibc in group,4,7,0.5714285714285714,0.25045836452765724,0.8417801447485302
+Exploratory post hoc,G7,published,label,SN Ic-BL,all misses,4,23,0.17391304347826086,0.0697865356306257,0.37137647640226135
+Exploratory post hoc,G7,published,count_bin,14–24,Ibc in group,4,8,0.5,0.21521606221387762,0.7847839377861223
+Exploratory post hoc,G7,published,count_bin,14–24,all misses,4,23,0.17391304347826086,0.0697865356306257,0.37137647640226135
+Exploratory post hoc,G7,published,count_bin,1–6,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,published,count_bin,1–6,all misses,1,23,0.043478260869565216,0.007716666143453135,0.20991155070258866
+Exploratory post hoc,G7,published,count_bin,25+,Ibc in group,6,15,0.4,0.19824496141341585,0.6425316987937539
+Exploratory post hoc,G7,published,count_bin,25+,all misses,6,23,0.2608695652173913,0.12548616044986352,0.4647000483742537
+Exploratory post hoc,G7,published,count_bin,7–13,Ibc in group,12,13,0.9230769230769231,0.6668604907890041,0.9862895787574433
+Exploratory post hoc,G7,published,count_bin,7–13,all misses,12,23,0.5217391304347826,0.3296273733642741,0.7076284258335335
+Exploratory post hoc,G7,published,density,non-sparse,Ibc in group,10,23,0.43478260869565216,0.25634635325674204,0.6318862491498353
+Exploratory post hoc,G7,published,density,non-sparse,all misses,10,23,0.43478260869565216,0.25634635325674204,0.6318862491498353
+Exploratory post hoc,G7,published,density,sparse,Ibc in group,13,14,0.9285714285714286,0.6853129557584889,0.987277784752109
+Exploratory post hoc,G7,published,density,sparse,all misses,13,23,0.5652173913043478,0.3681137508501647,0.743653646743258
+Exploratory post hoc,G7,published,bands,2,Ibc in group,23,37,0.6216216216216216,0.46100430439217654,0.7593600082420173
+Exploratory post hoc,G7,published,bands,2,all misses,23,23,1.0,0.8568833815495731,1.0
+Exploratory post hoc,G7,published,fit_status,fit,Ibc in group,23,37,0.6216216216216216,0.46100430439217654,0.7593600082420173
+Exploratory post hoc,G7,published,fit_status,fit,all misses,23,23,1.0,0.8568833815495731,1.0
+Exploratory post hoc,G7,published,pipeline,0.8 / ALeRCE,Ibc in group,17,29,0.5862068965517241,0.4073783598787859,0.7448682265867759
+Exploratory post hoc,G7,published,pipeline,0.8 / ALeRCE,all misses,17,23,0.7391304347826086,0.5352999516257463,0.8745138395501365
+Exploratory post hoc,G7,published,pipeline,0.8 / Fink,Ibc in group,6,8,0.75,0.409275430310169,0.928520787247891
+Exploratory post hoc,G7,published,pipeline,0.8 / Fink,all misses,6,23,0.2608695652173913,0.12548616044986352,0.4647000483742537
+Exploratory post hoc,G7,published,salt_bin,10%+,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,published,salt_bin,10%+,all misses,1,23,0.043478260869565216,0.007716666143453135,0.20991155070258866
+Exploratory post hoc,G7,published,salt_bin,5–<10%,Ibc in group,2,7,0.2857142857142857,0.08221892400405678,0.6410655481673806
+Exploratory post hoc,G7,published,salt_bin,5–<10%,all misses,2,23,0.08695652173913043,0.024180004484220377,0.2679598107574366
+Exploratory post hoc,G7,published,salt_bin,<5%,Ibc in group,20,29,0.6896551724137931,0.5076986576690685,0.8272438325551679
+Exploratory post hoc,G7,published,salt_bin,<5%,all misses,20,23,0.8695652173913043,0.6787251772990404,0.9546234090636876
+Exploratory post hoc,G7,published,arn_bin,5–<10%,Ibc in group,4,4,1.0,0.5101091635454027,1.0
+Exploratory post hoc,G7,published,arn_bin,5–<10%,all misses,4,23,0.17391304347826086,0.0697865356306257,0.37137647640226135
+Exploratory post hoc,G7,published,arn_bin,<5%,Ibc in group,19,33,0.5757575757575758,0.4080726333731245,0.7276440336658979
+Exploratory post hoc,G7,published,arn_bin,<5%,all misses,19,23,0.8260869565217391,0.6286235235977387,0.9302134643693742
+Exploratory post hoc,G7,published,plateau_bin,10%+,Ibc in group,0,1,0.0,0.0,0.7934506856227626
+Exploratory post hoc,G7,published,plateau_bin,10%+,all misses,0,23,0.0,0.0,0.14311661845042678
+Exploratory post hoc,G7,published,plateau_bin,5–<10%,Ibc in group,15,28,0.5357142857142857,0.35812689234467915,0.7046843001720462
+Exploratory post hoc,G7,published,plateau_bin,5–<10%,all misses,15,23,0.6521739130434783,0.44890335377263,0.8118872406120227
+Exploratory post hoc,G7,published,plateau_bin,<5%,Ibc in group,8,8,1.0,0.6755924351161198,1.0
+Exploratory post hoc,G7,published,plateau_bin,<5%,all misses,8,23,0.34782608695652173,0.18811275938797736,0.55109664622737
+Exploratory post hoc,G7,published,cool_bin,5–<10%,Ibc in group,4,4,1.0,0.5101091635454027,1.0
+Exploratory post hoc,G7,published,cool_bin,5–<10%,all misses,4,23,0.17391304347826086,0.0697865356306257,0.37137647640226135
+Exploratory post hoc,G7,published,cool_bin,<5%,Ibc in group,19,33,0.5757575757575758,0.4080726333731245,0.7276440336658979
+Exploratory post hoc,G7,published,cool_bin,<5%,all misses,19,23,0.8260869565217391,0.6286235235977387,0.9302134643693742
+Exploratory post hoc,G7,missed_by_all,total,all,eligible Ibc,13,37,0.35135135135135137,0.21825607133927127,0.5124097687744916
+Exploratory post hoc,G7,missed_by_all,label,SN Ib,Ibc in group,4,9,0.4444444444444444,0.18877852109766463,0.7333487065045068
+Exploratory post hoc,G7,missed_by_all,label,SN Ib,all misses,4,13,0.3076923076923077,0.12680703655710515,0.5763065681945096
+Exploratory post hoc,G7,missed_by_all,label,SN Ib/c,Ibc in group,2,3,0.6666666666666666,0.20765960080204776,0.9385080552796039
+Exploratory post hoc,G7,missed_by_all,label,SN Ib/c,all misses,2,13,0.15384615384615385,0.04325817835808124,0.42234631019482527
+Exploratory post hoc,G7,missed_by_all,label,SN Ic,Ibc in group,5,18,0.2777777777777778,0.12499753379553999,0.5087265656029745
+Exploratory post hoc,G7,missed_by_all,label,SN Ic,all misses,5,13,0.38461538461538464,0.17709707797762575,0.644771084873343
+Exploratory post hoc,G7,missed_by_all,label,SN Ic-BL,Ibc in group,2,7,0.2857142857142857,0.08221892400405678,0.6410655481673806
+Exploratory post hoc,G7,missed_by_all,label,SN Ic-BL,all misses,2,13,0.15384615384615385,0.04325817835808124,0.42234631019482527
+Exploratory post hoc,G7,missed_by_all,count_bin,14–24,Ibc in group,2,8,0.25,0.07147921275210906,0.5907245696898311
+Exploratory post hoc,G7,missed_by_all,count_bin,14–24,all misses,2,13,0.15384615384615385,0.04325817835808124,0.42234631019482527
+Exploratory post hoc,G7,missed_by_all,count_bin,1–6,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,missed_by_all,count_bin,1–6,all misses,1,13,0.07692307692307693,0.013710421242556586,0.3331395092109958
+Exploratory post hoc,G7,missed_by_all,count_bin,25+,Ibc in group,4,15,0.26666666666666666,0.10897453325692377,0.5195043405598055
+Exploratory post hoc,G7,missed_by_all,count_bin,25+,all misses,4,13,0.3076923076923077,0.12680703655710515,0.5763065681945096
+Exploratory post hoc,G7,missed_by_all,count_bin,7–13,Ibc in group,6,13,0.46153846153846156,0.23206067809538308,0.7085620428549398
+Exploratory post hoc,G7,missed_by_all,count_bin,7–13,all misses,6,13,0.46153846153846156,0.23206067809538308,0.7085620428549398
+Exploratory post hoc,G7,missed_by_all,density,non-sparse,Ibc in group,6,23,0.2608695652173913,0.12548616044986352,0.4647000483742537
+Exploratory post hoc,G7,missed_by_all,density,non-sparse,all misses,6,13,0.46153846153846156,0.23206067809538308,0.7085620428549398
+Exploratory post hoc,G7,missed_by_all,density,sparse,Ibc in group,7,14,0.5,0.26799202452413634,0.7320079754758637
+Exploratory post hoc,G7,missed_by_all,density,sparse,all misses,7,13,0.5384615384615384,0.29143795714506004,0.7679393219046169
+Exploratory post hoc,G7,missed_by_all,bands,2,Ibc in group,13,37,0.35135135135135137,0.21825607133927127,0.5124097687744916
+Exploratory post hoc,G7,missed_by_all,bands,2,all misses,13,13,1.0,0.7719046276458016,0.9999999999999999
+Exploratory post hoc,G7,missed_by_all,fit_status,fit,Ibc in group,13,37,0.35135135135135137,0.21825607133927127,0.5124097687744916
+Exploratory post hoc,G7,missed_by_all,fit_status,fit,all misses,13,13,1.0,0.7719046276458016,0.9999999999999999
+Exploratory post hoc,G7,missed_by_all,pipeline,0.8 / ALeRCE,Ibc in group,9,29,0.3103448275862069,0.17275616744483216,0.4923013423309316
+Exploratory post hoc,G7,missed_by_all,pipeline,0.8 / ALeRCE,all misses,9,13,0.6923076923076923,0.42369343180549046,0.8731929634428949
+Exploratory post hoc,G7,missed_by_all,pipeline,0.8 / Fink,Ibc in group,4,8,0.5,0.21521606221387762,0.7847839377861223
+Exploratory post hoc,G7,missed_by_all,pipeline,0.8 / Fink,all misses,4,13,0.3076923076923077,0.12680703655710515,0.5763065681945096
+Exploratory post hoc,G7,missed_by_all,salt_bin,10%+,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,missed_by_all,salt_bin,10%+,all misses,1,13,0.07692307692307693,0.013710421242556586,0.3331395092109958
+Exploratory post hoc,G7,missed_by_all,salt_bin,5–<10%,Ibc in group,0,7,0.0,0.0,0.3543304350666873
+Exploratory post hoc,G7,missed_by_all,salt_bin,5–<10%,all misses,0,13,0.0,0.0,0.2280953723541983
+Exploratory post hoc,G7,missed_by_all,salt_bin,<5%,Ibc in group,12,29,0.41379310344827586,0.25513177341322396,0.5926216401212141
+Exploratory post hoc,G7,missed_by_all,salt_bin,<5%,all misses,12,13,0.9230769230769231,0.6668604907890041,0.9862895787574433
+Exploratory post hoc,G7,missed_by_all,arn_bin,5–<10%,Ibc in group,3,4,0.75,0.300641842582402,0.9544127391902995
+Exploratory post hoc,G7,missed_by_all,arn_bin,5–<10%,all misses,3,13,0.23076923076923078,0.08179528718498563,0.5025637594672749
+Exploratory post hoc,G7,missed_by_all,arn_bin,<5%,Ibc in group,10,33,0.30303030303030304,0.17375531424053609,0.4733813514580057
+Exploratory post hoc,G7,missed_by_all,arn_bin,<5%,all misses,10,13,0.7692307692307693,0.49743624053272506,0.9182047128150144
+Exploratory post hoc,G7,missed_by_all,plateau_bin,10%+,Ibc in group,0,1,0.0,0.0,0.7934506856227626
+Exploratory post hoc,G7,missed_by_all,plateau_bin,10%+,all misses,0,13,0.0,0.0,0.2280953723541983
+Exploratory post hoc,G7,missed_by_all,plateau_bin,5–<10%,Ibc in group,6,28,0.21428571428571427,0.10212460332897882,0.39538585653721864
+Exploratory post hoc,G7,missed_by_all,plateau_bin,5–<10%,all misses,6,13,0.46153846153846156,0.23206067809538308,0.7085620428549398
+Exploratory post hoc,G7,missed_by_all,plateau_bin,<5%,Ibc in group,7,8,0.875,0.5291118177871466,0.9775825085499432
+Exploratory post hoc,G7,missed_by_all,plateau_bin,<5%,all misses,7,13,0.5384615384615384,0.29143795714506004,0.7679393219046169
+Exploratory post hoc,G7,missed_by_all,cool_bin,5–<10%,Ibc in group,3,4,0.75,0.300641842582402,0.9544127391902995
+Exploratory post hoc,G7,missed_by_all,cool_bin,5–<10%,all misses,3,13,0.23076923076923078,0.08179528718498563,0.5025637594672749
+Exploratory post hoc,G7,missed_by_all,cool_bin,<5%,Ibc in group,10,33,0.30303030303030304,0.17375531424053609,0.4733813514580057
+Exploratory post hoc,G7,missed_by_all,cool_bin,<5%,all misses,10,13,0.7692307692307693,0.49743624053272506,0.9182047128150144
+Exploratory post hoc,G7,missed_by_at_least_one,total,all,eligible Ibc,25,37,0.6756756756756757,0.514636672419722,0.8036673347185581
+Exploratory post hoc,G7,missed_by_at_least_one,label,SN Ib,Ibc in group,8,9,0.8888888888888888,0.5650002944233441,0.9801091123614551
+Exploratory post hoc,G7,missed_by_at_least_one,label,SN Ib,all misses,8,25,0.32,0.17205190306907991,0.5158973072689776
+Exploratory post hoc,G7,missed_by_at_least_one,label,SN Ib/c,Ibc in group,2,3,0.6666666666666666,0.20765960080204776,0.9385080552796039
+Exploratory post hoc,G7,missed_by_at_least_one,label,SN Ib/c,all misses,2,25,0.08,0.02222040128484759,0.2496610895039531
+Exploratory post hoc,G7,missed_by_at_least_one,label,SN Ic,Ibc in group,11,18,0.6111111111111112,0.38619041602237913,0.7969475342783637
+Exploratory post hoc,G7,missed_by_at_least_one,label,SN Ic,all misses,11,25,0.44,0.26665638881067355,0.6293266813020123
+Exploratory post hoc,G7,missed_by_at_least_one,label,SN Ic-BL,Ibc in group,4,7,0.5714285714285714,0.25045836452765724,0.8417801447485302
+Exploratory post hoc,G7,missed_by_at_least_one,label,SN Ic-BL,all misses,4,25,0.16,0.0640345145667644,0.3465362160717885
+Exploratory post hoc,G7,missed_by_at_least_one,count_bin,14–24,Ibc in group,5,8,0.625,0.3057423946026274,0.8631557141764026
+Exploratory post hoc,G7,missed_by_at_least_one,count_bin,14–24,all misses,5,25,0.2,0.08860584686802578,0.3913095036954034
+Exploratory post hoc,G7,missed_by_at_least_one,count_bin,1–6,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,missed_by_at_least_one,count_bin,1–6,all misses,1,25,0.04,0.007096233501987251,0.19544063736193729
+Exploratory post hoc,G7,missed_by_at_least_one,count_bin,25+,Ibc in group,7,15,0.4666666666666667,0.2480953536573739,0.698830199745016
+Exploratory post hoc,G7,missed_by_at_least_one,count_bin,25+,all misses,7,25,0.28,0.14283853850956563,0.47576605190361576
+Exploratory post hoc,G7,missed_by_at_least_one,count_bin,7–13,Ibc in group,12,13,0.9230769230769231,0.6668604907890041,0.9862895787574433
+Exploratory post hoc,G7,missed_by_at_least_one,count_bin,7–13,all misses,12,25,0.48,0.30031285954112974,0.6650148304964322
+Exploratory post hoc,G7,missed_by_at_least_one,density,non-sparse,Ibc in group,12,23,0.5217391304347826,0.3296273733642741,0.7076284258335335
+Exploratory post hoc,G7,missed_by_at_least_one,density,non-sparse,all misses,12,25,0.48,0.30031285954112974,0.6650148304964322
+Exploratory post hoc,G7,missed_by_at_least_one,density,sparse,Ibc in group,13,14,0.9285714285714286,0.6853129557584889,0.987277784752109
+Exploratory post hoc,G7,missed_by_at_least_one,density,sparse,all misses,13,25,0.52,0.3349851695035678,0.6996871404588704
+Exploratory post hoc,G7,missed_by_at_least_one,bands,2,Ibc in group,25,37,0.6756756756756757,0.514636672419722,0.8036673347185581
+Exploratory post hoc,G7,missed_by_at_least_one,bands,2,all misses,25,25,1.0,0.8668077490609516,1.0
+Exploratory post hoc,G7,missed_by_at_least_one,fit_status,fit,Ibc in group,25,37,0.6756756756756757,0.514636672419722,0.8036673347185581
+Exploratory post hoc,G7,missed_by_at_least_one,fit_status,fit,all misses,25,25,1.0,0.8668077490609516,1.0
+Exploratory post hoc,G7,missed_by_at_least_one,pipeline,0.8 / ALeRCE,Ibc in group,18,29,0.6206896551724138,0.44002544205988525,0.7731197789919015
+Exploratory post hoc,G7,missed_by_at_least_one,pipeline,0.8 / ALeRCE,all misses,18,25,0.72,0.5242339480963842,0.8571614614904344
+Exploratory post hoc,G7,missed_by_at_least_one,pipeline,0.8 / Fink,Ibc in group,7,8,0.875,0.5291118177871466,0.9775825085499432
+Exploratory post hoc,G7,missed_by_at_least_one,pipeline,0.8 / Fink,all misses,7,25,0.28,0.14283853850956563,0.47576605190361576
+Exploratory post hoc,G7,missed_by_at_least_one,salt_bin,10%+,Ibc in group,1,1,1.0,0.20654931437723745,1.0
+Exploratory post hoc,G7,missed_by_at_least_one,salt_bin,10%+,all misses,1,25,0.04,0.007096233501987251,0.19544063736193729
+Exploratory post hoc,G7,missed_by_at_least_one,salt_bin,5–<10%,Ibc in group,2,7,0.2857142857142857,0.08221892400405678,0.6410655481673806
+Exploratory post hoc,G7,missed_by_at_least_one,salt_bin,5–<10%,all misses,2,25,0.08,0.02222040128484759,0.2496610895039531
+Exploratory post hoc,G7,missed_by_at_least_one,salt_bin,<5%,Ibc in group,22,29,0.7586206896551724,0.5789239838218867,0.8778157755747991
+Exploratory post hoc,G7,missed_by_at_least_one,salt_bin,<5%,all misses,22,25,0.88,0.7004420607907269,0.9583318284955964
+Exploratory post hoc,G7,missed_by_at_least_one,arn_bin,5–<10%,Ibc in group,4,4,1.0,0.5101091635454027,1.0
+Exploratory post hoc,G7,missed_by_at_least_one,arn_bin,5–<10%,all misses,4,25,0.16,0.0640345145667644,0.3465362160717885
+Exploratory post hoc,G7,missed_by_at_least_one,arn_bin,<5%,Ibc in group,21,33,0.6363636363636364,0.466161783022664,0.7781282176475764
+Exploratory post hoc,G7,missed_by_at_least_one,arn_bin,<5%,all misses,21,25,0.84,0.6534637839282115,0.9359654854332357
+Exploratory post hoc,G7,missed_by_at_least_one,plateau_bin,10%+,Ibc in group,0,1,0.0,0.0,0.7934506856227626
+Exploratory post hoc,G7,missed_by_at_least_one,plateau_bin,10%+,all misses,0,25,0.0,0.0,0.13319225093904843
+Exploratory post hoc,G7,missed_by_at_least_one,plateau_bin,5–<10%,Ibc in group,17,28,0.6071428571428571,0.4240904429659719,0.764343134584204
+Exploratory post hoc,G7,missed_by_at_least_one,plateau_bin,5–<10%,all misses,17,25,0.68,0.48410269273102247,0.8279480969309202
+Exploratory post hoc,G7,missed_by_at_least_one,plateau_bin,<5%,Ibc in group,8,8,1.0,0.6755924351161198,1.0
+Exploratory post hoc,G7,missed_by_at_least_one,plateau_bin,<5%,all misses,8,25,0.32,0.17205190306907991,0.5158973072689776
+Exploratory post hoc,G7,missed_by_at_least_one,cool_bin,5–<10%,Ibc in group,4,4,1.0,0.5101091635454027,1.0
+Exploratory post hoc,G7,missed_by_at_least_one,cool_bin,5–<10%,all misses,4,25,0.16,0.0640345145667644,0.3465362160717885
+Exploratory post hoc,G7,missed_by_at_least_one,cool_bin,<5%,Ibc in group,21,33,0.6363636363636364,0.466161783022664,0.7781282176475764
+Exploratory post hoc,G7,missed_by_at_least_one,cool_bin,<5%,all misses,21,25,0.84,0.6534637839282115,0.9359654854332357
+Exploratory post hoc,Pooled,P0,distance,not admitted,all misses,2,96,0.020833333333333332,0.005731969852430428,0.0728071351778421
+Exploratory post hoc,Pooled,P0,distance,no eligible score,all misses,6,96,0.0625,0.028956674311051346,0.12970946506441486
+Exploratory post hoc,Pooled,P0,distance,1–5,all misses,3,96,0.03125,0.010684070371201171,0.08788679324536976
+Exploratory post hoc,Pooled,P0,distance,6–10,all misses,6,96,0.0625,0.028956674311051346,0.12970946506441486
+Exploratory post hoc,Pooled,P0,distance,11–25,all misses,13,96,0.13541666666666666,0.08087706445811121,0.21801138502144396
+Exploratory post hoc,Pooled,P0,distance,26–50,all misses,16,96,0.16666666666666666,0.10527382371950138,0.25370990151894907
+Exploratory post hoc,Pooled,P0,distance,51–100,all misses,27,96,0.28125,0.20107410838369374,0.37825896130403935
+Exploratory post hoc,Pooled,P0,distance,101+,all misses,23,96,0.23958333333333334,0.16528221215855413,0.3339238231839853
+Exploratory post hoc,Pooled,P0,distance,1–5,rankable misses,3,88,0.03409090909090909,0.011660997199585466,0.09549604219270043
+Exploratory post hoc,Pooled,P0,distance,6–10,rankable misses,6,88,0.06818181818181818,0.03162092817146724,0.14086608394821235
+Exploratory post hoc,Pooled,P0,distance,11–25,rankable misses,13,88,0.14772727272727273,0.08841251043157243,0.23651110471869247
+Exploratory post hoc,Pooled,P0,distance,26–50,rankable misses,16,88,0.18181818181818182,0.11513099766942098,0.27512259020823765
+Exploratory post hoc,Pooled,P0,distance,51–100,rankable misses,27,88,0.3068181818181818,0.22023530546448183,0.4095615157469538
+Exploratory post hoc,Pooled,P0,distance,101+,rankable misses,23,88,0.26136363636363635,0.18093239119935772,0.3617577997088863
+Exploratory post hoc,Pooled,P0,stage,not admitted,all misses,2,96,0.020833333333333332,0.005731969852430428,0.0728071351778421
+Exploratory post hoc,Pooled,P0,stage,no eligible score,all misses,6,96,0.0625,0.028956674311051346,0.12970946506441486
+Exploratory post hoc,Pooled,P0,stage,below capacity,all misses,88,96,0.9166666666666666,0.8441009676029042,0.9571693758490328
+Exploratory post hoc,Pooled,P0,total,all,eligible Ibc,96,146,0.6575342465753424,0.5774082086278746,0.72958292961942
+Exploratory post hoc,Pooled,P0,label,SN Ib,Ibc in group,31,38,0.8157894736842105,0.665811419288686,0.9077823481477872
+Exploratory post hoc,Pooled,P0,label,SN Ib,all misses,31,96,0.3229166666666667,0.23775841402236636,0.4217016900105605
+Exploratory post hoc,Pooled,P0,label,SN Ib/c,Ibc in group,4,7,0.5714285714285714,0.25045836452765724,0.8417801447485302
+Exploratory post hoc,Pooled,P0,label,SN Ib/c,all misses,4,96,0.041666666666666664,0.01632070753628833,0.10228191466658104
+Exploratory post hoc,Pooled,P0,label,SN Ic,Ibc in group,38,65,0.5846153846153846,0.46338984873497363,0.6963975844257737
+Exploratory post hoc,Pooled,P0,label,SN Ic,all misses,38,96,0.3958333333333333,0.30383353462051027,0.4958488795165055
+Exploratory post hoc,Pooled,P0,label,SN Ic-BL,Ibc in group,23,36,0.6388888888888888,0.4757507548555804,0.7752440705348462
+Exploratory post hoc,Pooled,P0,label,SN Ic-BL,all misses,23,96,0.23958333333333334,0.16528221215855413,0.3339238231839853
+Exploratory post hoc,Pooled,P0,count_bin,14–24,Ibc in group,18,34,0.5294117647058824,0.3673671298006892,0.6854849552491152
+Exploratory post hoc,Pooled,P0,count_bin,14–24,all misses,18,96,0.1875,0.12202469989311639,0.27702254251793096
+Exploratory post hoc,Pooled,P0,count_bin,1–6,Ibc in group,18,19,0.9473684210526315,0.753612688331012,0.9906480059376995
+Exploratory post hoc,Pooled,P0,count_bin,1–6,all misses,18,96,0.1875,0.12202469989311639,0.27702254251793096
+Exploratory post hoc,Pooled,P0,count_bin,25+,Ibc in group,25,41,0.6097560975609756,0.45726856934123794,0.7434385493987647
+Exploratory post hoc,Pooled,P0,count_bin,25+,all misses,25,96,0.2604166666666667,0.18305899970298767,0.35621055281214864
+Exploratory post hoc,Pooled,P0,count_bin,7–13,Ibc in group,35,52,0.6730769230769231,0.5375618936197395,0.7847792554143083
+Exploratory post hoc,Pooled,P0,count_bin,7–13,all misses,35,96,0.3645833333333333,0.27523940085174403,0.4643477375263765
+Exploratory post hoc,Pooled,P0,density,non-sparse,Ibc in group,43,75,0.5733333333333334,0.46052792329276937,0.6789925798097526
+Exploratory post hoc,Pooled,P0,density,non-sparse,all misses,43,96,0.4479166666666667,0.3523575930459819,0.5474836140225261
+Exploratory post hoc,Pooled,P0,density,sparse,Ibc in group,53,71,0.7464788732394366,0.63446074646439,0.8331944883681289
+Exploratory post hoc,Pooled,P0,density,sparse,all misses,53,96,0.5520833333333334,0.452516385977474,0.6476424069540182
+Exploratory post hoc,Pooled,P0,bands,1,Ibc in group,18,19,0.9473684210526315,0.753612688331012,0.9906480059376995
+Exploratory post hoc,Pooled,P0,bands,1,all misses,18,96,0.1875,0.12202469989311639,0.27702254251793096
+Exploratory post hoc,Pooled,P0,bands,2,Ibc in group,78,127,0.6141732283464567,0.527344023965912,0.6942982617544098
+Exploratory post hoc,Pooled,P0,bands,2,all misses,78,96,0.8125,0.7229774574820691,0.8779753001068837
+Exploratory post hoc,Pooled,P0,fit_status,fit,Ibc in group,90,140,0.6428571428571429,0.5606450254630246,0.7174389172885718
+Exploratory post hoc,Pooled,P0,fit_status,fit,all misses,90,96,0.9375,0.8702905349355853,0.9710433256889487
+Exploratory post hoc,Pooled,P0,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,P0,fit_status,insufficient,all misses,6,96,0.0625,0.028956674311051346,0.12970946506441486
+Exploratory post hoc,Pooled,P0,pipeline,0.8 / ALeRCE,Ibc in group,11,29,0.3793103448275862,0.22688022100809843,0.5599745579401147
+Exploratory post hoc,Pooled,P0,pipeline,0.8 / ALeRCE,all misses,11,96,0.11458333333333333,0.06519871993416435,0.193626212372794
+Exploratory post hoc,Pooled,P0,pipeline,0.8 / Fink,Ibc in group,5,8,0.625,0.3057423946026274,0.8631557141764026
+Exploratory post hoc,Pooled,P0,pipeline,0.8 / Fink,all misses,5,96,0.052083333333333336,0.022449600474241445,0.11618478031492638
+Exploratory post hoc,Pooled,P0,pipeline,V10 detections,Ibc in group,61,80,0.7625,0.6585922106615945,0.8423532713322537
+Exploratory post hoc,Pooled,P0,pipeline,V10 detections,all misses,61,96,0.6354166666666666,0.5356522624736235,0.724760599148256
+Exploratory post hoc,Pooled,P0,pipeline,ZTF 2024 brokers,Ibc in group,19,29,0.6551724137931034,0.4734510409047614,0.80059281473325
+Exploratory post hoc,Pooled,P0,pipeline,ZTF 2024 brokers,all misses,19,96,0.19791666666666666,0.13052733153747126,0.2885516694598745
+Exploratory post hoc,Pooled,P0,salt_bin,10%+,Ibc in group,12,12,1.0,0.7575059933447593,1.0
+Exploratory post hoc,Pooled,P0,salt_bin,10%+,all misses,12,96,0.125,0.0729720095992427,0.20588468129401405
+Exploratory post hoc,Pooled,P0,salt_bin,5–<10%,Ibc in group,15,25,0.6,0.40739457358967,0.7659669762225203
+Exploratory post hoc,Pooled,P0,salt_bin,5–<10%,all misses,15,96,0.15625,0.0970370999068658,0.24191486674528623
+Exploratory post hoc,Pooled,P0,salt_bin,<5%,Ibc in group,63,103,0.6116504854368932,0.5151342340722562,0.7001380043815406
+Exploratory post hoc,Pooled,P0,salt_bin,<5%,all misses,63,96,0.65625,0.5568803111840908,0.7435960676103857
+Exploratory post hoc,Pooled,P0,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,P0,salt_bin,no fit,all misses,6,96,0.0625,0.028956674311051346,0.12970946506441486
+Exploratory post hoc,Pooled,P0,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Pooled,P0,arn_bin,10%+,all misses,3,96,0.03125,0.010684070371201171,0.08788679324536976
+Exploratory post hoc,Pooled,P0,arn_bin,5–<10%,Ibc in group,17,21,0.8095238095238095,0.5999943530979508,0.9233243494723822
+Exploratory post hoc,Pooled,P0,arn_bin,5–<10%,all misses,17,96,0.17708333333333334,0.11360507865666797,0.26541040516808095
+Exploratory post hoc,Pooled,P0,arn_bin,<5%,Ibc in group,70,116,0.603448275862069,0.5124876143136842,0.6877769705484594
+Exploratory post hoc,Pooled,P0,arn_bin,<5%,all misses,70,96,0.7291666666666666,0.6327365269279847,0.8079621619705807
+Exploratory post hoc,Pooled,P0,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,P0,arn_bin,no fit,all misses,6,96,0.0625,0.028956674311051346,0.12970946506441486
+Exploratory post hoc,Pooled,P0,plateau_bin,10%+,Ibc in group,19,30,0.6333333333333333,0.45513563654794875,0.7812607919389928
+Exploratory post hoc,Pooled,P0,plateau_bin,10%+,all misses,19,96,0.19791666666666666,0.13052733153747126,0.2885516694598745
+Exploratory post hoc,Pooled,P0,plateau_bin,5–<10%,Ibc in group,43,78,0.5512820512820513,0.44109369140563265,0.6566562768290142
+Exploratory post hoc,Pooled,P0,plateau_bin,5–<10%,all misses,43,96,0.4479166666666667,0.3523575930459819,0.5474836140225261
+Exploratory post hoc,Pooled,P0,plateau_bin,<5%,Ibc in group,28,32,0.875,0.7193169451834979,0.9502986561251993
+Exploratory post hoc,Pooled,P0,plateau_bin,<5%,all misses,28,96,0.2916666666666667,0.21016592525216699,0.3891989030218646
+Exploratory post hoc,Pooled,P0,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,P0,plateau_bin,no fit,all misses,6,96,0.0625,0.028956674311051346,0.12970946506441486
+Exploratory post hoc,Pooled,P0,cool_bin,5–<10%,Ibc in group,15,18,0.8333333333333334,0.6077796189608428,0.9416342319413854
+Exploratory post hoc,Pooled,P0,cool_bin,5–<10%,all misses,15,96,0.15625,0.0970370999068658,0.24191486674528623
+Exploratory post hoc,Pooled,P0,cool_bin,<5%,Ibc in group,75,122,0.6147540983606558,0.5261521427011976,0.6963500458652586
+Exploratory post hoc,Pooled,P0,cool_bin,<5%,all misses,75,96,0.78125,0.688620932638833,0.8522365491912246
+Exploratory post hoc,Pooled,P0,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,P0,cool_bin,no fit,all misses,6,96,0.0625,0.028956674311051346,0.12970946506441486
+Exploratory post hoc,Pooled,published,distance,not admitted,all misses,2,103,0.019417475728155338,0.0053412252741783794,0.0680521831203475
+Exploratory post hoc,Pooled,published,distance,no eligible score,all misses,19,103,0.18446601941747573,0.12139537223023855,0.27022656257424815
+Exploratory post hoc,Pooled,published,distance,1–5,all misses,4,103,0.038834951456310676,0.015203989548269237,0.0956280690121344
+Exploratory post hoc,Pooled,published,distance,6–10,all misses,5,103,0.04854368932038835,0.020910814092532606,0.1086405695508099
+Exploratory post hoc,Pooled,published,distance,11–25,all misses,14,103,0.13592233009708737,0.08272425995347081,0.2153010494363215
+Exploratory post hoc,Pooled,published,distance,26–50,all misses,15,103,0.14563106796116504,0.09028468185547259,0.22645995261725863
+Exploratory post hoc,Pooled,published,distance,51–100,all misses,20,103,0.1941747572815534,0.12936308845239128,0.28097817143503434
+Exploratory post hoc,Pooled,published,distance,101+,all misses,24,103,0.23300970873786409,0.16187608389419222,0.3233424763249888
+Exploratory post hoc,Pooled,published,distance,1–5,rankable misses,4,82,0.04878048780487805,0.019131065567745797,0.11881461922575937
+Exploratory post hoc,Pooled,published,distance,6–10,rankable misses,5,82,0.06097560975609756,0.02632395506781609,0.13492049500154027
+Exploratory post hoc,Pooled,published,distance,11–25,rankable misses,14,82,0.17073170731707318,0.10451594667058837,0.2664173908814289
+Exploratory post hoc,Pooled,published,distance,26–50,rankable misses,15,82,0.18292682926829268,0.11411021853642912,0.2801218842914394
+Exploratory post hoc,Pooled,published,distance,51–100,rankable misses,20,82,0.24390243902439024,0.16379885088671692,0.34692707832040764
+Exploratory post hoc,Pooled,published,distance,101+,rankable misses,24,82,0.2926829268292683,0.20526338617530837,0.398657604135221
+Exploratory post hoc,Pooled,published,stage,not admitted,all misses,2,103,0.019417475728155338,0.0053412252741783794,0.0680521831203475
+Exploratory post hoc,Pooled,published,stage,no eligible score,all misses,19,103,0.18446601941747573,0.12139537223023855,0.27022656257424815
+Exploratory post hoc,Pooled,published,stage,below capacity,all misses,82,103,0.7961165048543689,0.7083376685512922,0.8626017464783434
+Exploratory post hoc,Pooled,published,total,all,eligible Ibc,103,146,0.7054794520547946,0.6270370073396376,0.7733862164611813
+Exploratory post hoc,Pooled,published,label,SN Ib,Ibc in group,32,38,0.8421052631578947,0.6958318822077686,0.9255613658484106
+Exploratory post hoc,Pooled,published,label,SN Ib,all misses,32,103,0.3106796116504854,0.22947336321624373,0.4054997976664482
+Exploratory post hoc,Pooled,published,label,SN Ib/c,Ibc in group,6,7,0.8571428571428571,0.48687217072568123,0.9743203756552564
+Exploratory post hoc,Pooled,published,label,SN Ib/c,all misses,6,103,0.05825242718446602,0.026968497328357176,0.12130221139792421
+Exploratory post hoc,Pooled,published,label,SN Ic,Ibc in group,42,65,0.6461538461538462,0.5247510601023302,0.7512454153571424
+Exploratory post hoc,Pooled,published,label,SN Ic,all misses,42,103,0.4077669902912621,0.3178425371515976,0.5043238745604831
+Exploratory post hoc,Pooled,published,label,SN Ic-BL,Ibc in group,23,36,0.6388888888888888,0.4757507548555804,0.7752440705348462
+Exploratory post hoc,Pooled,published,label,SN Ic-BL,all misses,23,103,0.22330097087378642,0.15365763149685507,0.3128416036393872
+Exploratory post hoc,Pooled,published,count_bin,14–24,Ibc in group,18,34,0.5294117647058824,0.3673671298006892,0.6854849552491152
+Exploratory post hoc,Pooled,published,count_bin,14–24,all misses,18,103,0.17475728155339806,0.11349896556855767,0.2594036441529902
+Exploratory post hoc,Pooled,published,count_bin,1–6,Ibc in group,19,19,1.0,0.8318207759473838,0.9999999999999999
+Exploratory post hoc,Pooled,published,count_bin,1–6,all misses,19,103,0.18446601941747573,0.12139537223023855,0.27022656257424815
+Exploratory post hoc,Pooled,published,count_bin,25+,Ibc in group,24,41,0.5853658536585366,0.4336710313403013,0.7224345054574786
+Exploratory post hoc,Pooled,published,count_bin,25+,all misses,24,103,0.23300970873786409,0.16187608389419222,0.3233424763249888
+Exploratory post hoc,Pooled,published,count_bin,7–13,Ibc in group,42,52,0.8076923076923077,0.6810113918634199,0.8920395397526649
+Exploratory post hoc,Pooled,published,count_bin,7–13,all misses,42,103,0.4077669902912621,0.3178425371515976,0.5043238745604831
+Exploratory post hoc,Pooled,published,density,non-sparse,Ibc in group,42,75,0.56,0.44746771381455497,0.6666854250875084
+Exploratory post hoc,Pooled,published,density,non-sparse,all misses,42,103,0.4077669902912621,0.3178425371515976,0.5043238745604831
+Exploratory post hoc,Pooled,published,density,sparse,Ibc in group,61,71,0.8591549295774648,0.759782507165242,0.9216579778764282
+Exploratory post hoc,Pooled,published,density,sparse,all misses,61,103,0.5922330097087378,0.4956761254395168,0.6821574628484024
+Exploratory post hoc,Pooled,published,bands,1,Ibc in group,19,19,1.0,0.8318207759473838,0.9999999999999999
+Exploratory post hoc,Pooled,published,bands,1,all misses,19,103,0.18446601941747573,0.12139537223023855,0.27022656257424815
+Exploratory post hoc,Pooled,published,bands,2,Ibc in group,84,127,0.6614173228346457,0.5754538537128384,0.7379024812710648
+Exploratory post hoc,Pooled,published,bands,2,all misses,84,103,0.8155339805825242,0.7297734374257518,0.8786046277697614
+Exploratory post hoc,Pooled,published,fit_status,fit,Ibc in group,97,140,0.6928571428571428,0.6121436386170994,0.7632696840975556
+Exploratory post hoc,Pooled,published,fit_status,fit,all misses,97,103,0.941747572815534,0.8786977886020758,0.9730315026716428
+Exploratory post hoc,Pooled,published,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,published,fit_status,insufficient,all misses,6,103,0.05825242718446602,0.026968497328357176,0.12130221139792421
+Exploratory post hoc,Pooled,published,pipeline,0.8 / ALeRCE,Ibc in group,17,29,0.5862068965517241,0.4073783598787859,0.7448682265867759
+Exploratory post hoc,Pooled,published,pipeline,0.8 / ALeRCE,all misses,17,103,0.1650485436893204,0.10567825171805074,0.24850503292055826
+Exploratory post hoc,Pooled,published,pipeline,0.8 / Fink,Ibc in group,6,8,0.75,0.409275430310169,0.928520787247891
+Exploratory post hoc,Pooled,published,pipeline,0.8 / Fink,all misses,6,103,0.05825242718446602,0.026968497328357176,0.12130221139792421
+Exploratory post hoc,Pooled,published,pipeline,V10 detections,Ibc in group,61,80,0.7625,0.6585922106615945,0.8423532713322537
+Exploratory post hoc,Pooled,published,pipeline,V10 detections,all misses,61,103,0.5922330097087378,0.4956761254395168,0.6821574628484024
+Exploratory post hoc,Pooled,published,pipeline,ZTF 2024 brokers,Ibc in group,19,29,0.6551724137931034,0.4734510409047614,0.80059281473325
+Exploratory post hoc,Pooled,published,pipeline,ZTF 2024 brokers,all misses,19,103,0.18446601941747573,0.12139537223023855,0.27022656257424815
+Exploratory post hoc,Pooled,published,salt_bin,10%+,Ibc in group,12,12,1.0,0.7575059933447593,1.0
+Exploratory post hoc,Pooled,published,salt_bin,10%+,all misses,12,103,0.11650485436893204,0.06791546266112923,0.19267119656278536
+Exploratory post hoc,Pooled,published,salt_bin,5–<10%,Ibc in group,15,25,0.6,0.40739457358967,0.7659669762225203
+Exploratory post hoc,Pooled,published,salt_bin,5–<10%,all misses,15,103,0.14563106796116504,0.09028468185547259,0.22645995261725863
+Exploratory post hoc,Pooled,published,salt_bin,<5%,Ibc in group,70,103,0.6796116504854369,0.5844380253755113,0.761869488658858
+Exploratory post hoc,Pooled,published,salt_bin,<5%,all misses,70,103,0.6796116504854369,0.5844380253755113,0.761869488658858
+Exploratory post hoc,Pooled,published,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,published,salt_bin,no fit,all misses,6,103,0.05825242718446602,0.026968497328357176,0.12130221139792421
+Exploratory post hoc,Pooled,published,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Pooled,published,arn_bin,10%+,all misses,3,103,0.02912621359223301,0.009954367816644556,0.08215836566082022
+Exploratory post hoc,Pooled,published,arn_bin,5–<10%,Ibc in group,15,21,0.7142857142857143,0.5004361928391441,0.8618613704787788
+Exploratory post hoc,Pooled,published,arn_bin,5–<10%,all misses,15,103,0.14563106796116504,0.09028468185547259,0.22645995261725863
+Exploratory post hoc,Pooled,published,arn_bin,<5%,Ibc in group,79,116,0.6810344827586207,0.5915848546593726,0.7588781688493788
+Exploratory post hoc,Pooled,published,arn_bin,<5%,all misses,79,103,0.7669902912621359,0.6766575236750112,0.8381239161058078
+Exploratory post hoc,Pooled,published,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,published,arn_bin,no fit,all misses,6,103,0.05825242718446602,0.026968497328357176,0.12130221139792421
+Exploratory post hoc,Pooled,published,plateau_bin,10%+,Ibc in group,14,30,0.4666666666666667,0.3023238890769976,0.638577003801267
+Exploratory post hoc,Pooled,published,plateau_bin,10%+,all misses,14,103,0.13592233009708737,0.08272425995347081,0.2153010494363215
+Exploratory post hoc,Pooled,published,plateau_bin,5–<10%,Ibc in group,54,78,0.6923076923076923,0.5828816664359987,0.7836807144439265
+Exploratory post hoc,Pooled,published,plateau_bin,5–<10%,all misses,54,103,0.5242718446601942,0.42869820922520113,0.6181001034821461
+Exploratory post hoc,Pooled,published,plateau_bin,<5%,Ibc in group,29,32,0.90625,0.7578184527161214,0.9675984487016338
+Exploratory post hoc,Pooled,published,plateau_bin,<5%,all misses,29,103,0.2815533980582524,0.20376498790299363,0.3750501977308817
+Exploratory post hoc,Pooled,published,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,published,plateau_bin,no fit,all misses,6,103,0.05825242718446602,0.026968497328357176,0.12130221139792421
+Exploratory post hoc,Pooled,published,cool_bin,5–<10%,Ibc in group,14,18,0.7777777777777778,0.5478541568378738,0.909990718913983
+Exploratory post hoc,Pooled,published,cool_bin,5–<10%,all misses,14,103,0.13592233009708737,0.08272425995347081,0.2153010494363215
+Exploratory post hoc,Pooled,published,cool_bin,<5%,Ibc in group,83,122,0.680327868852459,0.5931580271103609,0.7564882692083557
+Exploratory post hoc,Pooled,published,cool_bin,<5%,all misses,83,103,0.8058252427184466,0.7190218285649657,0.8706369115476087
+Exploratory post hoc,Pooled,published,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,published,cool_bin,no fit,all misses,6,103,0.05825242718446602,0.026968497328357176,0.12130221139792421
+Exploratory post hoc,Pooled,missed_by_all,total,all,eligible Ibc,80,146,0.547945205479452,0.46701796310246885,0.6264141224510555
+Exploratory post hoc,Pooled,missed_by_all,label,SN Ib,Ibc in group,28,38,0.7368421052631579,0.5799115381253364,0.8502837874520186
+Exploratory post hoc,Pooled,missed_by_all,label,SN Ib,all misses,28,80,0.35,0.2545455053487347,0.4591999335119234
+Exploratory post hoc,Pooled,missed_by_all,label,SN Ib/c,Ibc in group,4,7,0.5714285714285714,0.25045836452765724,0.8417801447485302
+Exploratory post hoc,Pooled,missed_by_all,label,SN Ib/c,all misses,4,80,0.05,0.0196135545355443,0.1216227620464301
+Exploratory post hoc,Pooled,missed_by_all,label,SN Ic,Ibc in group,29,65,0.4461538461538462,0.3316952747666551,0.5666218132219603
+Exploratory post hoc,Pooled,missed_by_all,label,SN Ic,all misses,29,80,0.3625,0.2657079306444916,0.4718920549777784
+Exploratory post hoc,Pooled,missed_by_all,label,SN Ic-BL,Ibc in group,19,36,0.5277777777777778,0.37005938022987606,0.6801395848482094
+Exploratory post hoc,Pooled,missed_by_all,label,SN Ic-BL,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Pooled,missed_by_all,count_bin,14–24,Ibc in group,13,34,0.38235294117647056,0.23900183324508906,0.549589826555693
+Exploratory post hoc,Pooled,missed_by_all,count_bin,14–24,all misses,13,80,0.1625,0.09749819402950374,0.25842904340697714
+Exploratory post hoc,Pooled,missed_by_all,count_bin,1–6,Ibc in group,18,19,0.9473684210526315,0.753612688331012,0.9906480059376995
+Exploratory post hoc,Pooled,missed_by_all,count_bin,1–6,all misses,18,80,0.225,0.14733207340846638,0.32786789783607356
+Exploratory post hoc,Pooled,missed_by_all,count_bin,25+,Ibc in group,19,41,0.4634146341463415,0.32056233976336057,0.6125352873233053
+Exploratory post hoc,Pooled,missed_by_all,count_bin,25+,all misses,19,80,0.2375,0.15764672866774626,0.3414077893384055
+Exploratory post hoc,Pooled,missed_by_all,count_bin,7–13,Ibc in group,30,52,0.5769230769230769,0.4419432537390302,0.7013194791649908
+Exploratory post hoc,Pooled,missed_by_all,count_bin,7–13,all misses,30,80,0.375,0.2769417870153118,0.48451274536857003
+Exploratory post hoc,Pooled,missed_by_all,density,non-sparse,Ibc in group,32,75,0.4266666666666667,0.3210074201902475,0.5394720767072307
+Exploratory post hoc,Pooled,missed_by_all,density,non-sparse,all misses,32,80,0.4,0.29961827595870943,0.5095453499483961
+Exploratory post hoc,Pooled,missed_by_all,density,sparse,Ibc in group,48,71,0.676056338028169,0.5606115705582948,0.7734278828935044
+Exploratory post hoc,Pooled,missed_by_all,density,sparse,all misses,48,80,0.6,0.490454650051604,0.7003817240412906
+Exploratory post hoc,Pooled,missed_by_all,bands,1,Ibc in group,18,19,0.9473684210526315,0.753612688331012,0.9906480059376995
+Exploratory post hoc,Pooled,missed_by_all,bands,1,all misses,18,80,0.225,0.14733207340846638,0.32786789783607356
+Exploratory post hoc,Pooled,missed_by_all,bands,2,Ibc in group,62,127,0.4881889763779528,0.40288566566108885,0.5741858220230158
+Exploratory post hoc,Pooled,missed_by_all,bands,2,all misses,62,80,0.775,0.6721321021639266,0.8526679265915338
+Exploratory post hoc,Pooled,missed_by_all,fit_status,fit,Ibc in group,74,140,0.5285714285714286,0.44622818016783383,0.6093886083824855
+Exploratory post hoc,Pooled,missed_by_all,fit_status,fit,all misses,74,80,0.925,0.8458798391878072,0.9651747507069949
+Exploratory post hoc,Pooled,missed_by_all,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_all,fit_status,insufficient,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Pooled,missed_by_all,pipeline,0.8 / ALeRCE,Ibc in group,9,29,0.3103448275862069,0.17275616744483216,0.4923013423309316
+Exploratory post hoc,Pooled,missed_by_all,pipeline,0.8 / ALeRCE,all misses,9,80,0.1125,0.060326869466304764,0.20018218092372875
+Exploratory post hoc,Pooled,missed_by_all,pipeline,0.8 / Fink,Ibc in group,4,8,0.5,0.21521606221387762,0.7847839377861223
+Exploratory post hoc,Pooled,missed_by_all,pipeline,0.8 / Fink,all misses,4,80,0.05,0.0196135545355443,0.1216227620464301
+Exploratory post hoc,Pooled,missed_by_all,pipeline,V10 detections,Ibc in group,50,80,0.625,0.5154872546314301,0.7230582129846882
+Exploratory post hoc,Pooled,missed_by_all,pipeline,V10 detections,all misses,50,80,0.625,0.5154872546314301,0.7230582129846882
+Exploratory post hoc,Pooled,missed_by_all,pipeline,ZTF 2024 brokers,Ibc in group,17,29,0.5862068965517241,0.4073783598787859,0.7448682265867759
+Exploratory post hoc,Pooled,missed_by_all,pipeline,ZTF 2024 brokers,all misses,17,80,0.2125,0.1371238671769615,0.3142215573059666
+Exploratory post hoc,Pooled,missed_by_all,salt_bin,10%+,Ibc in group,11,12,0.9166666666666666,0.6461200888588832,0.9851349055950829
+Exploratory post hoc,Pooled,missed_by_all,salt_bin,10%+,all misses,11,80,0.1375,0.07854714324339111,0.22967100066986607
+Exploratory post hoc,Pooled,missed_by_all,salt_bin,5–<10%,Ibc in group,12,25,0.48,0.30031285954112974,0.6650148304964322
+Exploratory post hoc,Pooled,missed_by_all,salt_bin,5–<10%,all misses,12,80,0.15,0.08794040506163552,0.24413228561323347
+Exploratory post hoc,Pooled,missed_by_all,salt_bin,<5%,Ibc in group,51,103,0.49514563106796117,0.40051577668777416,0.5901245607707564
+Exploratory post hoc,Pooled,missed_by_all,salt_bin,<5%,all misses,51,80,0.6375,0.5281079450222217,0.7342920693555084
+Exploratory post hoc,Pooled,missed_by_all,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_all,salt_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Pooled,missed_by_all,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Pooled,missed_by_all,arn_bin,10%+,all misses,3,80,0.0375,0.012834568919911422,0.10454720090045114
+Exploratory post hoc,Pooled,missed_by_all,arn_bin,5–<10%,Ibc in group,13,21,0.6190476190476191,0.4087865377511576,0.7924898863143551
+Exploratory post hoc,Pooled,missed_by_all,arn_bin,5–<10%,all misses,13,80,0.1625,0.09749819402950374,0.25842904340697714
+Exploratory post hoc,Pooled,missed_by_all,arn_bin,<5%,Ibc in group,58,116,0.5,0.41048113816122506,0.5895188618387749
+Exploratory post hoc,Pooled,missed_by_all,arn_bin,<5%,all misses,58,80,0.725,0.6185594135898549,0.8108224281191581
+Exploratory post hoc,Pooled,missed_by_all,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_all,arn_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Pooled,missed_by_all,plateau_bin,10%+,Ibc in group,11,30,0.36666666666666664,0.21873920806100713,0.5448643634520512
+Exploratory post hoc,Pooled,missed_by_all,plateau_bin,10%+,all misses,11,80,0.1375,0.07854714324339111,0.22967100066986607
+Exploratory post hoc,Pooled,missed_by_all,plateau_bin,5–<10%,Ibc in group,38,78,0.48717948717948717,0.37948952024893845,0.5960729876923999
+Exploratory post hoc,Pooled,missed_by_all,plateau_bin,5–<10%,all misses,38,80,0.475,0.36924733297407575,0.5830435735027006
+Exploratory post hoc,Pooled,missed_by_all,plateau_bin,<5%,Ibc in group,25,32,0.78125,0.6124500635075647,0.8897616374739581
+Exploratory post hoc,Pooled,missed_by_all,plateau_bin,<5%,all misses,25,80,0.3125,0.22150404112894825,0.4206777574468744
+Exploratory post hoc,Pooled,missed_by_all,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_all,plateau_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Pooled,missed_by_all,cool_bin,5–<10%,Ibc in group,12,18,0.6666666666666666,0.437494672959451,0.8372122524916629
+Exploratory post hoc,Pooled,missed_by_all,cool_bin,5–<10%,all misses,12,80,0.15,0.08794040506163552,0.24413228561323347
+Exploratory post hoc,Pooled,missed_by_all,cool_bin,<5%,Ibc in group,62,122,0.5081967213114754,0.42059917554785475,0.5952938379211777
+Exploratory post hoc,Pooled,missed_by_all,cool_bin,<5%,all misses,62,80,0.775,0.6721321021639266,0.8526679265915338
+Exploratory post hoc,Pooled,missed_by_all,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_all,cool_bin,no fit,all misses,6,80,0.075,0.034825249293005164,0.15412016081219287
+Exploratory post hoc,Pooled,missed_by_at_least_one,total,all,eligible Ibc,120,146,0.821917808219178,0.7518542991960415,0.8754754180919082
+Exploratory post hoc,Pooled,missed_by_at_least_one,label,SN Ib,Ibc in group,35,38,0.9210526315789473,0.7920062854222853,0.9727854044930122
+Exploratory post hoc,Pooled,missed_by_at_least_one,label,SN Ib,all misses,35,120,0.2916666666666667,0.2178156362103854,0.3784423497974078
+Exploratory post hoc,Pooled,missed_by_at_least_one,label,SN Ib/c,Ibc in group,6,7,0.8571428571428571,0.48687217072568123,0.9743203756552564
+Exploratory post hoc,Pooled,missed_by_at_least_one,label,SN Ib/c,all misses,6,120,0.05,0.0231143644144658,0.10480288536236734
+Exploratory post hoc,Pooled,missed_by_at_least_one,label,SN Ic,Ibc in group,51,65,0.7846153846153846,0.6703343975431146,0.8671324230884898
+Exploratory post hoc,Pooled,missed_by_at_least_one,label,SN Ic,all misses,51,120,0.425,0.34023039219273576,0.5144224827700699
+Exploratory post hoc,Pooled,missed_by_at_least_one,label,SN Ic-BL,Ibc in group,28,36,0.7777777777777778,0.6191529705388181,0.8828366802420353
+Exploratory post hoc,Pooled,missed_by_at_least_one,label,SN Ic-BL,all misses,28,120,0.23333333333333334,0.16665575133182917,0.316554470758146
+Exploratory post hoc,Pooled,missed_by_at_least_one,count_bin,14–24,Ibc in group,24,34,0.7058823529411765,0.5383109020528557,0.8316536932957758
+Exploratory post hoc,Pooled,missed_by_at_least_one,count_bin,14–24,all misses,24,120,0.2,0.13824476478840253,0.28036673506281956
+Exploratory post hoc,Pooled,missed_by_at_least_one,count_bin,1–6,Ibc in group,19,19,1.0,0.8318207759473838,0.9999999999999999
+Exploratory post hoc,Pooled,missed_by_at_least_one,count_bin,1–6,all misses,19,120,0.15833333333333333,0.10376977359410049,0.23409332345868017
+Exploratory post hoc,Pooled,missed_by_at_least_one,count_bin,25+,Ibc in group,28,41,0.6829268292682927,0.5301580035565572,0.8043538610101142
+Exploratory post hoc,Pooled,missed_by_at_least_one,count_bin,25+,all misses,28,120,0.23333333333333334,0.16665575133182917,0.316554470758146
+Exploratory post hoc,Pooled,missed_by_at_least_one,count_bin,7–13,Ibc in group,49,52,0.9423076923076923,0.8435748863103925,0.9801858278877293
+Exploratory post hoc,Pooled,missed_by_at_least_one,count_bin,7–13,all misses,49,120,0.4083333333333333,0.3245613454748446,0.4977921683685844
+Exploratory post hoc,Pooled,missed_by_at_least_one,density,non-sparse,Ibc in group,52,75,0.6933333333333334,0.5816954517744293,0.7861313291322192
+Exploratory post hoc,Pooled,missed_by_at_least_one,density,non-sparse,all misses,52,120,0.43333333333333335,0.3481017643778844,0.5227007911446095
+Exploratory post hoc,Pooled,missed_by_at_least_one,density,sparse,Ibc in group,68,71,0.9577464788732394,0.882975839595153,0.9855267393795246
+Exploratory post hoc,Pooled,missed_by_at_least_one,density,sparse,all misses,68,120,0.5666666666666667,0.4772992088553905,0.6518982356221157
+Exploratory post hoc,Pooled,missed_by_at_least_one,bands,1,Ibc in group,19,19,1.0,0.8318207759473838,0.9999999999999999
+Exploratory post hoc,Pooled,missed_by_at_least_one,bands,1,all misses,19,120,0.15833333333333333,0.10376977359410049,0.23409332345868017
+Exploratory post hoc,Pooled,missed_by_at_least_one,bands,2,Ibc in group,101,127,0.7952755905511811,0.716926658497512,0.8562861493998719
+Exploratory post hoc,Pooled,missed_by_at_least_one,bands,2,all misses,101,120,0.8416666666666667,0.7659066765413198,0.8962302264058994
+Exploratory post hoc,Pooled,missed_by_at_least_one,fit_status,fit,Ibc in group,114,140,0.8142857142857143,0.7417902285819999,0.8699944454715118
+Exploratory post hoc,Pooled,missed_by_at_least_one,fit_status,fit,all misses,114,120,0.95,0.8951971146376327,0.9768856355855342
+Exploratory post hoc,Pooled,missed_by_at_least_one,fit_status,insufficient,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_at_least_one,fit_status,insufficient,all misses,6,120,0.05,0.0231143644144658,0.10480288536236734
+Exploratory post hoc,Pooled,missed_by_at_least_one,pipeline,0.8 / ALeRCE,Ibc in group,18,29,0.6206896551724138,0.44002544205988525,0.7731197789919015
+Exploratory post hoc,Pooled,missed_by_at_least_one,pipeline,0.8 / ALeRCE,all misses,18,120,0.15,0.09703812292584738,0.22467529356724505
+Exploratory post hoc,Pooled,missed_by_at_least_one,pipeline,0.8 / Fink,Ibc in group,7,8,0.875,0.5291118177871466,0.9775825085499432
+Exploratory post hoc,Pooled,missed_by_at_least_one,pipeline,0.8 / Fink,all misses,7,120,0.058333333333333334,0.028541010000220315,0.11552592033630112
+Exploratory post hoc,Pooled,missed_by_at_least_one,pipeline,V10 detections,Ibc in group,72,80,0.9,0.8148931119389593,0.9484523844326194
+Exploratory post hoc,Pooled,missed_by_at_least_one,pipeline,V10 detections,all misses,72,120,0.6,0.5105602479246307,0.6832359187916286
+Exploratory post hoc,Pooled,missed_by_at_least_one,pipeline,ZTF 2024 brokers,Ibc in group,23,29,0.7931034482758621,0.6160990959613211,0.9015392980215897
+Exploratory post hoc,Pooled,missed_by_at_least_one,pipeline,ZTF 2024 brokers,all misses,23,120,0.19166666666666668,0.1312502592495093,0.2712115600420245
+Exploratory post hoc,Pooled,missed_by_at_least_one,salt_bin,10%+,Ibc in group,12,12,1.0,0.7575059933447593,1.0
+Exploratory post hoc,Pooled,missed_by_at_least_one,salt_bin,10%+,all misses,12,120,0.1,0.058133592026010796,0.166681741108952
+Exploratory post hoc,Pooled,missed_by_at_least_one,salt_bin,5–<10%,Ibc in group,17,25,0.68,0.48410269273102247,0.8279480969309202
+Exploratory post hoc,Pooled,missed_by_at_least_one,salt_bin,5–<10%,all misses,17,120,0.14166666666666666,0.09036879103483235,0.21519494489857177
+Exploratory post hoc,Pooled,missed_by_at_least_one,salt_bin,<5%,Ibc in group,85,103,0.8252427184466019,0.7405963558470099,0.8865010344314423
+Exploratory post hoc,Pooled,missed_by_at_least_one,salt_bin,<5%,all misses,85,120,0.7083333333333334,0.6215576502025923,0.7821843637896146
+Exploratory post hoc,Pooled,missed_by_at_least_one,salt_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_at_least_one,salt_bin,no fit,all misses,6,120,0.05,0.0231143644144658,0.10480288536236734
+Exploratory post hoc,Pooled,missed_by_at_least_one,arn_bin,10%+,Ibc in group,3,3,1.0,0.4385029682449546,1.0
+Exploratory post hoc,Pooled,missed_by_at_least_one,arn_bin,10%+,all misses,3,120,0.025,0.008538174769902221,0.07093003332786607
+Exploratory post hoc,Pooled,missed_by_at_least_one,arn_bin,5–<10%,Ibc in group,20,21,0.9523809523809523,0.7733063992587743,0.9915440121901735
+Exploratory post hoc,Pooled,missed_by_at_least_one,arn_bin,5–<10%,all misses,20,120,0.16666666666666666,0.11055996367984616,0.2434528139326228
+Exploratory post hoc,Pooled,missed_by_at_least_one,arn_bin,<5%,Ibc in group,91,116,0.7844827586206896,0.701184314827353,0.8495432935435422
+Exploratory post hoc,Pooled,missed_by_at_least_one,arn_bin,<5%,all misses,91,120,0.7583333333333333,0.674498509525689,0.8261415878246474
+Exploratory post hoc,Pooled,missed_by_at_least_one,arn_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_at_least_one,arn_bin,no fit,all misses,6,120,0.05,0.0231143644144658,0.10480288536236734
+Exploratory post hoc,Pooled,missed_by_at_least_one,plateau_bin,10%+,Ibc in group,22,30,0.7333333333333333,0.555520383048111,0.8581733668040368
+Exploratory post hoc,Pooled,missed_by_at_least_one,plateau_bin,10%+,all misses,22,120,0.18333333333333332,0.12430300356014222,0.26200913517170327
+Exploratory post hoc,Pooled,missed_by_at_least_one,plateau_bin,5–<10%,Ibc in group,61,78,0.782051282051282,0.6783929457018985,0.8592318795886587
+Exploratory post hoc,Pooled,missed_by_at_least_one,plateau_bin,5–<10%,all misses,61,120,0.5083333333333333,0.4200253978366605,0.5961242827230276
+Exploratory post hoc,Pooled,missed_by_at_least_one,plateau_bin,<5%,Ibc in group,31,32,0.96875,0.8425573617998745,0.994462139835997
+Exploratory post hoc,Pooled,missed_by_at_least_one,plateau_bin,<5%,all misses,31,120,0.25833333333333336,0.1883739631866065,0.3432853005824337
+Exploratory post hoc,Pooled,missed_by_at_least_one,plateau_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_at_least_one,plateau_bin,no fit,all misses,6,120,0.05,0.0231143644144658,0.10480288536236734
+Exploratory post hoc,Pooled,missed_by_at_least_one,cool_bin,5–<10%,Ibc in group,17,18,0.9444444444444444,0.7424269921812742,0.9901248090216969
+Exploratory post hoc,Pooled,missed_by_at_least_one,cool_bin,5–<10%,all misses,17,120,0.14166666666666666,0.09036879103483235,0.21519494489857177
+Exploratory post hoc,Pooled,missed_by_at_least_one,cool_bin,<5%,Ibc in group,97,122,0.7950819672131147,0.7149780642232687,0.8571704206619041
+Exploratory post hoc,Pooled,missed_by_at_least_one,cool_bin,<5%,all misses,97,120,0.8083333333333333,0.7287884399579756,0.8687497407504907
+Exploratory post hoc,Pooled,missed_by_at_least_one,cool_bin,no fit,Ibc in group,6,6,1.0,0.6096657120978348,1.0
+Exploratory post hoc,Pooled,missed_by_at_least_one,cool_bin,no fit,all misses,6,120,0.05,0.0231143644144658,0.10480288536236734
