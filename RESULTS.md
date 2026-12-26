@@ -1,6 +1,6 @@
-# V10.1S · Sparse training
+# V10.2S · Sparse information
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/071-v101s) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/070-v102s) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,21 +12,24 @@ The reconstructed population comprised 4,577 parents, 213 Ibc. The sparse subset
 
 ## Files added at this stage
 
-* [`v101s/acquire.py`](v101s/acquire.py)
-* [`v101s/additive.py`](v101s/additive.py)
-* [`v101s/balance.py`](v101s/balance.py)
-* [`v101s/broker_s.py`](v101s/broker_s.py)
-* [`v101s/dust.py`](v101s/dust.py)
-* [`v101s/experiment.py`](v101s/experiment.py)
-* [`v101s/extension.py`](v101s/extension.py)
-* [`v101s/field_gaps.py`](v101s/field_gaps.py)
-* [`v101s/final_check.py`](v101s/final_check.py)
-* [`v101s/frame.py`](v101s/frame.py)
-* [`v101s/independent_frame.py`](v101s/independent_frame.py)
-* [`v101s/report_s.py`](v101s/report_s.py)
-* [`v101s/results/paired.csv`](v101s/results/paired.csv)
-* [`v101s/run.py`](v101s/run.py)
-* [`v101s/shared.py`](v101s/shared.py)
-* [`v101s/stability.py`](v101s/stability.py)
-* [`v101s/uncertainty.py`](v101s/uncertainty.py)
-* [`v101s/views.py`](v101s/views.py)
+* [`v102s/audit_p.py`](v102s/audit_p.py)
+* [`v102s/color_p.py`](v102s/color_p.py)
+* [`v102s/common_p.py`](v102s/common_p.py)
+* [`v102s/data_p.py`](v102s/data_p.py)
+* [`v102s/evaluate_p.py`](v102s/evaluate_p.py)
+* [`v102s/features_p.py`](v102s/features_p.py)
+* [`v102s/fit_p.py`](v102s/fit_p.py)
+* [`v102s/geography_p.py`](v102s/geography_p.py)
+* [`v102s/host_p.py`](v102s/host_p.py)
+* [`v102s/limits_p.py`](v102s/limits_p.py)
+* [`v102s/metrics_p.py`](v102s/metrics_p.py)
+* [`v102s/reconstruct_p.py`](v102s/reconstruct_p.py)
+* [`v102s/resolution_p.py`](v102s/resolution_p.py)
+* [`v102s/results/paired.csv`](v102s/results/paired.csv)
+* [`v102s/run.py`](v102s/run.py)
+* [`v102s/sky_p.py`](v102s/sky_p.py)
+* [`v102s/stability_p.py`](v102s/stability_p.py)
+* [`v102s/supplement.py`](v102s/supplement.py)
+* [`v102s/train_p.py`](v102s/train_p.py)
+* [`v102s/validate_p.py`](v102s/validate_p.py)
+* [`v102s/visits_p.py`](v102s/visits_p.py)
