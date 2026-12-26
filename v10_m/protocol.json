@@ -1,0 +1,16 @@
+{
+  "status": "Exploratory reuse of historical development parents. No edits to H, no prospective qualification.",
+  "seed": 10105,
+  "train": "Original rotations only. Compare native, dated supplements only, and dated plus registry/log Ia and II. Exclude weak Ibc and all reserve evaluation roles.",
+  "arms": ["H", "direct", "pair4", "decline", "all30", "all90"],
+  "interventions": "Replay sequences in order. Direct, paired repeat at >=4 days, decline at >=15 days, max six post-trigger attempts including failed. Separate uncapped day 30/90 replays. No simulated i measurements.",
+  "models": "Independent broad, within-CC and direct scores. Empirical morphology, template family evidence and original frozen pipeline controls. Late light-curve evidence kept separate.",
+  "primary": "Keep every H alert. Add only above all non-H negatives in the held calibration and cutoff partitions for the same fold, strict inequality, score min of standardized three heads. Require zero new false identities. Never use test labels to set cutoffs.",
+  "secondary": "Report all models. Separate frozen-cut transfer, original joint and 2 percent rules, batch rankings at fixed 2, 3 and 4 per fold and historical H volume per fold. These may replace H alerts. Report net and identity changes.",
+  "review": "Exclude current H alerts. Budget 42 or 100 per batch, split across folds. Compare initial and follow-up rankings. Review is not confirmation.",
+  "quantum": "Four wires, Z and X projected states, product, chain, ring, trained angles, equal-input classical RBF. Training-only alignment. Bayesian logistic Laplace inference. Exact and 256-shot posterior stress.",
+  "align_scales": [0.35, 0.75, 1.3],
+  "shot_count": 256,
+  "bootstrap": 2000,
+  "inference": "Fixed-fit, paired stratified by true class. Miss flags only after predictions and decision policies have been saved. No selection or deployment using these results."
+}

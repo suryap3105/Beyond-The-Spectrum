@@ -1,10 +1,14 @@
-# V10 · Quantum kernel
+# V10.M · Persistent misses
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/048-v10-qml) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/047-v10-m) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
+
+### 29 · K–L · Balancing and synthesis
+
+Additional real measurements gave the strongest ranking benefit. Exact resampling did not give a reproducible gain. Synthetic balancing reduced false calls at one threshold with no extra Ibc. Across 136 approaches, 69 sparse Ibc were never detected and 45 were always classified as Ia.
 
 ### 30 · Quantum kernel and M · Persistent misses
 
@@ -12,13 +16,21 @@ A simulated quantum hybrid caught two of the 69, lost four H recoveries and prod
 
 ## Files added at this stage
 
-* [`v10_qml/fit.py`](v10_qml/fit.py)
-* [`v10_qml/models.py`](v10_qml/models.py)
-* [`v10_qml/protocol.json`](v10_qml/protocol.json)
-* [`v10_qml/recovery.py`](v10_qml/recovery.py)
-* [`v10_qml/report.py`](v10_qml/report.py)
-* [`v10_qml/requirements.txt`](v10_qml/requirements.txt)
-* [`v10_qml/results/metrics.csv`](v10_qml/results/metrics.csv)
-* [`v10_qml/results/paired.csv`](v10_qml/results/paired.csv)
-* [`v10_qml/run.py`](v10_qml/run.py)
-* [`v10_qml/scores.py`](v10_qml/scores.py)
+* [`v10_m/audit.py`](v10_m/audit.py)
+* [`v10_m/bands.py`](v10_m/bands.py)
+* [`v10_m/detail.py`](v10_m/detail.py)
+* [`v10_m/extend.py`](v10_m/extend.py)
+* [`v10_m/learn.py`](v10_m/learn.py)
+* [`v10_m/light.py`](v10_m/light.py)
+* [`v10_m/policies.py`](v10_m/policies.py)
+* [`v10_m/protocol.json`](v10_m/protocol.json)
+* [`v10_m/quantum.py`](v10_m/quantum.py)
+* [`v10_m/requirements.txt`](v10_m/requirements.txt)
+* [`v10_m/results/metrics.csv`](v10_m/results/metrics.csv)
+* [`v10_m/results/paired.csv`](v10_m/results/paired.csv)
+* [`v10_m/run.py`](v10_m/run.py)
+* [`v10_m/sample.py`](v10_m/sample.py)
+* [`v10_m/sdk.py`](v10_m/sdk.py)
+* [`v10_m/stress.py`](v10_m/stress.py)
+* [`v10_m/test_m.py`](v10_m/test_m.py)
+* [`v10_m/timeline.py`](v10_m/timeline.py)
