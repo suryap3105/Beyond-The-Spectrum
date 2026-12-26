@@ -1,6 +1,6 @@
-# V10.2C · Peak colour
+# V10.3C · Coverage-specific calibration
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/069-v102c) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/068-v103c) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,20 +12,20 @@ A local colour correction improved held-night colour accuracy. No coverage polic
 
 ## Files added at this stage
 
-* [`v102c/audit_c.py`](v102c/audit_c.py)
-* [`v102c/budget_c.py`](v102c/budget_c.py)
-* [`v102c/core_c.py`](v102c/core_c.py)
-* [`v102c/epoch_c.py`](v102c/epoch_c.py)
-* [`v102c/eval_c.py`](v102c/eval_c.py)
-* [`v102c/fresh_c.py`](v102c/fresh_c.py)
-* [`v102c/measure_c.py`](v102c/measure_c.py)
-* [`v102c/metrics_c.py`](v102c/metrics_c.py)
-* [`v102c/paper_c.py`](v102c/paper_c.py)
-* [`v102c/prepare_c.py`](v102c/prepare_c.py)
-* [`v102c/published_c.py`](v102c/published_c.py)
-* [`v102c/reference_c.py`](v102c/reference_c.py)
-* [`v102c/residuals_c.py`](v102c/residuals_c.py)
-* [`v102c/results/paired.csv`](v102c/results/paired.csv)
-* [`v102c/run.py`](v102c/run.py)
-* [`v102c/train_c.py`](v102c/train_c.py)
-* [`v102c/transfer_c.py`](v102c/transfer_c.py)
+* [`v103c/apply_k.py`](v103c/apply_k.py)
+* [`v103c/audit_k.py`](v103c/audit_k.py)
+* [`v103c/calibrate_k.py`](v103c/calibrate_k.py)
+* [`v103c/classify_k.py`](v103c/classify_k.py)
+* [`v103c/compare_k.py`](v103c/compare_k.py)
+* [`v103c/core_k.py`](v103c/core_k.py)
+* [`v103c/inner_k.py`](v103c/inner_k.py)
+* [`v103c/metrics_k.py`](v103c/metrics_k.py)
+* [`v103c/overlap_k.py`](v103c/overlap_k.py)
+* [`v103c/report_k.py`](v103c/report_k.py)
+* [`v103c/results/metrics.csv`](v103c/results/metrics.csv)
+* [`v103c/results/paired.csv`](v103c/results/paired.csv)
+* [`v103c/results/sensitivity.csv`](v103c/results/sensitivity.csv)
+* [`v103c/run.py`](v103c/run.py)
+* [`v103c/sensitivity_k.py`](v103c/sensitivity_k.py)
+* [`v103c/stress_k.py`](v103c/stress_k.py)
+* [`v103c/threshold_k.py`](v103c/threshold_k.py)
