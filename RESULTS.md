@@ -1,6 +1,6 @@
-# PHASE V1 · Ia and II–Ibc weights
+# PHASE V2 · One-pulse and two-pulse fits
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/096-phase-v1) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/095-phase-v2) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 This version survives as a research record. No separate implementation for this version was present. Earlier code in the tree belongs to preceding snapshots.
 
