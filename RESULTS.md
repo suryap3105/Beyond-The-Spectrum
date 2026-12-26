@@ -1,10 +1,14 @@
-# V10.1H–2H · Timing reference
+# Graph and timing diagnostics
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/057-v101-102h) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/056-paper-diagnostics) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
+
+### 26 · F–G · Graphs
+
+The full neighbour graph recovered 3 of 83 sparse Ibc at 14 false calls against 9 at 12 for the prior classifier. At equal retrospective capacity both found nine. Better ranking of some events did not translate to a better list.
 
 ### 27 · H · Frozen timing reference
 
@@ -12,21 +16,26 @@ Avoiding a duplicate visit in the same filter within five days improved coverage
 
 ## Files added at this stage
 
-* [`v101_102h/analyze_h.py`](v101_102h/analyze_h.py)
-* [`v101_102h/base_h.py`](v101_102h/base_h.py)
-* [`v101_102h/broad_h.py`](v101_102h/broad_h.py)
-* [`v101_102h/csp_h.py`](v101_102h/csp_h.py)
-* [`v101_102h/discover_h.py`](v101_102h/discover_h.py)
-* [`v101_102h/extend_h.py`](v101_102h/extend_h.py)
-* [`v101_102h/factors_h.py`](v101_102h/factors_h.py)
-* [`v101_102h/fetch_h.py`](v101_102h/fetch_h.py)
-* [`v101_102h/literature_h.py`](v101_102h/literature_h.py)
-* [`v101_102h/lookup_h.py`](v101_102h/lookup_h.py)
-* [`v101_102h/mirrors_h.py`](v101_102h/mirrors_h.py)
-* [`v101_102h/optical_h.py`](v101_102h/optical_h.py)
-* [`v101_102h/run.py`](v101_102h/run.py)
-* [`v101_102h/september_h.py`](v101_102h/september_h.py)
-* [`v101_102h/shapes_h.py`](v101_102h/shapes_h.py)
-* [`v101_102h/testlinks_h.py`](v101_102h/testlinks_h.py)
-* [`v101_102h/timing_h.py`](v101_102h/timing_h.py)
-* [`v101_102h/transfer_h.py`](v101_102h/transfer_h.py)
+* [`paper_diagnostics/check.py`](paper_diagnostics/check.py)
+* [`paper_diagnostics/class_scores.csv`](paper_diagnostics/class_scores.csv)
+* [`paper_diagnostics/controls.py`](paper_diagnostics/controls.py)
+* [`paper_diagnostics/dense.py`](paper_diagnostics/dense.py)
+* [`paper_diagnostics/diagnose.py`](paper_diagnostics/diagnose.py)
+* [`paper_diagnostics/explorer.py`](paper_diagnostics/explorer.py)
+* [`paper_diagnostics/graph_study/common.py`](paper_diagnostics/graph_study/common.py)
+* [`paper_diagnostics/graph_study/compare.py`](paper_diagnostics/graph_study/compare.py)
+* [`paper_diagnostics/graph_study/comparison.csv`](paper_diagnostics/graph_study/comparison.csv)
+* [`paper_diagnostics/graph_study/effects.py`](paper_diagnostics/graph_study/effects.py)
+* [`paper_diagnostics/graph_study/features.py`](paper_diagnostics/graph_study/features.py)
+* [`paper_diagnostics/graph_study/leaves.py`](paper_diagnostics/graph_study/leaves.py)
+* [`paper_diagnostics/graph_study/neighbors.py`](paper_diagnostics/graph_study/neighbors.py)
+* [`paper_diagnostics/graph_study/routed.py`](paper_diagnostics/graph_study/routed.py)
+* [`paper_diagnostics/graph_study/sensitivity.csv`](paper_diagnostics/graph_study/sensitivity.csv)
+* [`paper_diagnostics/graph_study/sensitivity.py`](paper_diagnostics/graph_study/sensitivity.py)
+* [`paper_diagnostics/graph_study/swap.py`](paper_diagnostics/graph_study/swap.py)
+* [`paper_diagnostics/graph_study/verify.py`](paper_diagnostics/graph_study/verify.py)
+* [`paper_diagnostics/graph_study/visits.py`](paper_diagnostics/graph_study/visits.py)
+* [`paper_diagnostics/matched.py`](paper_diagnostics/matched.py)
+* [`paper_diagnostics/paired.py`](paper_diagnostics/paired.py)
+* [`paper_diagnostics/spread.py`](paper_diagnostics/spread.py)
+* [`paper_diagnostics/tree_path.py`](paper_diagnostics/tree_path.py)
