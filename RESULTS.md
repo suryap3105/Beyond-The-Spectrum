@@ -1,20 +1,32 @@
-# Temporal ranking and admission
+# Risk control · Calibration
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/015-sparse) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/014-risk-control) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 65 · Temporal route
+### 67 · Neyman–Pearson calibration
 
-A local reproduction of parallel TimeModAttn used actual timestamps, blue and red streams, masks, sparse augmentation, synthetic pretraining and empirical fine-tuning. Physical fit success was unnecessary for temporal admission. The inner fit used 547 parents. Only 140 ZTF validation parents with eight Ibc chose temporal settings. Final refitting used 926 parents and 7,408 synthetic curves. The union admitted an object if either path passed.
-
-### 66 · Day-90 admissions
-
-On the exposed outer aggregate of 5,664 ZTF events including 242 Ibc, the assisted physical path admitted 224 Ibc and 1,477 controls, the temporal mixture 160 and 3,035, and the union 234 and 3,656. Sparse Ibc admission rose from 87 to 94 of 99. The stand-alone temporal baseline admitted zero because its transferred cutoff exceeded every outer score. This historical aggregate includes later-linked identities.
+The protected population comprised non-Ibc controls. At 0.75% target FPR and 5% violation tolerance, the minimum was 398 independent representative calibration controls. The 2020 ZTF window supplied 474. Only ascending rank 474 qualified, with a violation bound of 0.0282. ATLAS supplied only 91. A literal 20 false calls among 2,657 controls would be 0.7527%.
 
 ## Files added at this stage
 
-* [`sparse/admission_recovery.csv`](sparse/admission_recovery.csv)
-* [`sparse/gate_transfer.csv`](sparse/gate_transfer.csv)
+* [`risk_control/calibration_results.csv`](risk_control/calibration_results.csv)
+* [`risk_control/check_delivery.py`](risk_control/check_delivery.py)
+* [`risk_control/comparisons.py`](risk_control/comparisons.py)
+* [`risk_control/data.py`](risk_control/data.py)
+* [`risk_control/diagnose.py`](risk_control/diagnose.py)
+* [`risk_control/fits.py`](risk_control/fits.py)
+* [`risk_control/inference.py`](risk_control/inference.py)
+* [`risk_control/metrics.py`](risk_control/metrics.py)
+* [`risk_control/physical.py`](risk_control/physical.py)
+* [`risk_control/protocol.py`](risk_control/protocol.py)
+* [`risk_control/run/protocol.json`](risk_control/run/protocol.json)
+* [`risk_control/shift.py`](risk_control/shift.py)
+* [`risk_control/sources.py`](risk_control/sources.py)
+* [`risk_control/synthetic.py`](risk_control/synthetic.py)
+* [`risk_control/temporal.py`](risk_control/temporal.py)
+* [`risk_control/test_risk.py`](risk_control/test_risk.py)
+* [`risk_control/umbrella.py`](risk_control/umbrella.py)
+* [`risk_control/verify_sample.py`](risk_control/verify_sample.py)

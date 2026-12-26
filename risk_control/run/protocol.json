@@ -1,0 +1,169 @@
+{
+  "admission_inner_recall": 0.85,
+  "alpha": 0.0075,
+  "arms": [
+    "physical",
+    "baseline",
+    "temporal",
+    "combined",
+    "physical_blind",
+    "combined_blind"
+  ],
+  "cuts": {
+    "14": {
+      "baseline": 0.037644754331631836,
+      "physical": -1.0809349869307145,
+      "physical_blind": -1.5259512880802661,
+      "temporal": 0.24971467060791463
+    },
+    "30": {
+      "baseline": 0.07962723094877744,
+      "physical": -1.5541252925985132,
+      "physical_blind": -1.2225967353098337,
+      "temporal": 0.01125170795912575
+    },
+    "60": {
+      "baseline": 0.09847795880826316,
+      "physical": -1.5434230964619986,
+      "physical_blind": -1.8558625315415882,
+      "temporal": 0.009658263533234401
+    },
+    "7": {
+      "baseline": -0.04475062754223813,
+      "physical": -1.7550286199416771,
+      "physical_blind": -1.696619065661372,
+      "temporal": -0.003341938848666015
+    },
+    "90": {
+      "baseline": 0.0900986433408485,
+      "physical": -1.8462853524853702,
+      "physical_blind": -1.5402297069868822,
+      "temporal": -0.04619474459348796
+    }
+  },
+  "days": [
+    7,
+    14,
+    30,
+    60,
+    90
+  ],
+  "delta": 0.05,
+  "files": {
+    "data.py": "0d74d3045542175ef7076c6b2ca03475a8ca3f74f052575e78cbc443044619b4",
+    "features_14.parquet": "0b1552c45211e4e80c310e3a32b55d2700b1ac04c3515cfc9f3e53b4e5b5067c",
+    "features_30.parquet": "0aae4fe169ab943693f98dfb327020c9fe1862681d86fc11415e6e8bf0ffefcf",
+    "features_60.parquet": "381db7a6fbba5793b533478a68dc12350e15a4993771ec89ebff823cdfa4f68e",
+    "features_7.parquet": "115dde017cf4559ff49a0bacf08b1919e51d2f9061e0a2fa85432bc0a6a65f00",
+    "features_90.parquet": "0204ea7b2e3a56f5a0b1b2d4cc6c5a3e8524aa73ed0d1607efa67db9094845db",
+    "final_14_free.joblib": "a9bf92d6c551c2631df3ad08514cd1589b21b378b9ea3fd728c4432f244e1b2e",
+    "final_14_known.joblib": "508edf958fab2b112c62bd356399a70e60e48610ae129880ec6cb6d1fa238004",
+    "final_30_free.joblib": "7f63a241182ef933970d267ad29b22db4b6055d2218d5d100c0ba9f8b8c0176a",
+    "final_30_known.joblib": "fae681a0341a756292b14793a897afae98c01a2e16e9af4f99f2017cdf9f7630",
+    "final_60_free.joblib": "663c29d6a3de0704e0e2180fb53ec8ee2a95b44f01ca38cdba3ee979a25edd34",
+    "final_60_known.joblib": "ab7d192f11486ba3277db3e473400ad34f62e91ce4790151494a91b6908aa037",
+    "final_7_free.joblib": "dff5a0ab848213c47ffc03a80a54e0ae8ba62f7b26f50c54c3c6da0233c2b5b3",
+    "final_7_known.joblib": "4e696047b95d69aa289de126979306a706bc8c68e58133af7313f4233b8fc400",
+    "final_90_free.joblib": "d1f95786e01566ea4a0014882a54e29ec73a574cfcd467bffb58ba26024f5eb3",
+    "final_90_known.joblib": "63c27797faf7528c6e743f788006f800a533d42be6c8118571d4b6481c6c8018",
+    "final_baseline.parquet": "1eafefbb96dde2aac1dcb1ae390a64052c7445ff330f4ccd0eae6670f3d5a023",
+    "final_baseline.pt": "5a311196a4f04cef0e5568fbf9a8ec31651c125e26ff8a52eb864881a840e2eb",
+    "final_physical_14.parquet": "febb2a18edb0a945fa605986014a79e0fcbe41906920a68926f0f82bd9ece320",
+    "final_physical_30.parquet": "71998e0fb4becfa017ecdadaa38917c6195009d6007c84350f1a7795cfa73d2a",
+    "final_physical_60.parquet": "1d6b4b1378f72491c740c967d5598e6677905ccf6e873b0947589413ee199324",
+    "final_physical_7.parquet": "1d1c748d0af708f657c31acb96bbb387f223efee410a067053d4df5769fbb1bf",
+    "final_physical_90.parquet": "a69d5a685c988fc910ca91c1b0a63a22a24da53a8940bfa5808cfdb3ff0d5517",
+    "final_sparse.parquet": "257909e915774012dda3b195a3930e730a111809fa00070cab719a13fb708cc7",
+    "final_sparse.pt": "8e34358fc25bbd2435e87012b86e294bd4b0b59c8afa4d987ba7000e1117edff",
+    "fit_truth.csv": "1cb9d19d1396f306b1df46f21e44eda2a63a0560043e65afe87c2b82cfa77259",
+    "fits.py": "c1be99be68f9f46c484b474b829e79ce8b191e9ff73af633e4c0bc1796a2f162",
+    "flow.csv": "d16f5050f67e10a8c5b561734151a3dece8234c8e4d6121d6df2dac964ae5675",
+    "inner_14_free.joblib": "ab8b3eca3ae690bdb3ff78f6103e9baa461268bdbaadc7be3215db436fe65ed1",
+    "inner_14_known.joblib": "430af683dc78195ecc57d376fad20516133694aaa2a546995dcda0996922fa5d",
+    "inner_30_free.joblib": "779aac3586a4ae87d4e736fe1a363c6e6d11d296730ee66214961328b9b3d189",
+    "inner_30_known.joblib": "421de81562697b4f8ed3975f5058ea636caf2529dcd9933c745ad5c9cdc9d6c3",
+    "inner_60_free.joblib": "aa4cf63a76ed512b9d9a8b2b3e414783953b50df9303a690062a6d4742dfcb8f",
+    "inner_60_known.joblib": "2baa04bb7da717a84e55b9400a0303f35a643c6d114a2facd4a00bfc4c49cd4c",
+    "inner_7_free.joblib": "be08cbbe26bf44f484ae18b5a344d4054e0ec025e681e4195c979da82965bc37",
+    "inner_7_known.joblib": "a9b5bc170548e0c07344003c7c99aeab13849a3721875f7d7d2f32584bbf7e29",
+    "inner_90_free.joblib": "2f2f7f40f7980640581a1c469267b1bba33e35beb6bc4d28722277289f20fff2",
+    "inner_90_known.joblib": "8478014b50643e2c4d828b03dfb30594f69d713d76da35edf09a691f96f01cc8",
+    "inner_baseline.parquet": "8424fe4265b4492c4ccb0813d992fc09e6479d05bd98225c962de9e68c20d68f",
+    "inner_baseline.pt": "2b4fc6b03838966e34d8189bfa51dfd2ff817c65b87982935f1fd3d697049f10",
+    "inner_physical_14.parquet": "e6fa0b05e1fea6f0699f895df9350e9f3dcfd3aa3c047e49c4c5d19299456d74",
+    "inner_physical_30.parquet": "81be9c39ca46e46e651728925df0ea4e1851928c4620d6fcf3495344769e2653",
+    "inner_physical_60.parquet": "950e57a7355c0dffc79f3e805bb3160739ae875f8ce890891e9f106826b94e05",
+    "inner_physical_7.parquet": "44938f21929c7e8341942a67c2e1ba66ab172e3b0696fd81a985bb5ec7e82d2b",
+    "inner_physical_90.parquet": "a1c96a0e4c3fe663b4c6e13748ea3f1336e427dff11f66a09f62372ca97f1873",
+    "inner_sparse.parquet": "da13c5d8dce8b7bfe2555086e5c80e0cbaac35a1fae568e5c182f79ada10621c",
+    "inner_sparse.pt": "95651a54daf6c312aff1343f1c0943f779542b121cf6df7b13c98ae161790fa9",
+    "inner_truth.csv": "70bf4793b241d497b88da932a9c5acb6fd3d77c6445cd23ee7738c126b48360e",
+    "parents.parquet": "c3078f102d6f8670053ad522b3e2a21024cc49a046837f0ccf79e61bc30daa5c",
+    "physical.py": "fd0b6d7d2645c6640f7e1458881a9a8bee2226cac2281956325c0a11f01608d0",
+    "physical_14.parquet": "dee9e7aa6c6c0d9b74239aad9bf130b2ede3d5f83f3a93893b7f36b8b17bd9bf",
+    "physical_30.parquet": "e5a256b1b94e67ee8db6e1783137679405eb4fb9c21042ab91df88fafc1ec469",
+    "physical_60.parquet": "527dab4800ccd31f1cce643d7ec13e094290c494c5710401978dca5cb2f5bcba",
+    "physical_7.parquet": "de80c94f0e46573cd0b63409ed30cf84829100b51b56e424ee07cbb3ea0042d9",
+    "physical_90.parquet": "fb04cee8ac49277d78c63979aee94efe19b15ceba764ec55b6fc63a5b2052b08",
+    "protocol.py": "37cae3a5d43521fe38e97dba3fa6e0acc15b0f8cab24c1905ff1e0807dfa6448",
+    "refit_only_truth.csv": "91347aaad7879872a6f1f51e5f5012cdcc3242be1d21f752599e32f37e72349b",
+    "sources.json": "435c022177c5625ceef8f27979f00f809ea79296f81943d163e3570e82d891b7",
+    "spm.joblib": "4ee9ecb5044b902f55cbba803e660d718463bae95c542f0cb9ea60baca4b81a5",
+    "synthetic.py": "ca14e6f5233beb4e50cb973c0a76c4aa46a65942a74557e128042e6a9f6fca56",
+    "temporal.py": "2712ff6919eee846db102eeb02da8188ba3e0992c282bea992fa6a1e08b2d5fc",
+    "umbrella.py": "6ca190aaad033e8567d00e0548d6f28e9b7fda4965843a031fe5b77670800d69",
+    "verify_sample.py": "44e8bab675fe32796d818ea1c59bbb11c6f03707433be4d4e8da2cd5f0812994",
+    "visits.joblib": "d4d4a9070048373991d945c78d7e9721754f4a651164f8f886d741426884fded"
+  },
+  "identities": 74,
+  "inner_trials": [
+    {
+      "ap": 0.3543399096030675,
+      "pauc": 0.6173271173271173,
+      "temporal": 0.25
+    },
+    {
+      "ap": 0.35290747045944815,
+      "pauc": 0.6173271173271173,
+      "temporal": 0.5
+    },
+    {
+      "ap": 0.3656616227339911,
+      "pauc": 0.6076146076146076,
+      "temporal": 0.75
+    }
+  ],
+  "maximum_historical_fp": 20,
+  "minimum": 398,
+  "outcome": "ZTF Ibc vs Ia and II including IIb",
+  "primary": "combined",
+  "primary_horizon": 90,
+  "protocol": "R1",
+  "recall": 0.6915887850467289,
+  "scores": "aec80a95755fa39fe285b189b4616534f0c3be66f73daf81c461bc06b4f7ee2a",
+  "seed": 82037,
+  "selected_weight": 0.75,
+  "verification": {
+    "admitted": 0.1,
+    "below": 0.035,
+    "minimum": 2,
+    "near": 0.35,
+    "no_fit_multiplier": 1.8,
+    "seed": 14721,
+    "sparse_multiplier": 1.7,
+    "top": 1.0
+  },
+  "versions": {
+    "lightgbm": "4.6.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "torch": "2.6.0"
+  },
+  "weights": [
+    0.25,
+    0.5,
+    0.75
+  ]
+}
