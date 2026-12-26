@@ -1,6 +1,6 @@
-# PHASE V9 · Survey-native passbands
+# PHASE V9.1 · PS1 calibration
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/088-phase-v9) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/087-phase-v9.1) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 This version survives as a research record. No separate implementation for this version was present. Earlier code in the tree belongs to preceding snapshots.
 
@@ -8,6 +8,6 @@ This version survives as a research record. No separate implementation for this 
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 10 · V8–V9 · Sparse transfer
+### 11 · V9.1–V9.4 · Coverage and calibration
 
-V8’s hybrid passed development milestones but missed the joint comparison against Superphot+ and ParSNIP on a historically enriched ZTF reserve. V9 matched survey-native passbands. Two BTS comparisons met four point comparisons, while the broader test and reserve missed their targets. V9 remained a research reference.
+The PS1 retrieval and calibration repair failed. V9.2 recovered 3 Ibc with 4 false calls and 15 misses. Only 148 independent negatives were available against a requirement of 199. V9.3 kept those counts. Its 19-object reserve contained zero Ibc and it recovered 1 of 7 scoreable PTF targets. V9.4 held the classifier fixed and varied cadence, filters, phase and host evidence.
