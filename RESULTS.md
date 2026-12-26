@@ -1,6 +1,6 @@
-# V10.1J–2J · Paired colours
+# V10.3J · Hierarchy
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/053-v101-102j) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/052-v103j) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,27 +12,24 @@ An expected-information schedule removed four false alerts at the cost of two Ib
 
 ## Files added at this stage
 
-* [`v101_102j/acquire_j.py`](v101_102j/acquire_j.py)
-* [`v101_102j/analyze_j.py`](v101_102j/analyze_j.py)
-* [`v101_102j/arnett_j.py`](v101_102j/arnett_j.py)
-* [`v101_102j/audit_j.py`](v101_102j/audit_j.py)
-* [`v101_102j/base_j.py`](v101_102j/base_j.py)
-* [`v101_102j/benchmark_j.py`](v101_102j/benchmark_j.py)
-* [`v101_102j/color_j.py`](v101_102j/color_j.py)
-* [`v101_102j/crossover_j.py`](v101_102j/crossover_j.py)
-* [`v101_102j/decode_j.py`](v101_102j/decode_j.py)
-* [`v101_102j/fetch_j.py`](v101_102j/fetch_j.py)
-* [`v101_102j/intake_j.py`](v101_102j/intake_j.py)
-* [`v101_102j/likelihood_j.py`](v101_102j/likelihood_j.py)
-* [`v101_102j/lit_meta_j.py`](v101_102j/lit_meta_j.py)
-* [`v101_102j/match_j.py`](v101_102j/match_j.py)
-* [`v101_102j/metrics.csv`](v101_102j/metrics.csv)
-* [`v101_102j/model_j.py`](v101_102j/model_j.py)
-* [`v101_102j/osc_j.py`](v101_102j/osc_j.py)
-* [`v101_102j/resolve_j.py`](v101_102j/resolve_j.py)
-* [`v101_102j/run.py`](v101_102j/run.py)
-* [`v101_102j/sensitivity.csv`](v101_102j/sensitivity.csv)
-* [`v101_102j/sources_j.py`](v101_102j/sources_j.py)
-* [`v101_102j/stress_j.py`](v101_102j/stress_j.py)
-* [`v101_102j/template_j.py`](v101_102j/template_j.py)
-* [`v101_102j/views_j.py`](v101_102j/views_j.py)
+* [`v103j/analyze_k.py`](v103j/analyze_k.py)
+* [`v103j/archive_k.py`](v103j/archive_k.py)
+* [`v103j/audit_k.py`](v103j/audit_k.py)
+* [`v103j/backbone_k.py`](v103j/backbone_k.py)
+* [`v103j/bags_k.py`](v103j/bags_k.py)
+* [`v103j/base_k.py`](v103j/base_k.py)
+* [`v103j/catalog_k.py`](v103j/catalog_k.py)
+* [`v103j/glade_k.py`](v103j/glade_k.py)
+* [`v103j/guard_k.py`](v103j/guard_k.py)
+* [`v103j/host_k.py`](v103j/host_k.py)
+* [`v103j/measure_k.py`](v103j/measure_k.py)
+* [`v103j/metrics.csv`](v103j/metrics.csv)
+* [`v103j/ps1_k.py`](v103j/ps1_k.py)
+* [`v103j/recover_k.py`](v103j/recover_k.py)
+* [`v103j/run.py`](v103j/run.py)
+* [`v103j/selection_k.py`](v103j/selection_k.py)
+* [`v103j/source_k.py`](v103j/source_k.py)
+* [`v103j/special_k.py`](v103j/special_k.py)
+* [`v103j/stability_k.py`](v103j/stability_k.py)
+* [`v103j/train_k.py`](v103j/train_k.py)
+* [`v103j/weight_k.py`](v103j/weight_k.py)
