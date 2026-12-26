@@ -1,0 +1,117 @@
+{
+  "stage": "H0",
+  "release": 1,
+  "authorized": {
+    "fit": false,
+    "score": false,
+    "G7": false,
+    "V11": false,
+    "latest_trigger_year": 2023,
+    "network": "SDSS DR14 galaxy queries by validated position only"
+  },
+  "scope": {
+    "development": [
+      2017,
+      2018,
+      2019
+    ],
+    "evaluation": [
+      2021,
+      2022,
+      2023
+    ],
+    "counts": [
+      924,
+      2764
+    ],
+    "excluded_years": [
+      2020
+    ],
+    "decision_day": 90
+  },
+  "archive": {
+    "gate_e": "90f8ce3581127f1833b0c20e7381c2a0863ce5ad",
+    "P0prime": "1db27cf5f606b163fa0f7515fa4b8e232f103add34ff1263ae7c98c37253f0aa",
+    "P0prime_config": "c4ce66f3a94106e0ce21008c66a99111226b8d54e4a2adeef4cfff2f3ac5fdd3",
+    "roles": "1d7e676da6328a20d91339709ee45b4917b4d2cc0448ef8790e4e4bdddb2aec0",
+    "inputs": "aba99e1556838acaa329d1fd23a8f602b4ae916f296d875f02a76ad07145487c",
+    "eval_labels": "6e0c99c278e00972b55e1c2b0b71e46b71656abdfbe8b25bd80306539a131ab8",
+    "gate_and_combined_archive": "73d47c8ac26235a1ef1a801e4c116cb5d9305b046d7a89cb681ca83441798e40",
+    "features90": "0204ea7b2e3a56f5a0b1b2d4cc6c5a3e8524aa73ed0d1607efa67db9094845db",
+    "bts_position_table": "250844e899efcce653b86ae33ebd6d26b61846c240c38940a6b8fc5f5e0b4139"
+  },
+  "sources": {
+    "SDSS_DR14": {
+      "release": "2017-07-31",
+      "last_image": "2009-11-18",
+      "first_image": "1998-09-19",
+      "sql_endpoint": "https://skyserver.sdss.org/dr14/SkyServerWS/SearchTools/SqlSearch",
+      "search_arcsec": 45
+    },
+    "TwoMRS": {
+      "original_publication": 2012,
+      "release": "2017-09-19",
+      "last_image": "2001-02-15",
+      "first_image": "1997-06-07",
+      "path": "v101_102d/sources/2mrs.tsv.gz",
+      "uncompressed_sha256": "5ed1f93474a754dbe05c6d77b6854d19deef505faca5d30ef91f548a7630a046"
+    }
+  },
+  "match": {
+    "radius_arcsec": 20,
+    "offsets_arcsec": [
+      0,
+      25,
+      -25
+    ],
+    "galaxy_merge_arcsec": 2,
+    "radius_floor": 0.8,
+    "radius_ceiling": 15,
+    "q_floor": 0.2,
+    "max_dlr": 2,
+    "ambiguity_factor": 1.5,
+    "ambiguity_min_gap": 0.25
+  },
+  "time": {
+    "strict_release_before_trigger": true,
+    "days_before": 365,
+    "days_after": 365
+  },
+  "distance": {
+    "H0": 70,
+    "OmegaM": 0.3,
+    "c": 299792.458,
+    "velocity_sigma": 300,
+    "max_spec_z": 1,
+    "photo_z_bounds": [
+      0.001,
+      1
+    ],
+    "max_photo_sigma": 0.1,
+    "photo_error_class": 1,
+    "min_neighbors": 96,
+    "quantiles": [
+      0.025,
+      0.16,
+      0.5,
+      0.84,
+      0.975
+    ]
+  },
+  "audit": {
+    "strong_gap": 0.1,
+    "confidence": 0.95,
+    "min_group": 20,
+    "offset_uncertainty_draws": 2000,
+    "seed": 44886
+  },
+  "future_arms": [
+    "P0prime",
+    "SP+",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "future_SP": "public defaults, no grid",
+  "stop": "H0"
+}

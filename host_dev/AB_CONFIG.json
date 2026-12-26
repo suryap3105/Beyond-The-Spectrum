@@ -1,0 +1,70 @@
+{
+  "scope": "development only",
+  "host_dev_baseline": "af3d7bac17a2600573bbbb8862813591ecf4ca0a",
+  "G7": false,
+  "V11": false,
+  "max_year": 2023,
+  "train_frame": 924,
+  "chronological_train": 893,
+  "comparison": 2764,
+  "years": [
+    2017,
+    2018,
+    2019,
+    2021,
+    2022,
+    2023
+  ],
+  "horizon": 90,
+  "SP": {
+    "distribution": "superphot-plus",
+    "version": "0.1.0",
+    "sampler": "SVISampler",
+    "steps": 10000,
+    "step_size": 0.001,
+    "posterior": 1000,
+    "classifier": "SuperphotLightGBM",
+    "epochs": 500,
+    "fits_per_majority": 5,
+    "seed": 42,
+    "redshift": false,
+    "quality_exclusions": false
+  },
+  "CV": {
+    "folds": 10,
+    "seed": 82037,
+    "train_supported_only": true,
+    "admission": "ungated rank diagnostics; no gate fitted on held-out parents"
+  },
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 1472026,
+    "confidence": 0.95
+  },
+  "K": [
+    10,
+    25,
+    50
+  ],
+  "H0b": {
+    "source": "PS1-STRM",
+    "released": "2020-10-08",
+    "imaging": [
+      "2009-06-02",
+      "2014-03-31"
+    ],
+    "declination_floor_deg": -30,
+    "cone_arcsec": 45,
+    "shift_arcsec": 25,
+    "footprint_min": 0.95,
+    "auc_null": 0.5,
+    "auc_upper_strict": 0.6,
+    "gap_max": 0.1,
+    "controls": [
+      "IIb",
+      "all Ia"
+    ],
+    "model": "StandardScaler and logistic regression C=1 balanced, season and binary flags only",
+    "as_of_trigger_required": true
+  }
+}

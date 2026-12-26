@@ -1,54 +1,62 @@
-# Physical ranking · P0′
+# Host development · H0 to H3
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/010-tail-physical) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/009-host-dev) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
 The following project milestones retain their original numbering. Some cover adjacent versions evaluated together.
 
-### 69 · Day 60 versus day 90
+### 76 · H0 · Initial host design stopped
 
-On the outer aggregate, day 60 gave 26/26 and day 90 gave 5/5. Both used the same 474 calibration negatives. A single control determined both maxima. The combined cutoff increased by 0.13147 and other scores changed too. No alternative horizon was promoted.
+Coordinate-only associations with SDSS DR14 and 2MRS had different missingness patterns in training and development. The direction of Ibc versus IIb availability reversed. The project stopped that design because missingness could encode selection.
 
-### 70 · 2024 shift and verification
+### 77 · H0b · PS1-STRM
 
-The original 2024 extraction had 586 sparse objects and 81 insufficient fits among 1,298. Broker retrieval, eligibility and extraction changed. The data could not isolate survey cadence or targeting. Weighted conformal sensitivity moved 2024 coverage from 85.13% to 88.44% at nominal 90%. A stratified random draw took 818 of 6,277 parents across 72 strata. Only 17 had in-window spectral data and none had independent adjudication. Sampling weights could not repair nonresponse.
+The revised footprint covered 3,643 of 3,688 fields. The algorithm associated 3,102 events, flagged 232 ambiguous matches and found 272 unresolved sizes, 37 without a match and 45 without field evidence. Two 25-arcsecond shifts gave 654 and 641 associations. Missingness plus season yielded AUC 0.467 [0.412, 0.523]. The association gap was −1.98 points versus IIb and −7.70 versus Ia. All four registered checks passed, with a measurable residual Ia gap.
 
-### 71 · Identity clearance and reference refit
+### 78 · Time safety and host definitions
 
-The 517 previously uncertified training parents received an identifier-only check. No measured G7 match emerged. Competing names remained for two parents. They were excluded from new training but had contributed to the frozen admission pathway. Of 924 eligible 2017–2019 parents with 123 Ibc, 893 with 116 Ibc had supervised fit support. Three March 2020 controls without archived admission decisions were excluded. Calibration retained 474 controls.
+PS1 imaging predated the events. The catalogue release on 8 October 2020 was later than all 2017–2019 training events. Retrospective training was authorized with that disclosure. Later features required prior release, and only individually dated pre-event galaxy spectroscopy could supersede photometric redshifts. Of 73 matched pairs, 32 hosts had smaller normalized photo-z errors. Catalogue training overlap could not be excluded.
 
-### 72 · P0′, P1 and P2
+### 79 · The five development arms
 
-P0′ refitted the existing redshift-blind recipe on the common eligible training population. It combined 94 physical descriptors with an Extra Trees rival margin, a LightGBM margin and a logistic score weighted 0.45, 0.35 and 0.20. P1 doubled positive weight. P2 used LambdaRank. In three chronological development folds their mean standardized partial areas to 1% FPR were 0.5843, 0.5655 and 0.5354.
+P0′ was the fixed reference. SP+ used local stochastic variational inference, abbreviated SVI. H1 added host redshift, absolute magnitude and uncertainties. H2 added colour, luminosity proxy, normalized offset and missingness. H3 averaged P0′ and SVI rank percentiles. On 2021–2023 at 25 reviews per year, their respective Ibc counts were 39, 23, 40, 39 and 35. H3 filled 74 slots. H1 and H2 gains against P0′ included zero.
 
-### 73 · Power and estimation
+### 80 · Random folds versus chronology
 
-For an assumed two extra Ibc per season at 50% overlap, planning detection probabilities were 14.9%, 9.9% and 5.4% at K of 10, 25 and 50. No budget reached 80%. The prefit rule switched the main comparison to estimation without a winner claim.
-
-### 74 · Three seasonal capacities
-
-Among 107 Ibc in 2,764 exposed ZTF parents, P0′ found 16, 39 and 64 in 30, 75 and 150 total reviews. P1 found 16, 39 and 61. P2 found 10, 23 and 49. P1’s standardized partial area improved by 0.0166 [0.0038, 0.0299] over P0′ without adding yield at the smaller budgets. The respective NP decisions were 3/5, 4/5 and 1/3 in TP/FP.
-
-### 75 · Stability and calibration
-
-Five P0′ seeds returned 16–18, 37–40 and 62–64 Ibc. Median list Jaccard overlaps were 0.690, 0.875 and 0.923. At 25 seasonal reviews the main reference found 39 of 75, or 52% precision, 39 of 107 recall and 13.43× enrichment. Removing the top calibration control alone moved the P0′ cutoff from 1.98179 to 1.60622. Diagnostic Brier loss was 0.0360 for sparse and 0.0265 for nonsparse supported objects. The subsequent comparison chose 25 seasonal reviews.
+On the same 2021–2023 parents, ungated average precision for P0′ was 0.460 with pooled random folds and 0.409 with chronological training. SVI scored 0.311 and 0.228. Random folds included contemporary examples and a larger training population. The difference cannot be assigned to time ordering alone.
 
 ## Files added at this stage
 
-* [`tail_physical/D_config.json`](tail_physical/D_config.json)
-* [`tail_physical/E/fit.py`](tail_physical/E/fit.py)
-* [`tail_physical/E/freeze.py`](tail_physical/E/freeze.py)
-* [`tail_physical/E/power.py`](tail_physical/E/power.py)
-* [`tail_physical/E/results.py`](tail_physical/E/results.py)
-* [`tail_physical/E/verify.py`](tail_physical/E/verify.py)
-* [`tail_physical/E_CONFIG.json`](tail_physical/E_CONFIG.json)
-* [`tail_physical/F/check.py`](tail_physical/F/check.py)
-* [`tail_physical/F/guard.py`](tail_physical/F/guard.py)
-* [`tail_physical/F/identities.py`](tail_physical/F/identities.py)
-* [`tail_physical/F/power.py`](tail_physical/F/power.py)
-* [`tail_physical/F/trace.py`](tail_physical/F/trace.py)
-* [`tail_physical/F_CONFIG.json`](tail_physical/F_CONFIG.json)
-* [`tail_physical/diagnostics.py`](tail_physical/diagnostics.py)
-* [`tail_physical/identity.py`](tail_physical/identity.py)
-* [`tail_physical/verify.py`](tail_physical/verify.py)
+* [`host_dev/AB_CONFIG.json`](host_dev/AB_CONFIG.json)
+* [`host_dev/H0B.sql`](host_dev/H0B.sql)
+* [`host_dev/H0_CONFIG.json`](host_dev/H0_CONFIG.json)
+* [`host_dev/H1_CONFIG.json`](host_dev/H1_CONFIG.json)
+* [`host_dev/a_cv.py`](host_dev/a_cv.py)
+* [`host_dev/a_input.py`](host_dev/a_input.py)
+* [`host_dev/a_results.py`](host_dev/a_results.py)
+* [`host_dev/a_spp.py`](host_dev/a_spp.py)
+* [`host_dev/a_svi.py`](host_dev/a_svi.py)
+* [`host_dev/ab.py`](host_dev/ab.py)
+* [`host_dev/audit.py`](host_dev/audit.py)
+* [`host_dev/b_audit.py`](host_dev/b_audit.py)
+* [`host_dev/b_match.py`](host_dev/b_match.py)
+* [`host_dev/catalogue.py`](host_dev/catalogue.py)
+* [`host_dev/closeout.py`](host_dev/closeout.py)
+* [`host_dev/fetch.py`](host_dev/fetch.py)
+* [`host_dev/host.py`](host_dev/host.py)
+* [`host_dev/host_fit.py`](host_dev/host_fit.py)
+* [`host_dev/host_results.py`](host_dev/host_results.py)
+* [`host_dev/host_results/summary.csv`](host_dev/host_results/summary.csv)
+* [`host_dev/match.py`](host_dev/match.py)
+* [`host_dev/photo_screen.py`](host_dev/photo_screen.py)
+* [`host_dev/prefix.py`](host_dev/prefix.py)
+* [`host_dev/probe.py`](host_dev/probe.py)
+* [`host_dev/render_ab.py`](host_dev/render_ab.py)
+* [`host_dev/roster.py`](host_dev/roster.py)
+* [`host_dev/sample_check.py`](host_dev/sample_check.py)
+* [`host_dev/schema.py`](host_dev/schema.py)
+* [`host_dev/spp_bridge.py`](host_dev/spp_bridge.py)
+* [`host_dev/tables.py`](host_dev/tables.py)
+* [`host_dev/verify.py`](host_dev/verify.py)
+* [`host_dev/verify_ab.py`](host_dev/verify_ab.py)

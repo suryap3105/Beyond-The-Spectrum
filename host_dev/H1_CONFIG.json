@@ -1,0 +1,41 @@
+{
+  "AB": "ef2eaad7fb8555123522c953c55cd3b4805bd130295b69cde23682085ed0f86b",
+  "timing": "retrospective pre-event PS1 imaging in training only",
+  "confirm_asof": true,
+  "confirmation_run": false,
+  "PS1_release": "2020-10-08",
+  "spectra": "SDSS galaxy with qualifying pre-event MJD only",
+  "leak": {
+    "seed": 8696117,
+    "mag": 0.5,
+    "zscaled": 0.01,
+    "background": [
+      20,
+      45
+    ],
+    "replacement": false,
+    "draws": 2000,
+    "bootstrap_seed": 1472026
+  },
+  "training_support": 893,
+  "arms": [
+    "P0prime",
+    "SP",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "seeds": [
+    82037,
+    82038,
+    82039,
+    82040,
+    82041
+  ],
+  "capacities": [
+    10,
+    25,
+    50
+  ],
+  "quarantine": true
+}
