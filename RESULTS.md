@@ -1,6 +1,6 @@
-# OANet 0.2 · Transfer
+# OANet 0.3 · Evidence verification
 
-[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/030-observation-aware-v02) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
+[Project guide](https://github.com/suryap3105/sCT-RDT/blob/main/README.md) · [This snapshot](https://github.com/suryap3105/sCT-RDT/tree/version/029-observation-aware-v03) · [All branches](https://github.com/suryap3105/sCT-RDT/branches)
 
 ## Recorded evidence
 
@@ -12,16 +12,6 @@ Acquisition and diagnostic replay produced no eligible training parents. Archive
 
 ## Files added at this stage
 
-* [`observation_aware_v02/bank.py`](observation_aware_v02/bank.py)
-* [`observation_aware_v02/fetch.py`](observation_aware_v02/fetch.py)
-* [`observation_aware_v02/ledger.py`](observation_aware_v02/ledger.py)
-* [`observation_aware_v02/native_views.py`](observation_aware_v02/native_views.py)
-* [`observation_aware_v02/paired.py`](observation_aware_v02/paired.py)
-* [`observation_aware_v02/qualification_audit/boundary.py`](observation_aware_v02/qualification_audit/boundary.py)
-* [`observation_aware_v02/qualification_audit/check.py`](observation_aware_v02/qualification_audit/check.py)
-* [`observation_aware_v02/qualification_audit/floors.py`](observation_aware_v02/qualification_audit/floors.py)
-* [`observation_aware_v02/qualification_audit/stress.py`](observation_aware_v02/qualification_audit/stress.py)
-* [`observation_aware_v02/qualification_audit/windows.py`](observation_aware_v02/qualification_audit/windows.py)
-* [`observation_aware_v02/replay.py`](observation_aware_v02/replay.py)
-* [`observation_aware_v02/screen.py`](observation_aware_v02/screen.py)
-* [`observation_aware_v02/supplement.py`](observation_aware_v02/supplement.py)
+* [`observation_aware_v03/replay.py`](observation_aware_v03/replay.py)
+* [`observation_aware_v03/template_data.py`](observation_aware_v03/template_data.py)
+* [`observation_aware_v03/views.py`](observation_aware_v03/views.py)
