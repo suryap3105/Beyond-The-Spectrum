@@ -1,0 +1,52 @@
+[
+  {
+    "forecast": "fold00.npz",
+    "head": "conditional",
+    "model": "fit00.joblib",
+    "native_cut": 1.0000000000000002,
+    "rotation": 0,
+    "seed": 105061,
+    "test": 909,
+    "training": 1858
+  },
+  {
+    "forecast": "fold01.npz",
+    "head": "conditional",
+    "model": "fit01.joblib",
+    "native_cut": 0.5940688372081667,
+    "rotation": 1,
+    "seed": 105062,
+    "test": 931,
+    "training": 1835
+  },
+  {
+    "forecast": "fold02.npz",
+    "head": "conditional",
+    "model": "fit02.joblib",
+    "native_cut": 0.6549082167745877,
+    "rotation": 2,
+    "seed": 105063,
+    "test": 927,
+    "training": 1810
+  },
+  {
+    "forecast": "fold03.npz",
+    "head": "conditional",
+    "model": "fit03.joblib",
+    "native_cut": 0.31159062554073014,
+    "rotation": 3,
+    "seed": 105064,
+    "test": 908,
+    "training": 1811
+  },
+  {
+    "forecast": "fold04.npz",
+    "head": "conditional",
+    "model": "fit04.joblib",
+    "native_cut": 0.446217869449406,
+    "rotation": 4,
+    "seed": 105065,
+    "test": 902,
+    "training": 1840
+  }
+]

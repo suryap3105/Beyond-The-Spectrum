@@ -1,0 +1,23 @@
+{
+  "B": "20 fixed fits, each half of the balanced sum clipped to [-3,3]",
+  "budget": {
+    "binding": [
+      32,
+      1410
+    ],
+    "secondary": [
+      56,
+      1410
+    ],
+    "strict": [
+      10,
+      824
+    ]
+  },
+  "comparison": "score strictly above first excluded negative",
+  "development": "one held-out H rotation, four outer blocks and three inner folds",
+  "negative_cut_parents": 295,
+  "prevalence": 0.083,
+  "replication": "five per-rotation scores averaged after computing offsets, original one-rotation cut negatives",
+  "sensitivity": "integer SHA256(n6-review/ + oid) modulo five"
+}
